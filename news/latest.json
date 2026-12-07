@@ -1,71 +1,27 @@
 {
-  "updated_at": "2026-12-06T21:46:16.014696+00:00",
+  "updated_at": "2026-12-07T03:14:42.085252+00:00",
   "articles": [
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "Birçok ilde eğitime kar engeli",
-      "title_tr": "Birçok ilde eğitime kar engeli",
-      "summary": "Soğuk havanın etkisi altında olan Türkiye'de, yoğun kar yağışının ve buzlanma riskinin olduğu birçok il ve ilçede eğitime 1 gün ara verildi",
-      "summary_tr": "Soğuk havanın etkisi altında olan Türkiye'de, yoğun kar yağışının ve buzlanma riskinin olduğu birçok il ve ilçede eğitime 1 gün ara verildi",
-      "long_summary": "Soğuk havanın etkisi altında olan Türkiye'de, yoğun kar yağışının ve buzlanma riskinin olduğu birçok il ve ilçede eğitime 1 gün ara verildi",
-      "long_summary_tr": "Soğuk havanın etkisi altında olan Türkiye'de, yoğun kar yağışının ve buzlanma riskinin olduğu birçok il ve ilçede eğitime 1 gün ara verildi",
+      "source": "Dünya Gazetesi",
+      "title": "Altında düşüşün sonu geldi mi? Fed kararı öncesinde üç kritik eşik",
+      "title_tr": "Altında düşüşün sonu geldi mi? Fed kararı öncesinde üç kritik eşik",
+      "summary": "Geçen haftayı yüzde 3,7 yükselişle tamamlayan altın, yeni haftaya satış baskısıyla başladı. Fed&#039;in faiz artırmasına kesin gözüyle bakılırken teknik göstergeler dip oluşumu ihtimalini, bankaların tahminleri ise 2027&#039;de yükselişi gündeme taşıyor.",
+      "summary_tr": "Geçen haftayı yüzde 3,7 yükselişle tamamlayan altın, yeni haftaya satış baskısıyla başladı. Fed&#039;in faiz artırmasına kesin gözüyle bakılırken teknik göstergeler dip oluşumu ihtimalini, bankaların tahminleri ise 2027&#039;de yükselişi gündeme taşıyor.",
+      "long_summary": "Geçen haftayı yüzde 3,7 yükselişle tamamlayan altın, yeni haftaya satış baskısıyla başladı. Fed&#039;in faiz artırmasına kesin gözüyle bakılırken teknik göstergeler dip oluşumu ihtimalini, bankaların tahminleri ise 2027&#039;de yükselişi gündeme taşıyor.",
+      "long_summary_tr": "Geçen haftayı yüzde 3,7 yükselişle tamamlayan altın, yeni haftaya satış baskısıyla başladı. Fed&#039;in faiz artırmasına kesin gözüyle bakılırken teknik göstergeler dip oluşumu ihtimalini, bankaların tahminleri ise 2027&#039;de yükselişi gündeme taşıyor.",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Makro ekonomik dengeler açısından önem taşıması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Ekonomik beklentiler yeniden şekillenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/bircok-ilde-egitime-kar-engeli-3932791",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796580872/3932791/jpg/1920x1080",
-      "published_at": "2026-12-06T21:33:22+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
-      "title_tr": "Extraordinary era is over - but Arsenal set pace in throwback season",
-      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
-      "summary_tr": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
-      "long_summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
-      "long_summary_tr": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10ab/live/0b0cea90-f1b0-11f1-9389-99c9e5c3e7dd.jpg",
-      "published_at": "2026-12-06T21:31:26+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "1170 personel alımı için gözler İçişleri Bakanlığı'nda!",
-      "title_tr": "1170 personel alımı için gözler İçişleri Bakanlığı'nda!",
-      "summary": "İçişleri Bakanlığı 1170 personel alımı başvuruları başlıyor. Kamu kurumunda istihdam sağlamak isteyen vatandaşlar İçişleri Bakanlığı personel alımı başvuru tarihi, şartları ve kadro dağılımı gibi detayları merak ediyor. En az 60 KPSS puanı şartının arandığı alımda büro personeli, çağrı karşılama personeli, mühendis, tekniker, teknisyen ve destek personeli kadroları öne çıkıyor. Peki İçişleri Bakanlığı 1170 personel alımı ne zaman? İşte, İçişleri Bakanlığı personel alımı başvuru tarihi, şartları, kadro ve branş dağılımı ile ilgili detaylar…",
-      "summary_tr": "İçişleri Bakanlığı 1170 personel alımı başvuruları başlıyor. Kamu kurumunda istihdam sağlamak isteyen vatandaşlar İçişleri Bakanlığı personel alımı başvuru tarihi, şartları ve kadro dağılımı gibi detayları merak ediyor. En az 60 KPSS puanı şartının arandığı alımda büro personeli, çağrı karşılama personeli, mühendis, tekniker, teknisyen ve destek personeli kadroları öne çıkıyor. Peki İçişleri Bakanlığı 1170 personel alımı ne zaman? İşte, İçişleri Bakanlığı personel alımı başvuru tarihi, şartları, kadro ve branş dağılımı ile ilgili detaylar…",
-      "long_summary": "İçişleri Bakanlığı 1170 personel alımı başvuruları başlıyor. Kamu kurumunda istihdam sağlamak isteyen vatandaşlar İçişleri Bakanlığı personel alımı başvuru tarihi, şartları ve kadro dağılımı gibi detayları merak ediyor. En az 60 KPSS puanı şartının arandığı alımda büro personeli, çağrı karşılama personeli, mühendis, tekniker, teknisyen ve destek personeli kadroları öne çıkıyor. Peki İçişleri Bakanlığı 1170 personel alımı ne zaman? İşte, İçişleri Bakanlığı personel alımı başvuru tarihi,",
-      "long_summary_tr": "İçişleri Bakanlığı 1170 personel alımı başvuruları başlıyor. Kamu kurumunda istihdam sağlamak isteyen vatandaşlar İçişleri Bakanlığı personel alımı başvuru tarihi, şartları ve kadro dağılımı gibi detayları merak ediyor. En az 60 KPSS puanı şartının arandığı alımda büro personeli, çağrı karşılama personeli, mühendis, tekniker, teknisyen ve destek personeli kadroları öne çıkıyor. Peki İçişleri Bakanlığı 1170 personel alımı ne zaman? İşte, İçişleri Bakanlığı personel alımı başvuru tarihi,",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/bilgi/foto/icisleri-bakanligi-1170-personel-alimi-ne-zaman-icisleri-bakanligi-personel-alimi-basvuru-tarihi-sartlari-kadro-ve-brans-dagilimi-3932671",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796510142/3932671/jpg/1920x1080",
-      "published_at": "2026-12-06T21:31:03+00:00"
+      "url": "https://www.dunya.com/foto-galeri/ekonomi/altinda-dususun-sonu-geldi-mi-fed-karari-oncesinde-uc-kritik-esik-galeri-850102",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/07/01-ana-gorsel-klnr_cover.jpg",
+      "published_at": "2026-12-07T03:02:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -87,73 +43,139 @@
       ],
       "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-07-aralik-2026-1754265",
       "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-      "published_at": "2026-12-06T21:30:00+00:00"
+      "published_at": "2026-12-07T03:00:00+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Finans",
+      "category_slug": "finans",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "Kocaeli için beklenen açıklama geldi!",
-      "title_tr": "Kocaeli için beklenen açıklama geldi!",
-      "summary": "Kocaeli'de bugün okullar tatil mi sorusu, kentte beklenen kuvvetli kar yağışı nedeniyle öğrencilerin ve velilerin gündeminde yer alıyor. 7 Aralık Pazartesi günü için eğitim öğretime ara verilip verilmeyeceği merak edilirken Kocaeli Valiliği'nden beklenen açıklama geldi. İl genelindeki tüm resmi ve özel eğitim kurumlarını kapsayan kar tatili kararı belli oldu. Peki, bugün Kocaeli’de okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi Kocaeli’de okulların durumu…",
-      "summary_tr": "Kocaeli'de bugün okullar tatil mi sorusu, kentte beklenen kuvvetli kar yağışı nedeniyle öğrencilerin ve velilerin gündeminde yer alıyor. 7 Aralık Pazartesi günü için eğitim öğretime ara verilip verilmeyeceği merak edilirken Kocaeli Valiliği'nden beklenen açıklama geldi. İl genelindeki tüm resmi ve özel eğitim kurumlarını kapsayan kar tatili kararı belli oldu. Peki, bugün Kocaeli’de okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi Kocaeli’de okulların durumu…",
-      "long_summary": "Kocaeli'de bugün okullar tatil mi sorusu, kentte beklenen kuvvetli kar yağışı nedeniyle öğrencilerin ve velilerin gündeminde yer alıyor. 7 Aralık Pazartesi günü için eğitim öğretime ara verilip verilmeyeceği merak edilirken Kocaeli Valiliği'nden beklenen açıklama geldi. İl genelindeki tüm resmi ve özel eğitim kurumlarını kapsayan kar tatili kararı belli oldu. Peki, bugün Kocaeli’de okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi Kocaeli’de okulların durumu…",
-      "long_summary_tr": "Kocaeli'de bugün okullar tatil mi sorusu, kentte beklenen kuvvetli kar yağışı nedeniyle öğrencilerin ve velilerin gündeminde yer alıyor. 7 Aralık Pazartesi günü için eğitim öğretime ara verilip verilmeyeceği merak edilirken Kocaeli Valiliği'nden beklenen açıklama geldi. İl genelindeki tüm resmi ve özel eğitim kurumlarını kapsayan kar tatili kararı belli oldu. Peki, bugün Kocaeli’de okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi Kocaeli’de okulların durumu…",
+      "source": "Investing TR",
+      "title": "Honda Motor hissesi neden bugün yükseliyor?",
+      "title_tr": "Honda Motor hissesi neden bugün yükseliyor?",
+      "summary": "Honda Motor hissesi neden bugün yükseliyor?",
+      "summary_tr": "Honda Motor hissesi neden bugün yükseliyor?",
+      "long_summary": "Honda Motor hissesi neden bugün yükseliyor?",
+      "long_summary_tr": "Honda Motor hissesi neden bugün yükseliyor?",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Finansal piyasalar üzerinde etkili olması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Finansal piyasalarda volatilite artabilir"
       ],
-      "url": "https://www.haberturk.com/bilgi/kocaeli-de-yarin-7-aralik-pazartesi-okullar-tatil-mi-kocaeli-valiligi-nden-son-dakika-aciklamasi-geldi-3932761",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796569206/3932761/jpg/1920x1080",
-      "published_at": "2026-12-06T21:29:34+00:00"
+      "url": "https://tr.investing.com/news/stock-market-news/honda-motor-hissesi-neden-bugun-yukseliyor-93CH-4184420",
+      "image": "https://content-media.investing.com/news/LYNXNPEC9507N_M.jpg",
+      "published_at": "2026-12-07T02:13:21+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Finans",
+      "category_slug": "finans",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "Bugün okullar tatil mi?",
-      "title_tr": "Bugün okullar tatil mi?",
-      "summary": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
-      "summary_tr": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
-      "long_summary": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
-      "long_summary_tr": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
+      "source": "Investing TR",
+      "title": "Siber saldırı üretimi durdurdu: LG Energy Solution hisseleri geriledi",
+      "title_tr": "Siber saldırı üretimi durdurdu: LG Energy Solution hisseleri geriledi",
+      "summary": "Siber saldırı üretimi durdurdu: LG Energy Solution hisseleri geriledi",
+      "summary_tr": "Siber saldırı üretimi durdurdu: LG Energy Solution hisseleri geriledi",
+      "long_summary": "Siber saldırı üretimi durdurdu: LG Energy Solution hisseleri geriledi",
+      "long_summary_tr": "Siber saldırı üretimi durdurdu: LG Energy Solution hisseleri geriledi",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Finansal piyasalar üzerinde etkili olması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Finansal piyasalarda volatilite artabilir"
       ],
-      "url": "https://www.haberturk.com/bilgi/foto/7-aralik-2026-kar-tatili-olan-il-ve-ilceler-yarin-okullar-tatil-mi-3932707",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796548877/3932707/jpg/1920x1080",
-      "published_at": "2026-12-06T21:28:16+00:00"
+      "url": "https://tr.investing.com/news/stock-market-news/siber-saldr-uretimi-durdurdu-lg-energy-solution-hisseleri-geriledi-4184419",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg",
+      "published_at": "2026-12-07T02:07:24+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Finans",
+      "category_slug": "finans",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "Türkiye'den KKTC seçimlerine ilişkin açıklama",
-      "title_tr": "Türkiye'den KKTC seçimlerine ilişkin açıklama",
-      "summary": "Dışişleri Bakanlığı: Ana vatan ve garantör Türkiye olarak, yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz",
-      "summary_tr": "Dışişleri Bakanlığı: Ana vatan ve garantör Türkiye olarak, yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz",
-      "long_summary": "Dışişleri Bakanlığı: Ana vatan ve garantör Türkiye olarak, yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz",
-      "long_summary_tr": "Dışişleri Bakanlığı: Ana vatan ve garantör Türkiye olarak, yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz",
+      "source": "Investing TR",
+      "title": "Ingenia Communities hissesi neden bugün sert düşüyor?",
+      "title_tr": "Ingenia Communities hissesi neden bugün sert düşüyor?",
+      "summary": "Ingenia Communities hissesi neden bugün sert düşüyor?",
+      "summary_tr": "Ingenia Communities hissesi neden bugün sert düşüyor?",
+      "long_summary": "Ingenia Communities hissesi neden bugün sert düşüyor?",
+      "long_summary_tr": "Ingenia Communities hissesi neden bugün sert düşüyor?",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Finansal piyasalar üzerinde etkili olması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Finansal piyasalarda volatilite artabilir"
       ],
-      "url": "https://www.haberturk.com/gundem/son-dakika-turkiye-den-kktc-secimlerine-iliskin-aciklama-3932823",
-      "image": "https://im.haberturk.com/l/2026/12/07/ver1796592489/3932823/jpg/1920x1080",
-      "published_at": "2026-12-06T21:27:58+00:00"
+      "url": "https://tr.investing.com/news/stock-market-news/ingenia-communities-hissesi-neden-bugun-sert-dusuyor-93CH-4184417",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg",
+      "published_at": "2026-12-07T01:51:26+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Investing TR",
+      "title": "%64 kazanç ve yeni zirve: Cuma’nın istihdam şokunu hiçe sayan yapay zeka hissesi",
+      "title_tr": "%64 kazanç ve yeni zirve: Cuma’nın istihdam şokunu hiçe sayan yapay zeka hissesi",
+      "summary": "%64 kazanç ve yeni zirve: Cuma’nın istihdam şokunu hiçe sayan yapay zeka hissesi",
+      "summary_tr": "%64 kazanç ve yeni zirve: Cuma’nın istihdam şokunu hiçe sayan yapay zeka hissesi",
+      "long_summary": "%64 kazanç ve yeni zirve: Cuma’nın istihdam şokunu hiçe sayan yapay zeka hissesi",
+      "long_summary_tr": "%64 kazanç ve yeni zirve: Cuma’nın istihdam şokunu hiçe sayan yapay zeka hissesi",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://tr.investing.com/news/stock-market-news/64-kazanc-ve-yeni-zirve-cumann-istihdam-sokunu-hice-sayan-yapay-zeka-hissesi-4184416",
+      "image": "https://content-media.investing.com/news/LYNXNPEB5S0BT_M.jpg",
+      "published_at": "2026-12-07T01:44:59+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Investing TR",
+      "title": "Warburg Pincus, Ingenia için teklifi geri çekti; hisseler sert düştü",
+      "title_tr": "Warburg Pincus, Ingenia için teklifi geri çekti; hisseler sert düştü",
+      "summary": "Warburg Pincus, Ingenia için teklifi geri çekti; hisseler sert düştü",
+      "summary_tr": "Warburg Pincus, Ingenia için teklifi geri çekti; hisseler sert düştü",
+      "long_summary": "Warburg Pincus, Ingenia için teklifi geri çekti; hisseler sert düştü",
+      "long_summary_tr": "Warburg Pincus, Ingenia için teklifi geri çekti; hisseler sert düştü",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://tr.investing.com/news/stock-market-news/warburg-pincus-ingenia-icin-teklifi-geri-cekti-hisseler-sert-dustu-4184414",
+      "image": "https://content-media.investing.com/news/LYNXMPEB2N09U_M.jpg",
+      "published_at": "2026-12-07T01:43:13+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Investing TR",
+      "title": "JPMorgan, 2027 için beş Avrupalı iş hizmetleri hissesini öne çıkardı",
+      "title_tr": "JPMorgan, 2027 için beş Avrupalı iş hizmetleri hissesini öne çıkardı",
+      "summary": "JPMorgan, 2027 için beş Avrupalı iş hizmetleri hissesini öne çıkardı",
+      "summary_tr": "JPMorgan, 2027 için beş Avrupalı iş hizmetleri hissesini öne çıkardı",
+      "long_summary": "JPMorgan, 2027 için beş Avrupalı iş hizmetleri hissesini öne çıkardı",
+      "long_summary_tr": "JPMorgan, 2027 için beş Avrupalı iş hizmetleri hissesini öne çıkardı",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://tr.investing.com/news/stock-market-news/jpmorgan-2027-icin-bes-avrupal-is-hizmetleri-hissesini-one-ckard-4184412",
+      "image": "https://content-media.investing.com/news/LYNXMPEB3R08Z_M.jpg",
+      "published_at": "2026-12-07T01:36:31+00:00"
     },
     {
       "origin": "yabanci",
@@ -161,87 +183,87 @@
       "category_slug": "dunya",
       "is_local": false,
       "source": "BBC World",
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "title_tr": "Watch: Destruction as tornadoes hit southern US states",
-      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "summary_tr": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "long_summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "long_summary_tr": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "title_tr": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "summary_tr": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "long_summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "long_summary_tr": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
       "why_important": [
         "Uluslararası dengeleri ilgilendirmesi"
       ],
       "possible_impacts": [
         "Uluslararası ilişkilerde dengeler değişebilir"
       ],
-      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/febd/live/bc624050-f1bb-11f1-a094-5fdc692f3e33.jpg",
-      "published_at": "2026-12-06T21:27:27+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "published_at": "2026-12-07T01:32:32+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Finans",
+      "category_slug": "finans",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "ABD: Hatalı hedefleme sonucu düştü",
-      "title_tr": "ABD: Hatalı hedefleme sonucu düştü",
-      "summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta bir F-16 pilotunun başka bir ABD uçağı tarafından hatalı hedefleme yapılması nedeniyle acil fırlatma sistemiyle uçaktan ayrıldığını açıkladı. Pilotun sağlık durumunun iyi olduğu, olayla ilgili soruşturmanın sürdüğü bildirildi",
-      "summary_tr": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta bir F-16 pilotunun başka bir ABD uçağı tarafından hatalı hedefleme yapılması nedeniyle acil fırlatma sistemiyle uçaktan ayrıldığını açıkladı. Pilotun sağlık durumunun iyi olduğu, olayla ilgili soruşturmanın sürdüğü bildirildi",
-      "long_summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta bir F-16 pilotunun başka bir ABD uçağı tarafından hatalı hedefleme yapılması nedeniyle acil fırlatma sistemiyle uçaktan ayrıldığını açıkladı. Pilotun sağlık durumunun iyi olduğu, olayla ilgili soruşturmanın sürdüğü bildirildi",
-      "long_summary_tr": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta bir F-16 pilotunun başka bir ABD uçağı tarafından hatalı hedefleme yapılması nedeniyle acil fırlatma sistemiyle uçaktan ayrıldığını açıkladı. Pilotun sağlık durumunun iyi olduğu, olayla ilgili soruşturmanın sürdüğü bildirildi",
+      "source": "Foreks",
+      "title": "Kar yağışı nedeniyle okulların tatil edildiği il ve ilçeler belli oldu",
+      "title_tr": "Kar yağışı nedeniyle okulların tatil edildiği il ve ilçeler belli oldu",
+      "summary": "Türkiye genelinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle 7 Aralık Pazartesi günü birçok ilde eğitime ara verildi. İçişleri Bakanı Mustafa Çiftçi, 11 ilin tamamında ve 19 ilin bazı ...",
+      "summary_tr": "Türkiye genelinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle 7 Aralık Pazartesi günü birçok ilde eğitime ara verildi. İçişleri Bakanı Mustafa Çiftçi, 11 ilin tamamında ve 19 ilin bazı ...",
+      "long_summary": "Türkiye genelinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle 7 Aralık Pazartesi günü birçok ilde eğitime ara verildi. İçişleri Bakanı Mustafa Çiftçi, 11 ilin tamamında ve 19 ilin bazı ...",
+      "long_summary_tr": "Türkiye genelinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle 7 Aralık Pazartesi günü birçok ilde eğitime ara verildi. İçişleri Bakanı Mustafa Çiftçi, 11 ilin tamamında ve 19 ilin bazı ...",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Finansal piyasalar üzerinde etkili olması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Finansal piyasalarda volatilite artabilir"
       ],
-      "url": "https://www.haberturk.com/dunya/abd-hatali-hedefleme-sonucu-dustu-3932822",
-      "image": "https://im.haberturk.com/l/2026/12/07/ver1796592250/3932822/jpg/1920x1080",
-      "published_at": "2026-12-06T21:24:10+00:00"
+      "url": "https://www.foreks.com/haber/detay/6b160b0a5623134edb2d73ff/PICNEWS/tr/kar-yagisi-nedeniyle-okullarin-tatil-edildigi-il-ve-ilceler-belli-oldu-07-12-26/",
+      "image": "https://news-files.foreks.com/images/3c406296980c42eca5dc73a581772194.jpeg",
+      "published_at": "2026-12-07T01:25:30+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Finans",
+      "category_slug": "finans",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "Kar İstanbul'a geldi; Valilik'ten tedbir açıklaması",
-      "title_tr": "Kar İstanbul'a geldi; Valilik'ten tedbir açıklaması",
-      "summary": "İstanbul'da başlayan kar yağışı, muhtelif ilçelerde aralıklarla etkili oluyor. İstanbul Valiliği'nden yapılan açıklamada kar yağışına karşı tüm tedbirlerin alındığı bildirildi. Vali Davut Gül ise kentte bugün hayatı olumsuz etkileyecek derecede kar yağışı beklenmediği için eğitim ve öğretime devam edileceğini duyurdu",
-      "summary_tr": "İstanbul'da başlayan kar yağışı, muhtelif ilçelerde aralıklarla etkili oluyor. İstanbul Valiliği'nden yapılan açıklamada kar yağışına karşı tüm tedbirlerin alındığı bildirildi. Vali Davut Gül ise kentte bugün hayatı olumsuz etkileyecek derecede kar yağışı beklenmediği için eğitim ve öğretime devam edileceğini duyurdu",
-      "long_summary": "İstanbul'da başlayan kar yağışı, muhtelif ilçelerde aralıklarla etkili oluyor. İstanbul Valiliği'nden yapılan açıklamada kar yağışına karşı tüm tedbirlerin alındığı bildirildi. Vali Davut Gül ise kentte bugün hayatı olumsuz etkileyecek derecede kar yağışı beklenmediği için eğitim ve öğretime devam edileceğini duyurdu",
-      "long_summary_tr": "İstanbul'da başlayan kar yağışı, muhtelif ilçelerde aralıklarla etkili oluyor. İstanbul Valiliği'nden yapılan açıklamada kar yağışına karşı tüm tedbirlerin alındığı bildirildi. Vali Davut Gül ise kentte bugün hayatı olumsuz etkileyecek derecede kar yağışı beklenmediği için eğitim ve öğretime devam edileceğini duyurdu",
+      "source": "Foreks",
+      "title": "Vali Gül açıkladı: İstanbul'un 2 ilçesinde okullar tatil edildi",
+      "title_tr": "Vali Gül açıkladı: İstanbul'un 2 ilçesinde okullar tatil edildi",
+      "summary": "İstanbul'da gece saatlerinde etkisini artıran kar yağışı nedeniyle Çatalca ve Silivri ilçelerinde 7 Aralık Pazartesi günü eğitim ve öğretime bir gün süreyle ara verildi.",
+      "summary_tr": "İstanbul'da gece saatlerinde etkisini artıran kar yağışı nedeniyle Çatalca ve Silivri ilçelerinde 7 Aralık Pazartesi günü eğitim ve öğretime bir gün süreyle ara verildi.",
+      "long_summary": "İstanbul'da gece saatlerinde etkisini artıran kar yağışı nedeniyle Çatalca ve Silivri ilçelerinde 7 Aralık Pazartesi günü eğitim ve öğretime bir gün süreyle ara verildi.",
+      "long_summary_tr": "İstanbul'da gece saatlerinde etkisini artıran kar yağışı nedeniyle Çatalca ve Silivri ilçelerinde 7 Aralık Pazartesi günü eğitim ve öğretime bir gün süreyle ara verildi.",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Finansal piyasalar üzerinde etkili olması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Finansal piyasalarda volatilite artabilir"
       ],
-      "url": "https://www.haberturk.com/gundem/kar-istanbul-a-geldi-valilik-ten-tedbir-aciklamasi-3932809",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796586047/3932809/jpg/1920x1080",
-      "published_at": "2026-12-06T21:24:01+00:00"
+      "url": "https://www.foreks.com/haber/detay/6b1608385623134edb2d73f6/PICNEWS/tr/vali-gul-acikladi-istanbul-un-2-ilcesinde-okullar-tatil-edildi-07-12-26/",
+      "image": "https://news-files.foreks.com/images/05aacc48db094a8c990c0ba825be8548.jpeg",
+      "published_at": "2026-12-07T01:13:28+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Finans",
+      "category_slug": "finans",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "Kayseri'de bugün okullar tatil mi?",
-      "title_tr": "Kayseri'de bugün okullar tatil mi?",
-      "summary": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
-      "summary_tr": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
-      "long_summary": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
-      "long_summary_tr": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
+      "source": "Investing TR",
+      "title": "Qantas, 105 milyon Avustralya dolarlık COVID uçuş kredisi davası için mahkeme onayı aldı",
+      "title_tr": "Qantas, 105 milyon Avustralya dolarlık COVID uçuş kredisi davası için mahkeme onayı aldı",
+      "summary": "Qantas, 105 milyon Avustralya dolarlık COVID uçuş kredisi davası için mahkeme onayı aldı",
+      "summary_tr": "Qantas, 105 milyon Avustralya dolarlık COVID uçuş kredisi davası için mahkeme onayı aldı",
+      "long_summary": "Qantas, 105 milyon Avustralya dolarlık COVID uçuş kredisi davası için mahkeme onayı aldı",
+      "long_summary_tr": "Qantas, 105 milyon Avustralya dolarlık COVID uçuş kredisi davası için mahkeme onayı aldı",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Finansal piyasalar üzerinde etkili olması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Finansal piyasalarda volatilite artabilir"
       ],
-      "url": "https://www.haberturk.com/bilgi/kayseri-de-yarin-okullar-tatil-mi-7-aralik-pazartesi-kayseri-valiligi-kar-tatili-aciklamasi-geldi-mi-3932764",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796569610/3932764/jpg/1920x1080",
-      "published_at": "2026-12-06T21:23:54+00:00"
+      "url": "https://tr.investing.com/news/stock-market-news/qantas-105-milyon-avustralya-dolarlk-covid-ucus-kredisi-davas-icin-mahkeme-onay-ald-4184409",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg",
+      "published_at": "2026-12-07T01:08:04+00:00"
     },
     {
       "origin": "turkiye",
@@ -251,10 +273,10 @@
       "source": "Habertürk",
       "title": "KKTC'de seçim sonuçları açıklandı",
       "title_tr": "KKTC'de seçim sonuçları açıklandı",
-      "summary": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor",
-      "summary_tr": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor",
-      "long_summary": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor",
-      "long_summary_tr": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor",
+      "summary": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor. Yarışı önde sürdüren CTP Genel Başkanı Sıla Usar İncirli, \"Hükümeti kurmak için yarından itibaren çalışmaya başlayacağız\" dedi",
+      "summary_tr": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor. Yarışı önde sürdüren CTP Genel Başkanı Sıla Usar İncirli, \"Hükümeti kurmak için yarından itibaren çalışmaya başlayacağız\" dedi",
+      "long_summary": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor. Yarışı önde sürdüren CTP Genel Başkanı Sıla Usar İncirli, \"Hükümeti kurmak için yarından itibaren çalışmaya başlayacağız\" dedi",
+      "long_summary_tr": "Kuzey Kıbrıs Türk Cumhuriyeti’nde (KKTC) gerçekleştirilen milletvekilliği genel seçimlerinin resmi olmayan sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,21 ile ilk sırada yer alırken, Ulusal Birlik Partisi (UBP) yüzde 31,78 ile ikinci sırada bulunuyor. Yarışı önde sürdüren CTP Genel Başkanı Sıla Usar İncirli, \"Hükümeti kurmak için yarından itibaren çalışmaya başlayacağız\" dedi",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
@@ -262,30 +284,316 @@
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
       "url": "https://www.haberturk.com/dunya/kktc-de-secim-sonuclari-aciklandi-3932821",
-      "image": "https://im.haberturk.com/l/2026/12/07/ver1796591947/3932821/jpg/1920x1080",
-      "published_at": "2026-12-06T21:19:54+00:00"
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796597524/3932821/jpg/1920x1080",
+      "published_at": "2026-12-07T01:01:41+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "İstanbul'da 2 ilçede okullar tatil",
+      "title_tr": "İstanbul'da 2 ilçede okullar tatil",
+      "summary": "İstanbul'da etkili olan olumsuz hava koşulları nedeniyle Çatalca ve Silivri'de 7 Aralık Pazartesi günü eğitim-öğretime 1 gün süreyle ara verildi. İstanbul Valisi Davut Gül, iki ilçede görev yapan hamile, engelli ve kronik rahatsızlığı bulunan kamu personelinin de idari izinli sayılacağını açıkladı.",
+      "summary_tr": "İstanbul'da etkili olan olumsuz hava koşulları nedeniyle Çatalca ve Silivri'de 7 Aralık Pazartesi günü eğitim-öğretime 1 gün süreyle ara verildi. İstanbul Valisi Davut Gül, iki ilçede görev yapan hamile, engelli ve kronik rahatsızlığı bulunan kamu personelinin de idari izinli sayılacağını açıkladı.",
+      "long_summary": "İstanbul'da etkili olan olumsuz hava koşulları nedeniyle Çatalca ve Silivri'de 7 Aralık Pazartesi günü eğitim-öğretime 1 gün süreyle ara verildi. İstanbul Valisi Davut Gül, iki ilçede görev yapan hamile, engelli ve kronik rahatsızlığı bulunan kamu personelinin de idari izinli sayılacağını açıkladı.",
+      "long_summary_tr": "İstanbul'da etkili olan olumsuz hava koşulları nedeniyle Çatalca ve Silivri'de 7 Aralık Pazartesi günü eğitim-öğretime 1 gün süreyle ara verildi. İstanbul Valisi Davut Gül, iki ilçede görev yapan hamile, engelli ve kronik rahatsızlığı bulunan kamu personelinin de idari izinli sayılacağını açıkladı.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/son-dakika-istanbul-da-2-ilcede-okullar-tatil-3932836",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796604904/3932836/jpg/1920x1080",
+      "published_at": "2026-12-07T00:55:25+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Dünya",
+      "category_slug": "dunya",
+      "is_local": false,
+      "source": "BBC World",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "title_tr": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "summary_tr": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "long_summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "long_summary_tr": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "why_important": [
+        "Uluslararası dengeleri ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Uluslararası ilişkilerde dengeler değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+      "published_at": "2026-12-07T00:45:21+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "Trump wins third UK Championship title",
+      "title_tr": "Trump wins third UK Championship title",
+      "summary": "Judd Trump sweeps to a 10-6 victory over China's Wu Yize in the final of the UK Championships at the York Barbican. The 37-year-old Englishman has now won three UK titles and will rise to third in the rankings.",
+      "summary_tr": "Judd Trump sweeps to a 10-6 victory over China's Wu Yize in the final of the UK Championships at the York Barbican. The 37-year-old Englishman has now won three UK titles and will rise to third in the rankings.",
+      "long_summary": "Judd Trump sweeps to a 10-6 victory over China's Wu Yize in the final of the UK Championships at the York Barbican. The 37-year-old Englishman has now won three UK titles and will rise to third in the rankings.",
+      "long_summary_tr": "Judd Trump sweeps to a 10-6 victory over China's Wu Yize in the final of the UK Championships at the York Barbican. The 37-year-old Englishman has now won three UK titles and will rise to third in the rankings.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9df/live/4d4a09c0-f1d2-11f1-99a1-253766e7ad8b.jpg",
+      "published_at": "2026-12-07T00:17:33+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Birçok ilde eğitime kar engeli",
+      "title_tr": "Birçok ilde eğitime kar engeli",
+      "summary": "İçişleri Bakanı Çiftçi, olumsuz hava koşulları nedeniyle Bayburt, Düzce, Erzurum, Gümüşhane, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğde ve Sivas'ta 7 Aralık Pazartesi günü eğitim öğretime ara verildiğini bildirdi",
+      "summary_tr": "İçişleri Bakanı Çiftçi, olumsuz hava koşulları nedeniyle Bayburt, Düzce, Erzurum, Gümüşhane, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğde ve Sivas'ta 7 Aralık Pazartesi günü eğitim öğretime ara verildiğini bildirdi",
+      "long_summary": "İçişleri Bakanı Çiftçi, olumsuz hava koşulları nedeniyle Bayburt, Düzce, Erzurum, Gümüşhane, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğde ve Sivas'ta 7 Aralık Pazartesi günü eğitim öğretime ara verildiğini bildirdi",
+      "long_summary_tr": "İçişleri Bakanı Çiftçi, olumsuz hava koşulları nedeniyle Bayburt, Düzce, Erzurum, Gümüşhane, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğde ve Sivas'ta 7 Aralık Pazartesi günü eğitim öğretime ara verildiğini bildirdi",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/bircok-ilde-egitime-kar-engeli-3932791",
+      "image": "https://im.haberturk.com/l/2026/12/06/ver1796580872/3932791/jpg/1920x1080",
+      "published_at": "2026-12-07T00:08:58+00:00"
     },
     {
       "origin": "turkiye",
       "category": "Finans",
       "category_slug": "finans",
       "is_local": false,
-      "source": "Bloomberg HT",
-      "title": "Resmi Gazete'de bugün (07.12.2026)",
-      "title_tr": "Resmi Gazete'de bugün (07.12.2026)",
-      "summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
-      "summary_tr": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
-      "long_summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
-      "long_summary_tr": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+      "source": "Investing TR",
+      "title": "DOJ, Alice Huang’ı yabancı ajan bağlantısı iddiasıyla soruşturuyor",
+      "title_tr": "DOJ, Alice Huang’ı yabancı ajan bağlantısı iddiasıyla soruşturuyor",
+      "summary": "DOJ, Alice Huang’ı yabancı ajan bağlantısı iddiasıyla soruşturuyor",
+      "summary_tr": "DOJ, Alice Huang’ı yabancı ajan bağlantısı iddiasıyla soruşturuyor",
+      "long_summary": "DOJ, Alice Huang’ı yabancı ajan bağlantısı iddiasıyla soruşturuyor",
+      "long_summary_tr": "DOJ, Alice Huang’ı yabancı ajan bağlantısı iddiasıyla soruşturuyor",
       "why_important": [
         "Finansal piyasalar üzerinde etkili olması"
       ],
       "possible_impacts": [
         "Finansal piyasalarda volatilite artabilir"
       ],
-      "url": "https://www.bloomberght.com/resmi-gazete-de-bugun-07122026-3796727",
-      "image": "https://geoim.bloomberght.com/l/2026/12/07/ver1796591962/3796727/jpg/1280x720",
-      "published_at": "2026-12-06T21:18:50+00:00"
+      "url": "https://tr.investing.com/news/stock-market-news/doj-alice-huang-yabanc-ajan-baglants-iddiasyla-sorusturuyor-4184399",
+      "image": "https://content-media.investing.com/news/LYNXNPEB660A4_M.jpg",
+      "published_at": "2026-12-07T00:04:28+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "Were Sunderland 'lucky' with penalty decisions?",
+      "title_tr": "Were Sunderland 'lucky' with penalty decisions?",
+      "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "summary_tr": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "long_summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "long_summary_tr": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57f/live/f7954d30-f1ce-11f1-99a1-253766e7ad8b.jpg",
+      "published_at": "2026-12-07T00:03:34+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Investing TR",
+      "title": "Nvidia soruşturması yatıştı, Fed faiz kararı gündemde",
+      "title_tr": "Nvidia soruşturması yatıştı, Fed faiz kararı gündemde",
+      "summary": "Nvidia soruşturması yatıştı, Fed faiz kararı gündemde",
+      "summary_tr": "Nvidia soruşturması yatıştı, Fed faiz kararı gündemde",
+      "long_summary": "Nvidia soruşturması yatıştı, Fed faiz kararı gündemde",
+      "long_summary_tr": "Nvidia soruşturması yatıştı, Fed faiz kararı gündemde",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://tr.investing.com/news/stock-market-news/nvidia-sorusturmas-yatst-fed-faiz-karar-gundemde-4184396",
+      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
+      "published_at": "2026-12-07T00:00:06+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Bakım merkezinde dehşete düşüren ölüm!",
+      "title_tr": "Bakım merkezinde dehşete düşüren ölüm!",
+      "summary": "Konya'nın Akşehir ilçesinde özel bakım ve rehabilitasyon merkezinde iple bağlandığı tekerlekli sandalyede nefessiz kalarak hayatını kaybeden özel gereksinimli 16 yaşındaki Umut Erol'un babası Maksut Erol, “Oğlumu ipe bağlamışlar. Boynundan bile bağlamışlar. Böyle bir şey yok. Bizim buralarda ayıptır söylemesi hayvanı bağlamazlar ki ızdırap çekmesin. Bilmiyorum bundan sonra nice sahipsiz kişiler var, çocuklar var orada.” dedi. Konya Valiliği, olaya ilişkin adli ve idari sürecin titizlikle yürütüldüğünü bildirdi",
+      "summary_tr": "Konya'nın Akşehir ilçesinde özel bakım ve rehabilitasyon merkezinde iple bağlandığı tekerlekli sandalyede nefessiz kalarak hayatını kaybeden özel gereksinimli 16 yaşındaki Umut Erol'un babası Maksut Erol, “Oğlumu ipe bağlamışlar. Boynundan bile bağlamışlar. Böyle bir şey yok. Bizim buralarda ayıptır söylemesi hayvanı bağlamazlar ki ızdırap çekmesin. Bilmiyorum bundan sonra nice sahipsiz kişiler var, çocuklar var orada.” dedi. Konya Valiliği, olaya ilişkin adli ve idari sürecin titizlikle yürütüldüğünü bildirdi",
+      "long_summary": "Konya'nın Akşehir ilçesinde özel bakım ve rehabilitasyon merkezinde iple bağlandığı tekerlekli sandalyede nefessiz kalarak hayatını kaybeden özel gereksinimli 16 yaşındaki Umut Erol'un babası Maksut Erol, “Oğlumu ipe bağlamışlar. Boynundan bile bağlamışlar. Böyle bir şey yok. Bizim buralarda ayıptır söylemesi hayvanı bağlamazlar ki ızdırap çekmesin. Bilmiyorum bundan sonra nice sahipsiz kişiler var, çocuklar var orada.” dedi. Konya Valiliği, olaya ilişkin adli ve idari sürecin titizlikle",
+      "long_summary_tr": "Konya'nın Akşehir ilçesinde özel bakım ve rehabilitasyon merkezinde iple bağlandığı tekerlekli sandalyede nefessiz kalarak hayatını kaybeden özel gereksinimli 16 yaşındaki Umut Erol'un babası Maksut Erol, “Oğlumu ipe bağlamışlar. Boynundan bile bağlamışlar. Böyle bir şey yok. Bizim buralarda ayıptır söylemesi hayvanı bağlamazlar ki ızdırap çekmesin. Bilmiyorum bundan sonra nice sahipsiz kişiler var, çocuklar var orada.” dedi. Konya Valiliği, olaya ilişkin adli ve idari sürecin titizlikle",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/konya-da-bakim-merkezinde-olume-sorusturma-3932798",
+      "image": "https://im.haberturk.com/l/2026/12/06/ver1796600802/3932798/jpg/1920x1080",
+      "published_at": "2026-12-06T23:47:13+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "Can anyone catch Arsenal in Premier League title race?",
+      "title_tr": "Can anyone catch Arsenal in Premier League title race?",
+      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "summary_tr": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "long_summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "long_summary_tr": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg",
+      "published_at": "2026-12-06T23:45:07+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "Sky Sports",
+      "title": "O'Sullivan to open 2027 Masters against reigning champion Wilson",
+      "title_tr": "O'Sullivan to open 2027 Masters against reigning champion Wilson",
+      "summary": "Record eight-time Masters winner Ronnie O'Sullivan has been drawn against defending champion Kyren Wilson in the opening round of the 2027 tournament.",
+      "summary_tr": "Record eight-time Masters winner Ronnie O'Sullivan has been drawn against defending champion Kyren Wilson in the opening round of the 2027 tournament.",
+      "long_summary": "Record eight-time Masters winner Ronnie O'Sullivan has been drawn against defending champion Kyren Wilson in the opening round of the 2027 tournament.",
+      "long_summary_tr": "Record eight-time Masters winner Ronnie O'Sullivan has been drawn against defending champion Kyren Wilson in the opening round of the 2027 tournament.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.skysports.com/snooker/news/12040/13620950/masters-2027-snooker-ronnie-osullivan-drawn-against-defending-champion-kyren-wilson-in-first-round",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-ronnie-o-sullivan_7419831.jpg?20261129171522",
+      "published_at": "2026-12-06T23:45:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "title_tr": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "summary_tr": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "long_summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "long_summary_tr": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adfb/live/75096820-f1c8-11f1-99b6-a35a62fa4264.png",
+      "published_at": "2026-12-06T23:27:20+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Savunma / Askeri",
+      "category_slug": "savunma_askeri",
+      "is_local": false,
+      "source": "Defense News",
+      "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+      "title_tr": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+      "summary": "The global arms industry had its best year ever in 2025, with combined revenue for the world’s 100 largest arms manufacturers rising 7.7% from year earlier to a record $766 billion.",
+      "summary_tr": "The global arms industry had its best year ever in 2025, with combined revenue for the world’s 100 largest arms manufacturers rising 7.7% from year earlier to a record $766 billion.",
+      "long_summary": "The global arms industry had its best year ever in 2025, with combined revenue for the world’s 100 largest arms manufacturers rising 7.7% from year earlier to a record $766 billion.",
+      "long_summary_tr": "The global arms industry had its best year ever in 2025, with combined revenue for the world’s 100 largest arms manufacturers rising 7.7% from year earlier to a record $766 billion.",
+      "why_important": [
+        "Ulusal veya bölgesel güvenlikle ilgili olması"
+      ],
+      "possible_impacts": [
+        "Bölgesel güvenlik dengeleri etkilenebilir"
+      ],
+      "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+      "image": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2234156214.jpg",
+      "published_at": "2026-12-06T23:01:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "Sky Sports",
+      "title": "Woods 'wants to climb again' but has lots to improve after golf return",
+      "title_tr": "Woods 'wants to climb again' but has lots to improve after golf return",
+      "summary": "Tiger Woods says he \"wants to climb again\" after returning to professional golf for the first time in over two years - but knows there are plenty of areas he needs to improve after finishing last at the Hero World Challenge.",
+      "summary_tr": "Tiger Woods says he \"wants to climb again\" after returning to professional golf for the first time in over two years - but knows there are plenty of areas he needs to improve after finishing last at the Hero World Challenge.",
+      "long_summary": "Tiger Woods says he \"wants to climb again\" after returning to professional golf for the first time in over two years - but knows there are plenty of areas he needs to improve after finishing last at the Hero World Challenge.",
+      "long_summary_tr": "Tiger Woods says he \"wants to climb again\" after returning to professional golf for the first time in over two years - but knows there are plenty of areas he needs to improve after finishing last at the Hero World Challenge.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.skysports.com/golf/news/12040/13621014/tiger-woods-wants-to-climb-again-but-knows-there-is-lots-of-work-to-do-after-finishing-last-on-pga-tour-golf-return",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tiger-woods-hero-world-challenge_7426647.jpg?20261206215630",
+      "published_at": "2026-12-06T23:00:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Kafa kafaya çarpıştılar! 2 ölü, 4 yaralı",
+      "title_tr": "Kafa kafaya çarpıştılar! 2 ölü, 4 yaralı",
+      "summary": "Çankırı'da iki otomobilin kafa kafaya çarpıştığı feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
+      "summary_tr": "Çankırı'da iki otomobilin kafa kafaya çarpıştığı feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
+      "long_summary": "Çankırı'da iki otomobilin kafa kafaya çarpıştığı feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
+      "long_summary_tr": "Çankırı'da iki otomobilin kafa kafaya çarpıştığı feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/cankiri-da-otomobiller-kafa-kafaya-carpisti-2-olu-4-yarali-3932832",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796597751/3932832/jpg/1920x1080",
+      "published_at": "2026-12-06T22:56:09+00:00"
     },
     {
       "origin": "turkiye",
@@ -307,7 +615,7 @@
       ],
       "url": "https://www.ntv.com.tr/turkiye/bircok-il-ve-ilcede-egitime-kar-engeli-1754236",
       "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
-      "published_at": "2026-12-06T21:18:03+00:00"
+      "published_at": "2026-12-06T22:55:19+00:00"
     },
     {
       "origin": "yabanci",
@@ -315,637 +623,21 @@
       "category_slug": "spor",
       "is_local": false,
       "source": "Sky Sports",
-      "title": "Arteta defends Arsenal's winless run amid calls for January signings",
-      "title_tr": "Arteta defends Arsenal's winless run amid calls for January signings",
-      "summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
-      "summary_tr": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
-      "long_summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
-      "long_summary_tr": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
+      "title": "Trump holds off Wu fightback to claim third UK Championship title",
+      "title_tr": "Trump holds off Wu fightback to claim third UK Championship title",
+      "summary": "Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Championship title with a 10-6 win in the final at the Barbican Centre in York.",
+      "summary_tr": "Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Championship title with a 10-6 win in the final at the Barbican Centre in York.",
+      "long_summary": "Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Championship title with a 10-6 win in the final at the Barbican Centre in York.",
+      "long_summary_tr": "Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Championship title with a 10-6 win in the final at the Barbican Centre in York.",
       "why_important": [
         "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
         "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.skysports.com/football/news/12040/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-arteta-mikel-arsenal_7426619.jpg?20261206210634",
-      "published_at": "2026-12-06T21:15:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "İpek Öz, WTA Quito Open'da şampiyon!",
-      "title_tr": "İpek Öz, WTA Quito Open'da şampiyon!",
-      "summary": "Milli tenisçi İpek Öz, Ekvador’un başkenti Quito’da düzenlenen WTA 125 Quito Open turnuvasında tekler şampiyonu oldu.",
-      "summary_tr": "Milli tenisçi İpek Öz, Ekvador’un başkenti Quito’da düzenlenen WTA 125 Quito Open turnuvasında tekler şampiyonu oldu.",
-      "long_summary": "Milli tenisçi İpek Öz, Ekvador’un başkenti Quito’da düzenlenen WTA 125 Quito Open turnuvasında tekler şampiyonu oldu.",
-      "long_summary_tr": "Milli tenisçi İpek Öz, Ekvador’un başkenti Quito’da düzenlenen WTA 125 Quito Open turnuvasında tekler şampiyonu oldu.",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/spor/milli-tenisci-ipek-oz-wta-125-quito-open-da-sampiyon-oldu-3932820",
-      "image": "https://im.haberturk.com/l/2026/12/07/ver1796591617/3932820/jpg/1920x1080",
-      "published_at": "2026-12-06T21:14:58+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Marmara'nın doğusunda kuvvetli kar yağışı bekleniyor",
-      "title_tr": "Marmara'nın doğusunda kuvvetli kar yağışı bekleniyor",
-      "summary": "Türkiye'yi etkisi altına alan soğuk ve yağışlı hava, yurdun batı bölgelerinde çarşamba gününe kadar etkili olacak. Marmara'nın doğusunda ise kuvvetli kar yağışı bekleniyor. Habertürk Meteoroloji Mühendisi Hüseyin Öztel yazdı",
-      "summary_tr": "Türkiye'yi etkisi altına alan soğuk ve yağışlı hava, yurdun batı bölgelerinde çarşamba gününe kadar etkili olacak. Marmara'nın doğusunda ise kuvvetli kar yağışı bekleniyor. Habertürk Meteoroloji Mühendisi Hüseyin Öztel yazdı",
-      "long_summary": "Türkiye'yi etkisi altına alan soğuk ve yağışlı hava, yurdun batı bölgelerinde çarşamba gününe kadar etkili olacak. Marmara'nın doğusunda ise kuvvetli kar yağışı bekleniyor. Habertürk Meteoroloji Mühendisi Hüseyin Öztel yazdı",
-      "long_summary_tr": "Türkiye'yi etkisi altına alan soğuk ve yağışlı hava, yurdun batı bölgelerinde çarşamba gününe kadar etkili olacak. Marmara'nın doğusunda ise kuvvetli kar yağışı bekleniyor. Habertürk Meteoroloji Mühendisi Hüseyin Öztel yazdı",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/marmara-nin-dogusunda-kuvvetli-kar-yagisi-bekleniyor-3932782",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796577363/3932782/jpg/1920x1080",
-      "published_at": "2026-12-06T21:14:43+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Yalova’dan Umreciler Dualarla Uğurlandı",
-      "title_tr": "Yalova’dan Umreciler Dualarla Uğurlandı",
-      "summary": "Yalova İl Müftülüğü tarafından düzenlenen uğurlama programıyla 33. Tur umre kafilesi kutsal topraklara yolcu edildi.",
-      "summary_tr": "Yalova İl Müftülüğü tarafından düzenlenen uğurlama programıyla 33. Tur umre kafilesi kutsal topraklara yolcu edildi.",
-      "long_summary": "Yalova İl Müftülüğü tarafından düzenlenen uğurlama programıyla 33. Tur umre kafilesi kutsal topraklara yolcu edildi.",
-      "long_summary_tr": "Yalova İl Müftülüğü tarafından düzenlenen uğurlama programıyla 33. Tur umre kafilesi kutsal topraklara yolcu edildi.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/yalovadan-umreciler-dualarla-ugurlandi",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/haber/yalovadan-umreciler-dualarla-ugurlandi-2.jpg",
-      "published_at": "2026-12-06T21:10:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Yalova’da Üç Mahallede Yol ve Altyapı Çalışması",
-      "title_tr": "Yalova’da Üç Mahallede Yol ve Altyapı Çalışması",
-      "summary": "Yalova Belediyesi, Dere, Bahçelievler ve Gaziosmanpaşa mahallelerinde yol yenileme, parke taşı döşeme ve baca yükseltme çalışmalarını sürdürüyor.",
-      "summary_tr": "Yalova Belediyesi, Dere, Bahçelievler ve Gaziosmanpaşa mahallelerinde yol yenileme, parke taşı döşeme ve baca yükseltme çalışmalarını sürdürüyor.",
-      "long_summary": "Yalova Belediyesi, Dere, Bahçelievler ve Gaziosmanpaşa mahallelerinde yol yenileme, parke taşı döşeme ve baca yükseltme çalışmalarını sürdürüyor.",
-      "long_summary_tr": "Yalova Belediyesi, Dere, Bahçelievler ve Gaziosmanpaşa mahallelerinde yol yenileme, parke taşı döşeme ve baca yükseltme çalışmalarını sürdürüyor.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/yalovada-uc-mahallede-yol-ve-altyapi-calismasi",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/haber/yalovada-uc-mahallede-yol-ve-altyapi-calismasi-5.jpg",
-      "published_at": "2026-12-06T21:09:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Yalova’da unutulmaya yüz tutan ipek halı dokumacılığını yaşatıyorlar",
-      "title_tr": "Yalova’da unutulmaya yüz tutan ipek halı dokumacılığını yaşatıyorlar",
-      "summary": "Yalova'nın Sugören köyünde yaklaşık 1960'lı yıllarda yün halı dokumacılığıyla başlayan gelenek, ilerleyen yıllarda ipek halı üretimine dönüştü.",
-      "summary_tr": "Yalova'nın Sugören köyünde yaklaşık 1960'lı yıllarda yün halı dokumacılığıyla başlayan gelenek, ilerleyen yıllarda ipek halı üretimine dönüştü.",
-      "long_summary": "Yalova'nın Sugören köyünde yaklaşık 1960'lı yıllarda yün halı dokumacılığıyla başlayan gelenek, ilerleyen yıllarda ipek halı üretimine dönüştü.",
-      "long_summary_tr": "Yalova'nın Sugören köyünde yaklaşık 1960'lı yıllarda yün halı dokumacılığıyla başlayan gelenek, ilerleyen yıllarda ipek halı üretimine dönüştü.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/yalovada-unutulmaya-yuz-tutan-ipek-hali-dokumaciligini-yasatiyorlar",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/haber/yalovada-unutulmaya-yuz-tutan-ipek-hali-dokumaciligini-yasatiyorlar-3.jpg",
-      "published_at": "2026-12-06T21:08:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Kahreden detaylar! Eşinin doğum günü sürprizinde uçağın pervanesine çarpmış!",
-      "title_tr": "Kahreden detaylar! Eşinin doğum günü sürprizinde uçağın pervanesine çarpmış!",
-      "summary": "Adana'da tek motorlu uçaktan indiği sırada çalışır durumdaki pervaneye çarparak hayatını kaybeden Ersan Uslu Şan, gözyaşlarıyla son yolculuğuna uğurlandı. Olayda ise kahreden detaylar ortaya çıktı. Buna göre Şan'ın, eşinin hazırladığı doğum günü sürprizinde uçağa bindiği öğrenildi. Jandarma ekiplerince gözaltına alındıktan sonra mahkemeye sevk edilen pilot, adli kontrol şartıyla serbest bırakıldı",
-      "summary_tr": "Adana'da tek motorlu uçaktan indiği sırada çalışır durumdaki pervaneye çarparak hayatını kaybeden Ersan Uslu Şan, gözyaşlarıyla son yolculuğuna uğurlandı. Olayda ise kahreden detaylar ortaya çıktı. Buna göre Şan'ın, eşinin hazırladığı doğum günü sürprizinde uçağa bindiği öğrenildi. Jandarma ekiplerince gözaltına alındıktan sonra mahkemeye sevk edilen pilot, adli kontrol şartıyla serbest bırakıldı",
-      "long_summary": "Adana'da tek motorlu uçaktan indiği sırada çalışır durumdaki pervaneye çarparak hayatını kaybeden Ersan Uslu Şan, gözyaşlarıyla son yolculuğuna uğurlandı. Olayda ise kahreden detaylar ortaya çıktı. Buna göre Şan'ın, eşinin hazırladığı doğum günü sürprizinde uçağa bindiği öğrenildi. Jandarma ekiplerince gözaltına alındıktan sonra mahkemeye sevk edilen pilot, adli kontrol şartıyla serbest bırakıldı",
-      "long_summary_tr": "Adana'da tek motorlu uçaktan indiği sırada çalışır durumdaki pervaneye çarparak hayatını kaybeden Ersan Uslu Şan, gözyaşlarıyla son yolculuğuna uğurlandı. Olayda ise kahreden detaylar ortaya çıktı. Buna göre Şan'ın, eşinin hazırladığı doğum günü sürprizinde uçağa bindiği öğrenildi. Jandarma ekiplerince gözaltına alındıktan sonra mahkemeye sevk edilen pilot, adli kontrol şartıyla serbest bırakıldı",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/son-dakika-haberi-pilot-gozaltinda-kahreden-detaylar-esinin-dogum-gunu-surprizinde-ucagin-pervanesine-carpmis-3932713",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796550578/3932713/jpg/1920x1080",
-      "published_at": "2026-12-06T21:07:19+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Yalova Güzel Sanatlar Lisesinde İlk Yardım Eğitimi",
-      "title_tr": "Yalova Güzel Sanatlar Lisesinde İlk Yardım Eğitimi",
-      "summary": "Yalova Güzel Sanatlar Lisesi öğrencilerine “Çocuklarımız İlk Yardımla Daha Güvende” projesi kapsamında ilk yardım farkındalık eğitimi verildi.",
-      "summary_tr": "Yalova Güzel Sanatlar Lisesi öğrencilerine “Çocuklarımız İlk Yardımla Daha Güvende” projesi kapsamında ilk yardım farkındalık eğitimi verildi.",
-      "long_summary": "Yalova Güzel Sanatlar Lisesi öğrencilerine “Çocuklarımız İlk Yardımla Daha Güvende” projesi kapsamında ilk yardım farkındalık eğitimi verildi.",
-      "long_summary_tr": "Yalova Güzel Sanatlar Lisesi öğrencilerine “Çocuklarımız İlk Yardımla Daha Güvende” projesi kapsamında ilk yardım farkındalık eğitimi verildi.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/yalova-guzel-sanatlar-lisesinde-ilk-yardim-egitimi",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/haber/yalova-guzel-sanatlar-lisesinde-ilk-yardim-egitimi-2.jpg",
-      "published_at": "2026-12-06T21:07:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Yalova Arıcılığında Yeni Hedef Üretim ve Markalaşma",
-      "title_tr": "Yalova Arıcılığında Yeni Hedef Üretim ve Markalaşma",
-      "summary": "Yalova Arıcılar Birliği Başkanı Hakan Gündüz, gerçekleştirilen röportajda 2026 yılını değerlendirerek arıcıların yaşadığı ekonomik sorunları, birliğin çalışmalarını ve 2027 yılı hedeflerini anlattı.",
-      "summary_tr": "Yalova Arıcılar Birliği Başkanı Hakan Gündüz, gerçekleştirilen röportajda 2026 yılını değerlendirerek arıcıların yaşadığı ekonomik sorunları, birliğin çalışmalarını ve 2027 yılı hedeflerini anlattı.",
-      "long_summary": "Yalova Arıcılar Birliği Başkanı Hakan Gündüz, gerçekleştirilen röportajda 2026 yılını değerlendirerek arıcıların yaşadığı ekonomik sorunları, birliğin çalışmalarını ve 2027 yılı hedeflerini anlattı.",
-      "long_summary_tr": "Yalova Arıcılar Birliği Başkanı Hakan Gündüz, gerçekleştirilen röportajda 2026 yılını değerlendirerek arıcıların yaşadığı ekonomik sorunları, birliğin çalışmalarını ve 2027 yılı hedeflerini anlattı.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/yalova-ariciliginda-yeni-hedef-uretim-ve-markalasma",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/haber/yalova-aricilar-birlik-baskan-kis-uyku-uyanma-olum-besin.webp",
-      "published_at": "2026-12-06T21:06:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "CTP lideri İncirli: Türkiye ile KKTC arasındaki ilişkiler yaşamsaldır",
-      "title_tr": "CTP lideri İncirli: Türkiye ile KKTC arasındaki ilişkiler yaşamsaldır",
-      "summary": "KKTC&#039;de genel seçimlerde ilk sonuçlara göre yarışı önde götüren CTP Genel Başkanı Sıla Usar İncirli, Türkiye ile ilişkilerin karşılıklı saygıya dayalı kardeşlik hukuku çerçevesinde sürdürüleceğini belirterek stratejik projelerin ilerletilmesi konusunda kararlı olduklarını söyledi.",
-      "summary_tr": "KKTC&#039;de genel seçimlerde ilk sonuçlara göre yarışı önde götüren CTP Genel Başkanı Sıla Usar İncirli, Türkiye ile ilişkilerin karşılıklı saygıya dayalı kardeşlik hukuku çerçevesinde sürdürüleceğini belirterek stratejik projelerin ilerletilmesi konusunda kararlı olduklarını söyledi.",
-      "long_summary": "KKTC&#039;de genel seçimlerde ilk sonuçlara göre yarışı önde götüren CTP Genel Başkanı Sıla Usar İncirli, Türkiye ile ilişkilerin karşılıklı saygıya dayalı kardeşlik hukuku çerçevesinde sürdürüleceğini belirterek stratejik projelerin ilerletilmesi konusunda kararlı olduklarını söyledi.",
-      "long_summary_tr": "KKTC&#039;de genel seçimlerde ilk sonuçlara göre yarışı önde götüren CTP Genel Başkanı Sıla Usar İncirli, Türkiye ile ilişkilerin karşılıklı saygıya dayalı kardeşlik hukuku çerçevesinde sürdürüleceğini belirterek stratejik projelerin ilerletilmesi konusunda kararlı olduklarını söyledi.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/dunya/ctp-lideri-incirli-turkiye-ile-kktc-arasindaki-iliskiler-yasamsaldir-haberi-850100",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/07/f1-gks4_cover.jpg",
-      "published_at": "2026-12-06T21:06:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Musti Kusti Yalova’da Sahne Alacak",
-      "title_tr": "Musti Kusti Yalova’da Sahne Alacak",
-      "summary": "Komedyen Musti Kusti, yeni stand-up gösterisiyle 16 Aralık Çarşamba günü Yalova Halk Eğitim Merkezi Konferans Salonu’nda sahne alacak.",
-      "summary_tr": "Komedyen Musti Kusti, yeni stand-up gösterisiyle 16 Aralık Çarşamba günü Yalova Halk Eğitim Merkezi Konferans Salonu’nda sahne alacak.",
-      "long_summary": "Komedyen Musti Kusti, yeni stand-up gösterisiyle 16 Aralık Çarşamba günü Yalova Halk Eğitim Merkezi Konferans Salonu’nda sahne alacak.",
-      "long_summary_tr": "Komedyen Musti Kusti, yeni stand-up gösterisiyle 16 Aralık Çarşamba günü Yalova Halk Eğitim Merkezi Konferans Salonu’nda sahne alacak.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/musti-kusti-yalovada-sahne-alacak",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/haber/musti-kusti-yalovada-sahne-alacak1.jpg",
-      "published_at": "2026-12-06T21:05:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Yalova Üniversiteliler Minderde Rüzgar Gibi Esti",
-      "title_tr": "Yalova Üniversiteliler Minderde Rüzgar Gibi Esti",
-      "summary": "Yalova Üniversitesi öğrencileri Alkan Akar ve Ramazan Can Aktaş katıldıkları Türkiye Şampiyonası'ndan madalyayla döndü.",
-      "summary_tr": "Yalova Üniversitesi öğrencileri Alkan Akar ve Ramazan Can Aktaş katıldıkları Türkiye Şampiyonası'ndan madalyayla döndü.",
-      "long_summary": "Yalova Üniversitesi öğrencileri Alkan Akar ve Ramazan Can Aktaş katıldıkları Türkiye Şampiyonası'ndan madalyayla döndü.",
-      "long_summary_tr": "Yalova Üniversitesi öğrencileri Alkan Akar ve Ramazan Can Aktaş katıldıkları Türkiye Şampiyonası'ndan madalyayla döndü.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/yalova-universiteliler-minderde-ruzgar-gibi-esti",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/spor/yalova-universiteliler-minderde-ruzgar-gibi-esti-1.jpeg",
-      "published_at": "2026-12-06T21:04:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Müdür Kılıç, Başarılı Atlet Nehir Ada'yı Ağırladı",
-      "title_tr": "Müdür Kılıç, Başarılı Atlet Nehir Ada'yı Ağırladı",
-      "summary": "Gençlik ve Spor Bakanlığı ile Millî Eğitim Bakanlığı iş birliğinde 2018'den beri 81 ilde yürütülen ürkiye Sportif Yetenek Taraması ve Spora Yönlendirme Programı kapsamında atletizmle tanışan ve ilimizi katıldığı tüm kulvarlarda başarıyla temsil eden Nehir Ada Tüzemen, Yalova Gençlik ve Spor İl Müdürü Salih Kılıç'ı ziyaret etti.",
-      "summary_tr": "Gençlik ve Spor Bakanlığı ile Millî Eğitim Bakanlığı iş birliğinde 2018'den beri 81 ilde yürütülen ürkiye Sportif Yetenek Taraması ve Spora Yönlendirme Programı kapsamında atletizmle tanışan ve ilimizi katıldığı tüm kulvarlarda başarıyla temsil eden Nehir Ada Tüzemen, Yalova Gençlik ve Spor İl Müdürü Salih Kılıç'ı ziyaret etti.",
-      "long_summary": "Gençlik ve Spor Bakanlığı ile Millî Eğitim Bakanlığı iş birliğinde 2018'den beri 81 ilde yürütülen ürkiye Sportif Yetenek Taraması ve Spora Yönlendirme Programı kapsamında atletizmle tanışan ve ilimizi katıldığı tüm kulvarlarda başarıyla temsil eden Nehir Ada Tüzemen, Yalova Gençlik ve Spor İl Müdürü Salih Kılıç'ı ziyaret etti.",
-      "long_summary_tr": "Gençlik ve Spor Bakanlığı ile Millî Eğitim Bakanlığı iş birliğinde 2018'den beri 81 ilde yürütülen ürkiye Sportif Yetenek Taraması ve Spora Yönlendirme Programı kapsamında atletizmle tanışan ve ilimizi katıldığı tüm kulvarlarda başarıyla temsil eden Nehir Ada Tüzemen, Yalova Gençlik ve Spor İl Müdürü Salih Kılıç'ı ziyaret etti.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/mudur-kilic-basarili-atlet-nehir-adayi-agirladi",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/spor/mudur-kilic-basarili-atlet-nehir-adayi-agirladi-2.jpeg",
-      "published_at": "2026-12-06T21:03:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Hüsamettin'in Golleri 3 Puanı Getirdi",
-      "title_tr": "Hüsamettin'in Golleri 3 Puanı Getirdi",
-      "summary": "Yalova FK:2 Yenikaramanspor:0\n\nTürkiye Futbol Federasyonu(TFF) tarafından düzenlenen U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalova FK, Play-Off hattına göz kırptı.",
-      "summary_tr": "Yalova FK:2 Yenikaramanspor:0\n\nTürkiye Futbol Federasyonu(TFF) tarafından düzenlenen U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalova FK, Play-Off hattına göz kırptı.",
-      "long_summary": "Yalova FK:2 Yenikaramanspor:0\n\nTürkiye Futbol Federasyonu(TFF) tarafından düzenlenen U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalova FK, Play-Off hattına göz kırptı.",
-      "long_summary_tr": "Yalova FK:2 Yenikaramanspor:0\n\nTürkiye Futbol Federasyonu(TFF) tarafından düzenlenen U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalova FK, Play-Off hattına göz kırptı.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/husamettinin-golleri-3-puani-getirdi",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/spor/husamettinin-golleri-3-puani-getirdi-2.jpeg",
-      "published_at": "2026-12-06T21:02:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Gençler 3 Puanı Net Skorla Aldı",
-      "title_tr": "Gençler 3 Puanı Net Skorla Aldı",
-      "summary": "Yalovaspor: 3 Nilüfer Altınşehir: 1\n\nTürkiye Futbol Federasyonu'nun düzenlediği U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalovaspor çıkışını sürdürdü.",
-      "summary_tr": "Yalovaspor: 3 Nilüfer Altınşehir: 1\n\nTürkiye Futbol Federasyonu'nun düzenlediği U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalovaspor çıkışını sürdürdü.",
-      "long_summary": "Yalovaspor: 3 Nilüfer Altınşehir: 1\n\nTürkiye Futbol Federasyonu'nun düzenlediği U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalovaspor çıkışını sürdürdü.",
-      "long_summary_tr": "Yalovaspor: 3 Nilüfer Altınşehir: 1\n\nTürkiye Futbol Federasyonu'nun düzenlediği U19 Gelişim Ligi 6. Gruptaki temsilcimiz Yalovaspor çıkışını sürdürdü.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/gencler-3-puani-net-skorla-aldi",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/spor/gencler-3-puani-net-skorla-aldi-4.jpeg",
-      "published_at": "2026-12-06T21:01:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Trafik Yol Çizgi Boyası Ve Cam Küreciği Alımı",
-      "title_tr": "Trafik Yol Çizgi Boyası Ve Cam Küreciği Alımı",
-      "summary": "TRAFİK YOL ÇİZGİ BOYASI VE CAM KÜRECİĞİ ALIMI\n\nTrafik Yol Çizgi Boyası Ve Cam Küreciği Alımı mal alımı 4734 sayılı Kamu İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale edilecektir.\nİhaleye ilişkin ayrıntılı bilgiler aşağıda yer almaktadır:\n\n\n \n  \n   \n   İhale Kayıt Numaras...",
-      "summary_tr": "TRAFİK YOL ÇİZGİ BOYASI VE CAM KÜRECİĞİ ALIMI\n\nTrafik Yol Çizgi Boyası Ve Cam Küreciği Alımı mal alımı 4734 sayılı Kamu İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale edilecektir.\nİhaleye ilişkin ayrıntılı bilgiler aşağıda yer almaktadır:\n\n\n \n  \n   \n   İhale Kayıt Numaras...",
-      "long_summary": "TRAFİK YOL ÇİZGİ BOYASI VE CAM KÜRECİĞİ ALIMI\n\nTrafik Yol Çizgi Boyası Ve Cam Küreciği Alımı mal alımı 4734 sayılı Kamu İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale edilecektir.\nİhaleye ilişkin ayrıntılı bilgiler aşağıda yer almaktadır:\n\n\n \n  \n   \n   İhale Kayıt Numaras...",
-      "long_summary_tr": "TRAFİK YOL ÇİZGİ BOYASI VE CAM KÜRECİĞİ ALIMI\n\nTrafik Yol Çizgi Boyası Ve Cam Küreciği Alımı mal alımı 4734 sayılı Kamu İhale Kanununun 19 uncu maddesine göre açık ihale usulü ile ihale edilecektir.\nİhaleye ilişkin ayrıntılı bilgiler aşağıda yer almaktadır:\n\n\n \n  \n   \n   İhale Kayıt Numaras...",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/trafik-yol-cizgi-boyasi-ve-cam-kurecigi-alimi",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/resmi-ilan/yalova-belediye-trafik-cizgi-cam-ihale-ilan-i-l-n02611271.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Yerel",
-      "category_slug": "yerel",
-      "is_local": true,
-      "source": "Yalova Gazetesi",
-      "title": "Filede Kupalar Sahiplerini Buldu",
-      "title_tr": "Filede Kupalar Sahiplerini Buldu",
-      "summary": "2026-2027 sezonu kapsamında Yalova Voleybol İl Temsilciği'nin Yalova Gençlik ve Spor İl Müdürlüğü'nün destekleriyle düzenlediği Genç ve Küçük Kızlar Voleybol Mahalli Ligi'nde kupalar sahiplerini buldu.",
-      "summary_tr": "2026-2027 sezonu kapsamında Yalova Voleybol İl Temsilciği'nin Yalova Gençlik ve Spor İl Müdürlüğü'nün destekleriyle düzenlediği Genç ve Küçük Kızlar Voleybol Mahalli Ligi'nde kupalar sahiplerini buldu.",
-      "long_summary": "2026-2027 sezonu kapsamında Yalova Voleybol İl Temsilciği'nin Yalova Gençlik ve Spor İl Müdürlüğü'nün destekleriyle düzenlediği Genç ve Küçük Kızlar Voleybol Mahalli Ligi'nde kupalar sahiplerini buldu.",
-      "long_summary_tr": "2026-2027 sezonu kapsamında Yalova Voleybol İl Temsilciği'nin Yalova Gençlik ve Spor İl Müdürlüğü'nün destekleriyle düzenlediği Genç ve Küçük Kızlar Voleybol Mahalli Ligi'nde kupalar sahiplerini buldu.",
-      "why_important": [
-        "Bölge halkının günlük yaşamını etkilemesi"
-      ],
-      "possible_impacts": [
-        "Yerel yönetimlerde karar süreçleri etkilenebilir"
-      ],
-      "url": "https://www.yalovagazetesi.com/filede-kupalar-sahiplerini-buldu-1",
-      "image": "https://yalovagazetesicom.teimg.com/yalovagazetesi-com/uploads/2026/12/spor/filede-kupalar-sahiplerini-buldu-4.jpeg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Çifte vergi ve SWIFT firmaları Irak’tan çekti",
-      "title_tr": "Çifte vergi ve SWIFT firmaları Irak’tan çekti",
-      "summary": "Türkiye’nin Irak’a ihracatı, 2026’nın ilk 11 ayında yıllık bazda yüzde 10,3 gerileyerek 8,29 milyar dolara indi. 2022’de Türkiye’nin en büyük 5’inci ihracat pazarı olan Irak, 7’nci sıraya geriledi. İhracatçılar, çifte vergi uygulamasına son verilmesini, ortak tarife uygulanmasını ve araç kotasının kaldırılmasını istiyor.",
-      "summary_tr": "Türkiye’nin Irak’a ihracatı, 2026’nın ilk 11 ayında yıllık bazda yüzde 10,3 gerileyerek 8,29 milyar dolara indi. 2022’de Türkiye’nin en büyük 5’inci ihracat pazarı olan Irak, 7’nci sıraya geriledi. İhracatçılar, çifte vergi uygulamasına son verilmesini, ortak tarife uygulanmasını ve araç kotasının kaldırılmasını istiyor.",
-      "long_summary": "Türkiye’nin Irak’a ihracatı, 2026’nın ilk 11 ayında yıllık bazda yüzde 10,3 gerileyerek 8,29 milyar dolara indi. 2022’de Türkiye’nin en büyük 5’inci ihracat pazarı olan Irak, 7’nci sıraya geriledi. İhracatçılar, çifte vergi uygulamasına son verilmesini, ortak tarife uygulanmasını ve araç kotasının kaldırılmasını istiyor.",
-      "long_summary_tr": "Türkiye’nin Irak’a ihracatı, 2026’nın ilk 11 ayında yıllık bazda yüzde 10,3 gerileyerek 8,29 milyar dolara indi. 2022’de Türkiye’nin en büyük 5’inci ihracat pazarı olan Irak, 7’nci sıraya geriledi. İhracatçılar, çifte vergi uygulamasına son verilmesini, ortak tarife uygulanmasını ve araç kotasının kaldırılmasını istiyor.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/ekonomi/cifte-vergi-ve-swift-firmalari-iraktan-cekti-haberi-850065",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/r1-slio_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "İklimlendirme sektöründen İtalya’ya “fuar vizesi” çağrısı",
-      "title_tr": "İklimlendirme sektöründen İtalya’ya “fuar vizesi” çağrısı",
-      "summary": "Türk iklimlendirme sektörü, İtalya’nın Milano şehrinde 7-8 Nisan 2027’de düzenlenecek Heat Pump Technologies ve 7-10 Mart 2028’deki MCE fuarları için İtalyan hükümetinden vize kolaylığı talebinde bulundu. İSİB Başkan Yardımcısı Mehmet Şanal, “Ticaretin büyümesi için vize kolaylığı önemli” dedi.",
-      "summary_tr": "Türk iklimlendirme sektörü, İtalya’nın Milano şehrinde 7-8 Nisan 2027’de düzenlenecek Heat Pump Technologies ve 7-10 Mart 2028’deki MCE fuarları için İtalyan hükümetinden vize kolaylığı talebinde bulundu. İSİB Başkan Yardımcısı Mehmet Şanal, “Ticaretin büyümesi için vize kolaylığı önemli” dedi.",
-      "long_summary": "Türk iklimlendirme sektörü, İtalya’nın Milano şehrinde 7-8 Nisan 2027’de düzenlenecek Heat Pump Technologies ve 7-10 Mart 2028’deki MCE fuarları için İtalyan hükümetinden vize kolaylığı talebinde bulundu. İSİB Başkan Yardımcısı Mehmet Şanal, “Ticaretin büyümesi için vize kolaylığı önemli” dedi.",
-      "long_summary_tr": "Türk iklimlendirme sektörü, İtalya’nın Milano şehrinde 7-8 Nisan 2027’de düzenlenecek Heat Pump Technologies ve 7-10 Mart 2028’deki MCE fuarları için İtalyan hükümetinden vize kolaylığı talebinde bulundu. İSİB Başkan Yardımcısı Mehmet Şanal, “Ticaretin büyümesi için vize kolaylığı önemli” dedi.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/sektorler/iklimlendirme-sektorunden-italyaya-fuar-vizesi-cagrisi-haberi-850066",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/r1-1tfj_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Alçı sektöründe ihracat 5 milyon tonu aştı",
-      "title_tr": "Alçı sektöründe ihracat 5 milyon tonu aştı",
-      "summary": "Alçı Üreticileri Derneği (AL­ÇIDER) Yönetim Kurulu Başkanı Asilhan Arslan, Tür­kiye alçı sektörünün ekonomik büyüklüğünün 600 milyon do­ları aştığını açıkladı.",
-      "summary_tr": "Alçı Üreticileri Derneği (AL­ÇIDER) Yönetim Kurulu Başkanı Asilhan Arslan, Tür­kiye alçı sektörünün ekonomik büyüklüğünün 600 milyon do­ları aştığını açıkladı.",
-      "long_summary": "Alçı Üreticileri Derneği (AL­ÇIDER) Yönetim Kurulu Başkanı Asilhan Arslan, Tür­kiye alçı sektörünün ekonomik büyüklüğünün 600 milyon do­ları aştığını açıkladı.",
-      "long_summary_tr": "Alçı Üreticileri Derneği (AL­ÇIDER) Yönetim Kurulu Başkanı Asilhan Arslan, Tür­kiye alçı sektörünün ekonomik büyüklüğünün 600 milyon do­ları aştığını açıkladı.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/ekonomi/alci-sektorunde-ihracat-5-milyon-tonu-asti-haberi-850068",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/aa1-f322_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Siber güvenlikte harcama 247,5 milyar doları bulur",
-      "title_tr": "Siber güvenlikte harcama 247,5 milyar doları bulur",
-      "summary": "Zararlı yazılımlar güvenliği tehdit ediyor. Araştırmalar, dünyada siber güvenlik harcamalarının bu yıl 247,5 milyar dolara ulaşmasının beklendiğini ortaya koydu. Uzmanlar, siteleri taklit eden oltalamalar ve yapay zekayla üretilen sahte içeriklerin daha inandırıcı hale geldiği uyarısı yaptı.",
-      "summary_tr": "Zararlı yazılımlar güvenliği tehdit ediyor. Araştırmalar, dünyada siber güvenlik harcamalarının bu yıl 247,5 milyar dolara ulaşmasının beklendiğini ortaya koydu. Uzmanlar, siteleri taklit eden oltalamalar ve yapay zekayla üretilen sahte içeriklerin daha inandırıcı hale geldiği uyarısı yaptı.",
-      "long_summary": "Zararlı yazılımlar güvenliği tehdit ediyor. Araştırmalar, dünyada siber güvenlik harcamalarının bu yıl 247,5 milyar dolara ulaşmasının beklendiğini ortaya koydu. Uzmanlar, siteleri taklit eden oltalamalar ve yapay zekayla üretilen sahte içeriklerin daha inandırıcı hale geldiği uyarısı yaptı.",
-      "long_summary_tr": "Zararlı yazılımlar güvenliği tehdit ediyor. Araştırmalar, dünyada siber güvenlik harcamalarının bu yıl 247,5 milyar dolara ulaşmasının beklendiğini ortaya koydu. Uzmanlar, siteleri taklit eden oltalamalar ve yapay zekayla üretilen sahte içeriklerin daha inandırıcı hale geldiği uyarısı yaptı.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/ekonomi/siber-guvenlikte-harcama-2475-milyar-dolari-bulur-haberi-850069",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/ff1-5uth_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Kota krizi Rus ithalatçıyı da isyan ettirdi",
-      "title_tr": "Kota krizi Rus ithalatçıyı da isyan ettirdi",
-      "summary": "Karadeniz’de Ro-Ro seferlerinin durmasıyla yükün karayoluna kayması ve 40 bin adetlik geçiş belgesi kotasının tükenmesi ihracatı kilitleme noktasına getirdi. Sınırda bekleyen yükün 20 bin tonu aştığı belirtilirken, krizden etkilenen Rus ithalatçılar da çözüm için harekete geçti.",
-      "summary_tr": "Karadeniz’de Ro-Ro seferlerinin durmasıyla yükün karayoluna kayması ve 40 bin adetlik geçiş belgesi kotasının tükenmesi ihracatı kilitleme noktasına getirdi. Sınırda bekleyen yükün 20 bin tonu aştığı belirtilirken, krizden etkilenen Rus ithalatçılar da çözüm için harekete geçti.",
-      "long_summary": "Karadeniz’de Ro-Ro seferlerinin durmasıyla yükün karayoluna kayması ve 40 bin adetlik geçiş belgesi kotasının tükenmesi ihracatı kilitleme noktasına getirdi. Sınırda bekleyen yükün 20 bin tonu aştığı belirtilirken, krizden etkilenen Rus ithalatçılar da çözüm için harekete geçti.",
-      "long_summary_tr": "Karadeniz’de Ro-Ro seferlerinin durmasıyla yükün karayoluna kayması ve 40 bin adetlik geçiş belgesi kotasının tükenmesi ihracatı kilitleme noktasına getirdi. Sınırda bekleyen yükün 20 bin tonu aştığı belirtilirken, krizden etkilenen Rus ithalatçılar da çözüm için harekete geçti.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/sektorler/lojistik/kota-krizi-rus-ithalatciyi-da-isyan-ettirdi-haberi-850070",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/r1-dr2e_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "40 girişim yatırım ve iş birliği için sahneye çıktı",
-      "title_tr": "40 girişim yatırım ve iş birliği için sahneye çıktı",
-      "summary": "Girişimcileri, yatırımcıları, üniversiteleri ve özel sektör temsilcilerini buluşturan Startup Yatırım Zirvesi, bu yıl 451 katılımcıyla gerçekleştirildi. Zirvede 40 girişim değerlendirilirken, Gelecek Vadeden Girişimler Yarışması’nın 11 kategori şampiyonu açıklandı. 61 yatırım değerlendirme hakemi toplam 348 skor verdi.",
-      "summary_tr": "Girişimcileri, yatırımcıları, üniversiteleri ve özel sektör temsilcilerini buluşturan Startup Yatırım Zirvesi, bu yıl 451 katılımcıyla gerçekleştirildi. Zirvede 40 girişim değerlendirilirken, Gelecek Vadeden Girişimler Yarışması’nın 11 kategori şampiyonu açıklandı. 61 yatırım değerlendirme hakemi toplam 348 skor verdi.",
-      "long_summary": "Girişimcileri, yatırımcıları, üniversiteleri ve özel sektör temsilcilerini buluşturan Startup Yatırım Zirvesi, bu yıl 451 katılımcıyla gerçekleştirildi. Zirvede 40 girişim değerlendirilirken, Gelecek Vadeden Girişimler Yarışması’nın 11 kategori şampiyonu açıklandı. 61 yatırım değerlendirme hakemi toplam 348 skor verdi.",
-      "long_summary_tr": "Girişimcileri, yatırımcıları, üniversiteleri ve özel sektör temsilcilerini buluşturan Startup Yatırım Zirvesi, bu yıl 451 katılımcıyla gerçekleştirildi. Zirvede 40 girişim değerlendirilirken, Gelecek Vadeden Girişimler Yarışması’nın 11 kategori şampiyonu açıklandı. 61 yatırım değerlendirme hakemi toplam 348 skor verdi.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/ekonomi/40-girisim-yatirim-ve-is-birligi-icin-sahneye-cikti-haberi-850076",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/c1-opaa_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "TÜİOSB 100 fabrikalık kapasiteye hazırlanıyor",
-      "title_tr": "TÜİOSB 100 fabrikalık kapasiteye hazırlanıyor",
-      "summary": "Mersin-Tarsus Tarımsal Ürün İşleme İhtisas OSB’de 49 firmaya tahsis yapıldı, yedi fabrikanın inşaatı tamamlandı, üçü üretime geçti. Bölge tam kapasiteye ulaştığında 100 fabrikada 10 bin kişiye istihdam sağlanması ve yıllık 500 milyon doları aşan ihracat gerçekleştirilmesi öngörülüyor.",
-      "summary_tr": "Mersin-Tarsus Tarımsal Ürün İşleme İhtisas OSB’de 49 firmaya tahsis yapıldı, yedi fabrikanın inşaatı tamamlandı, üçü üretime geçti. Bölge tam kapasiteye ulaştığında 100 fabrikada 10 bin kişiye istihdam sağlanması ve yıllık 500 milyon doları aşan ihracat gerçekleştirilmesi öngörülüyor.",
-      "long_summary": "Mersin-Tarsus Tarımsal Ürün İşleme İhtisas OSB’de 49 firmaya tahsis yapıldı, yedi fabrikanın inşaatı tamamlandı, üçü üretime geçti. Bölge tam kapasiteye ulaştığında 100 fabrikada 10 bin kişiye istihdam sağlanması ve yıllık 500 milyon doları aşan ihracat gerçekleştirilmesi öngörülüyor.",
-      "long_summary_tr": "Mersin-Tarsus Tarımsal Ürün İşleme İhtisas OSB’de 49 firmaya tahsis yapıldı, yedi fabrikanın inşaatı tamamlandı, üçü üretime geçti. Bölge tam kapasiteye ulaştığında 100 fabrikada 10 bin kişiye istihdam sağlanması ve yıllık 500 milyon doları aşan ihracat gerçekleştirilmesi öngörülüyor.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/ekonomi/tuiosb-100-fabrikalik-kapasiteye-hazirlaniyor-haberi-850085",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/cc1-fbz4_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Savunma sanayisi Samsun'da kümeleniyor",
-      "title_tr": "Savunma sanayisi Samsun'da kümeleniyor",
-      "summary": "BAYKAR, MKE ve ROKETSAN yatırımlarıyla sanayi altyapısını genişleten Samsun, OSB alanlarını 50 bin dönüme, istihdamı 30 bine, ihracatı ise 10 milyar dolara çıkarmayı hedefliyor. Son üç yılda sanayi bölgelerinin büyüklüğünü 7 bin 500 dönümden 35 bin dönümün üzerine çıkaran kent, yeni yatırımlarla üretim kapasitesini artırmaya hazırlanıyor.",
-      "summary_tr": "BAYKAR, MKE ve ROKETSAN yatırımlarıyla sanayi altyapısını genişleten Samsun, OSB alanlarını 50 bin dönüme, istihdamı 30 bine, ihracatı ise 10 milyar dolara çıkarmayı hedefliyor. Son üç yılda sanayi bölgelerinin büyüklüğünü 7 bin 500 dönümden 35 bin dönümün üzerine çıkaran kent, yeni yatırımlarla üretim kapasitesini artırmaya hazırlanıyor.",
-      "long_summary": "BAYKAR, MKE ve ROKETSAN yatırımlarıyla sanayi altyapısını genişleten Samsun, OSB alanlarını 50 bin dönüme, istihdamı 30 bine, ihracatı ise 10 milyar dolara çıkarmayı hedefliyor. Son üç yılda sanayi bölgelerinin büyüklüğünü 7 bin 500 dönümden 35 bin dönümün üzerine çıkaran kent, yeni yatırımlarla üretim kapasitesini artırmaya hazırlanıyor.",
-      "long_summary_tr": "BAYKAR, MKE ve ROKETSAN yatırımlarıyla sanayi altyapısını genişleten Samsun, OSB alanlarını 50 bin dönüme, istihdamı 30 bine, ihracatı ise 10 milyar dolara çıkarmayı hedefliyor. Son üç yılda sanayi bölgelerinin büyüklüğünü 7 bin 500 dönümden 35 bin dönümün üzerine çıkaran kent, yeni yatırımlarla üretim kapasitesini artırmaya hazırlanıyor.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/ekonomi/savunma-sanayisi-samsunda-kumeleniyor-haberi-850087",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/rrr-j3ac_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Ev tekstili İstanbul'da buluşacak",
-      "title_tr": "Ev tekstili İstanbul'da buluşacak",
-      "summary": "Bursa Ticaret ve Sana­yi Odası (BTSO) Yöne­tim Kurulu Başkanı Özer Mat­lı, Türkiye Ev Tekstili Sanayi­cileri ve İş İnsanları Derneği (TETSİAD) yönetimiyle bir araya gelerek Bursa ev tekstili sektörünün üretim kapasitesi­ni, markalaşma hedeflerini ve 25-28 Mayıs 2027’de düzenle­necek olan HOMETEX 2027 Fuarı&#039;nın hazırlıklarını değer­lendirdi.",
-      "summary_tr": "Bursa Ticaret ve Sana­yi Odası (BTSO) Yöne­tim Kurulu Başkanı Özer Mat­lı, Türkiye Ev Tekstili Sanayi­cileri ve İş İnsanları Derneği (TETSİAD) yönetimiyle bir araya gelerek Bursa ev tekstili sektörünün üretim kapasitesi­ni, markalaşma hedeflerini ve 25-28 Mayıs 2027’de düzenle­necek olan HOMETEX 2027 Fuarı&#039;nın hazırlıklarını değer­lendirdi.",
-      "long_summary": "Bursa Ticaret ve Sana­yi Odası (BTSO) Yöne­tim Kurulu Başkanı Özer Mat­lı, Türkiye Ev Tekstili Sanayi­cileri ve İş İnsanları Derneği (TETSİAD) yönetimiyle bir araya gelerek Bursa ev tekstili sektörünün üretim kapasitesi­ni, markalaşma hedeflerini ve 25-28 Mayıs 2027’de düzenle­necek olan HOMETEX 2027 Fuarı&#039;nın hazırlıklarını değer­lendirdi.",
-      "long_summary_tr": "Bursa Ticaret ve Sana­yi Odası (BTSO) Yöne­tim Kurulu Başkanı Özer Mat­lı, Türkiye Ev Tekstili Sanayi­cileri ve İş İnsanları Derneği (TETSİAD) yönetimiyle bir araya gelerek Bursa ev tekstili sektörünün üretim kapasitesi­ni, markalaşma hedeflerini ve 25-28 Mayıs 2027’de düzenle­necek olan HOMETEX 2027 Fuarı&#039;nın hazırlıklarını değer­lendirdi.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/ekonomi/ev-tekstili-istanbulda-bulusacak-haberi-850088",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/eee1-iflq_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Bireysel taşıt kredisinde 21 milyarlık reel kayıp",
-      "title_tr": "Bireysel taşıt kredisinde 21 milyarlık reel kayıp",
-      "summary": "Otomotivde artan finansman ve maliyet baskısı satışları daraltırken, küçülme kredi hacimlerine de yansıdı. BDDK verilerine göre bireysel taşıt kredileri kasımın son haftasında 43 milyar lira seviyesinde kaldı. Geçen yılki kredi hacminin enflasyon oranında artması halinde 64,2 milyar liraya ulaşması bekleniyordu. Böylece bireysel taşıt kredilerindeki reel daralma ise 21,2 milyar liraya çıktı.",
-      "summary_tr": "Otomotivde artan finansman ve maliyet baskısı satışları daraltırken, küçülme kredi hacimlerine de yansıdı. BDDK verilerine göre bireysel taşıt kredileri kasımın son haftasında 43 milyar lira seviyesinde kaldı. Geçen yılki kredi hacminin enflasyon oranında artması halinde 64,2 milyar liraya ulaşması bekleniyordu. Böylece bireysel taşıt kredilerindeki reel daralma ise 21,2 milyar liraya çıktı.",
-      "long_summary": "Otomotivde artan finansman ve maliyet baskısı satışları daraltırken, küçülme kredi hacimlerine de yansıdı. BDDK verilerine göre bireysel taşıt kredileri kasımın son haftasında 43 milyar lira seviyesinde kaldı. Geçen yılki kredi hacminin enflasyon oranında artması halinde 64,2 milyar liraya ulaşması bekleniyordu. Böylece bireysel taşıt kredilerindeki reel daralma ise 21,2 milyar liraya çıktı.",
-      "long_summary_tr": "Otomotivde artan finansman ve maliyet baskısı satışları daraltırken, küçülme kredi hacimlerine de yansıdı. BDDK verilerine göre bireysel taşıt kredileri kasımın son haftasında 43 milyar lira seviyesinde kaldı. Geçen yılki kredi hacminin enflasyon oranında artması halinde 64,2 milyar liraya ulaşması bekleniyordu. Böylece bireysel taşıt kredilerindeki reel daralma ise 21,2 milyar liraya çıktı.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/sektorler/otomotiv/bireysel-tasit-kredisinde-21-milyarlik-reel-kayip-haberi-850089",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/asd1-kjsv_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
-      "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Toprağın gücü kadın emeğiyle rafa taşınıyor",
-      "title_tr": "Toprağın gücü kadın emeğiyle rafa taşınıyor",
-      "summary": "Küresel gıda sistemlerinin geleceği yerel üretimin korunması ve kadın emeğinin ekonomiye tam katılımıyla şekilleniyor. Tarımda dijitalleşmeden gıda güvenliğine kadar uçtan uca bir dönüşüm modeli sunan program, yedinci yılında kırsal kalkınmayı hızlandırıyor. Yerel kooperatiflerden yenilikçi markalara uzanan bu yolculuk, fikirleri ulusal pazar liderliğine taşıyor.",
-      "summary_tr": "Küresel gıda sistemlerinin geleceği yerel üretimin korunması ve kadın emeğinin ekonomiye tam katılımıyla şekilleniyor. Tarımda dijitalleşmeden gıda güvenliğine kadar uçtan uca bir dönüşüm modeli sunan program, yedinci yılında kırsal kalkınmayı hızlandırıyor. Yerel kooperatiflerden yenilikçi markalara uzanan bu yolculuk, fikirleri ulusal pazar liderliğine taşıyor.",
-      "long_summary": "Küresel gıda sistemlerinin geleceği yerel üretimin korunması ve kadın emeğinin ekonomiye tam katılımıyla şekilleniyor. Tarımda dijitalleşmeden gıda güvenliğine kadar uçtan uca bir dönüşüm modeli sunan program, yedinci yılında kırsal kalkınmayı hızlandırıyor. Yerel kooperatiflerden yenilikçi markalara uzanan bu yolculuk, fikirleri ulusal pazar liderliğine taşıyor.",
-      "long_summary_tr": "Küresel gıda sistemlerinin geleceği yerel üretimin korunması ve kadın emeğinin ekonomiye tam katılımıyla şekilleniyor. Tarımda dijitalleşmeden gıda güvenliğine kadar uçtan uca bir dönüşüm modeli sunan program, yedinci yılında kırsal kalkınmayı hızlandırıyor. Yerel kooperatiflerden yenilikçi markalara uzanan bu yolculuk, fikirleri ulusal pazar liderliğine taşıyor.",
-      "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
-      ],
-      "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
-      ],
-      "url": "https://www.dunya.com/surdurulebilir-dunya/topragin-gucu-kadin-emegiyle-rafa-tasiniyor-haberi-850090",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/06/dd1-bgrb_cover.jpg",
-      "published_at": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "İran: ABD İHA'sını düşürdük",
-      "title_tr": "İran: ABD İHA'sını düşürdük",
-      "summary": "İran ordusu, Hürmüz Boğazı'nın batısında ABD'ye ait MQM-170 tipi insansız hava aracının (İHA) hava savunma sistemleri tarafından düşürüldüğünü bildirdi",
-      "summary_tr": "İran ordusu, Hürmüz Boğazı'nın batısında ABD'ye ait MQM-170 tipi insansız hava aracının (İHA) hava savunma sistemleri tarafından düşürüldüğünü bildirdi",
-      "long_summary": "İran ordusu, Hürmüz Boğazı'nın batısında ABD'ye ait MQM-170 tipi insansız hava aracının (İHA) hava savunma sistemleri tarafından düşürüldüğünü bildirdi",
-      "long_summary_tr": "İran ordusu, Hürmüz Boğazı'nın batısında ABD'ye ait MQM-170 tipi insansız hava aracının (İHA) hava savunma sistemleri tarafından düşürüldüğünü bildirdi",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/dunya/iran-abd-iha-sini-dusurduk-3932819",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796590679/3932819/jpg/1920x1080",
-      "published_at": "2026-12-06T20:58:36+00:00"
+      "url": "https://www.skysports.com/snooker/news/12040/13620962/judd-trump-wins-third-uk-championship-title-as-he-holds-off-fightback-from-world-champion-wu-yize",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-judd-trump-uk-championship_7426668.jpg?20261206224709",
+      "published_at": "2026-12-06T22:53:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -966,8 +658,250 @@
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
       "url": "https://www.ntv.com.tr/turkiye/adanada-mahsur-kalan-36-dagciya-ulasildi-1754260",
-      "image": "https://images.ntv.com.tr/images/AA-20261206-43282944-43282942-ADANADA_DAGDA_MAHSUR_KALAN_36_KISIYI_KURTARMAK_ICIN_CALISMA_BASLATILDI-385083.jpg",
-      "published_at": "2026-12-06T20:54:47+00:00"
+      "image": "https://images.ntv.com.tr/images/değcılar-863963.jpg",
+      "published_at": "2026-12-06T22:45:29+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Jandarma uzman çavuş, halı sahada kalbine yenik düştü",
+      "title_tr": "Jandarma uzman çavuş, halı sahada kalbine yenik düştü",
+      "summary": "Aydın Kuyucak'ta halı sahada top oynarken aniden rahatsızlanan 33 yaşındaki Jandarma Uzman Çavuş Gürkan Demirel, kaldırıldığı hastanede yapılan tüm müdahalelere rağmen kurtarılamadı",
+      "summary_tr": "Aydın Kuyucak'ta halı sahada top oynarken aniden rahatsızlanan 33 yaşındaki Jandarma Uzman Çavuş Gürkan Demirel, kaldırıldığı hastanede yapılan tüm müdahalelere rağmen kurtarılamadı",
+      "long_summary": "Aydın Kuyucak'ta halı sahada top oynarken aniden rahatsızlanan 33 yaşındaki Jandarma Uzman Çavuş Gürkan Demirel, kaldırıldığı hastanede yapılan tüm müdahalelere rağmen kurtarılamadı",
+      "long_summary_tr": "Aydın Kuyucak'ta halı sahada top oynarken aniden rahatsızlanan 33 yaşındaki Jandarma Uzman Çavuş Gürkan Demirel, kaldırıldığı hastanede yapılan tüm müdahalelere rağmen kurtarılamadı",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/aydin-da-jandarma-uzman-cavus-hali-sahada-kalbine-yenik-dustu-3932831",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796596649/3932831/jpg/1920x1080",
+      "published_at": "2026-12-06T22:38:11+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Sinop’ta 9 ev tahliye edildi",
+      "title_tr": "Sinop’ta 9 ev tahliye edildi",
+      "summary": "Sinop’ta kıyı erozyonu nedeniyle tek katlı 9 ev geçici olarak tahliye edildi",
+      "summary_tr": "Sinop’ta kıyı erozyonu nedeniyle tek katlı 9 ev geçici olarak tahliye edildi",
+      "long_summary": "Sinop’ta kıyı erozyonu nedeniyle tek katlı 9 ev geçici olarak tahliye edildi",
+      "long_summary_tr": "Sinop’ta kıyı erozyonu nedeniyle tek katlı 9 ev geçici olarak tahliye edildi",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/sinopta-9-ev-tahliye-edildi-3932830",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796596467/3932830/jpg/1920x1080",
+      "published_at": "2026-12-06T22:35:12+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Dışişleri Bakanlığından KKTC seçimlerine ilişkin açıklama",
+      "title_tr": "Dışişleri Bakanlığından KKTC seçimlerine ilişkin açıklama",
+      "summary": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti&#039;nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek &quot;Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.&quot; ifadesini kullandı.",
+      "summary_tr": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti&#039;nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek &quot;Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.&quot; ifadesini kullandı.",
+      "long_summary": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti&#039;nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek &quot;Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.&quot; ifadesini kullandı.",
+      "long_summary_tr": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti&#039;nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek &quot;Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.&quot; ifadesini kullandı.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/gundem/disisleri-bakanligindan-kktc-secimlerine-iliskin-aciklama-haberi-850101",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2025/07/20/disisleribakanligi-hbna-cover-yivb_cover.jpg",
+      "published_at": "2026-12-06T22:34:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Magazin",
+      "category_slug": "magazin",
+      "is_local": false,
+      "source": "Elle",
+      "title": "Taylor Swift’s Latest Toy Story 5 Appearance Came With an Unexpected Style Detail",
+      "title_tr": "Taylor Swift’s Latest Toy Story 5 Appearance Came With an Unexpected Style Detail",
+      "summary": "Taylor Swift’s Latest Toy Story 5 Appearance Came With an Unexpected Style Detail",
+      "summary_tr": "Taylor Swift’s Latest Toy Story 5 Appearance Came With an Unexpected Style Detail",
+      "long_summary": "Taylor Swift’s Latest Toy Story 5 Appearance Came With an Unexpected Style Detail",
+      "long_summary_tr": "Taylor Swift’s Latest Toy Story 5 Appearance Came With an Unexpected Style Detail",
+      "why_important": [
+        "Kamuoyunun ve medyanın ilgisini çekmesi"
+      ],
+      "possible_impacts": [
+        "Kamuoyunun ilgisi farklı alanlara kayabilir"
+      ],
+      "url": "https://www.elle.com/culture/celebrities/a74624421/taylor-swift-toy-story-5-screening-appearance-dress-style-detail/",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/701410b8-3e45-46e8-9fca-1979bc7a61e4.jpeg",
+      "published_at": "2026-12-06T22:31:19+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Bir yaşındaki bebek yatağında ölü bulundu",
+      "title_tr": "Bir yaşındaki bebek yatağında ölü bulundu",
+      "summary": "Kayseri'nin merkez Melikgazi ilçesinde 1 yaşındaki bebek, evindeki yatağında ölü bulundu. Olayla ilgili soruşturma başlatıldı",
+      "summary_tr": "Kayseri'nin merkez Melikgazi ilçesinde 1 yaşındaki bebek, evindeki yatağında ölü bulundu. Olayla ilgili soruşturma başlatıldı",
+      "long_summary": "Kayseri'nin merkez Melikgazi ilçesinde 1 yaşındaki bebek, evindeki yatağında ölü bulundu. Olayla ilgili soruşturma başlatıldı",
+      "long_summary_tr": "Kayseri'nin merkez Melikgazi ilçesinde 1 yaşındaki bebek, evindeki yatağında ölü bulundu. Olayla ilgili soruşturma başlatıldı",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/kayseri-de-1-yasindaki-bebek-yataginda-olu-bulundu-3932829",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796595960/3932829/jpg/1920x1080",
+      "published_at": "2026-12-06T22:26:36+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "11 gollü maçta 3 puan 90+9'da geldi",
+      "title_tr": "11 gollü maçta 3 puan 90+9'da geldi",
+      "summary": "İspanya La Liga'nın 15. haftasında Real Betis, konuk olduğu Atletico Madrid'i 90+9. dakikada bulduğu golle 6-5 gibi tarihe geçen bir skorla mağlup etti.",
+      "summary_tr": "İspanya La Liga'nın 15. haftasında Real Betis, konuk olduğu Atletico Madrid'i 90+9. dakikada bulduğu golle 6-5 gibi tarihe geçen bir skorla mağlup etti.",
+      "long_summary": "İspanya La Liga'nın 15. haftasında Real Betis, konuk olduğu Atletico Madrid'i 90+9. dakikada bulduğu golle 6-5 gibi tarihe geçen bir skorla mağlup etti.",
+      "long_summary_tr": "İspanya La Liga'nın 15. haftasında Real Betis, konuk olduğu Atletico Madrid'i 90+9. dakikada bulduğu golle 6-5 gibi tarihe geçen bir skorla mağlup etti.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/spor/11-gollu-dev-mucadelede-real-betis-deplasmanda-atletico-madrid-i-909-da-devirdi-3932828",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796595871/3932828/jpg/1920x1080",
+      "published_at": "2026-12-06T22:25:54+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Kayseri'de bugün okullar tatil mi?",
+      "title_tr": "Kayseri'de bugün okullar tatil mi?",
+      "summary": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
+      "summary_tr": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
+      "long_summary": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
+      "long_summary_tr": "Kayseri'de 7 Aralık Pazartesi günü okulların tatil edilip edilmeyeceği, Meteoroloji'nin kuvvetli kar yağışı uyarısının ardından araştırılıyor. Kent genelinde kar yağışı, buzlanma ve tipi beklenirken öğrenciler Kayseri Valiliğinden gelecek açıklamaya odaklandı. Peki, Kayseri'de bugün okullar tatil mi? İşte, 7 Aralık 2026 Pazartesi okulların tatil durumu…",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/bilgi/kayseri-de-yarin-okullar-tatil-mi-7-aralik-pazartesi-kayseri-valiligi-kar-tatili-aciklamasi-geldi-mi-3932764",
+      "image": "https://im.haberturk.com/l/2026/12/06/ver1796569610/3932764/jpg/1920x1080",
+      "published_at": "2026-12-06T22:23:32+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Bugün okullar tatil mi?",
+      "title_tr": "Bugün okullar tatil mi?",
+      "summary": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
+      "summary_tr": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
+      "long_summary": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
+      "long_summary_tr": "7 Aralık Pazartesi günü kar yağışı ve olumsuz hava koşulları nedeniyle okulların tatil edilip edilmeyeceği öğrenciler ve veliler tarafından yakından takip ediliyor. Meteoroloji'nin kar yağışı uyarılarının ardından gözler valiliklerden gelecek açıklamalara çevrildi. Peki, hangi illerde okullar tatil edildi, hangi illerde eğitim devam edecek? İşte 7 Aralık Pazartesi günü okulların tatil edildiği iller ve valiliklerden gelen son açıklamalar...",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/bilgi/foto/7-aralik-2026-kar-tatili-olan-il-ve-ilceler-yarin-okullar-tatil-mi-3932707",
+      "image": "https://im.haberturk.com/l/2026/12/06/ver1796548877/3932707/jpg/1920x1080",
+      "published_at": "2026-12-06T22:22:11+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "Sky Sports",
+      "title": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "title_tr": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "summary": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "summary_tr": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "long_summary": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "long_summary_tr": "NFL round-up: Allen's Bills beaten as Sanders' Browns shock Bengals",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.skysports.com/nfl/live-blog/12040/13620759/nfl-2026-results-and-highlights-cleveland-browns-beat-cincinnati-bengals-in-key-afc-north-clash",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-josh-allen-buffalo-bills_7426696.jpg?20261207011046",
+      "published_at": "2026-12-06T22:22:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Oyun / Dijital",
+      "category_slug": "oyun_dijital",
+      "is_local": false,
+      "source": "IGN",
+      "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+      "title_tr": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+      "summary": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
+      "summary_tr": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
+      "long_summary": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
+      "long_summary_tr": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
+      "why_important": [
+        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
+      ],
+      "possible_impacts": [
+        "Oyun sektöründe rekabet artabilir"
+      ],
+      "url": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+      "image": "https://assets-prd.ignimgs.com/2026/12/06/bethesda-helps-terminally-ill-fan-1796595102179.png",
+      "published_at": "2026-12-06T22:14:21+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Türkiye'den KKTC seçimlerine ilişkin açıklama",
+      "title_tr": "Türkiye'den KKTC seçimlerine ilişkin açıklama",
+      "summary": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek \"Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.\" ifadesini kullandı",
+      "summary_tr": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek \"Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.\" ifadesini kullandı",
+      "long_summary": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek \"Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.\" ifadesini kullandı",
+      "long_summary_tr": "Dışişleri Bakanlığı, Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) yapılan genel ve yerel seçimlerin Kıbrıslı Türk vatandaşlarına hayırlı olmasını dileyerek \"Ana vatan ve garantör Türkiye olarak, bugüne kadar olduğu gibi, kurulacak yeni KKTC hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz.\" ifadesini kullandı",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/son-dakika-turkiye-den-kktc-secimlerine-iliskin-aciklama-3932823",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796594790/3932823/jpg/1920x1080",
+      "published_at": "2026-12-06T22:07:10+00:00"
     },
     {
       "origin": "yabanci",
@@ -975,21 +909,131 @@
       "category_slug": "spor",
       "is_local": false,
       "source": "BBC Sport",
-      "title": "Trump hits two incredible flukes in snooker final",
-      "title_tr": "Trump hits two incredible flukes in snooker final",
-      "summary": "Judd Trump gets lucky twice in the same frame as he makes two flukes in his UK Championship final against Wu Yize.",
-      "summary_tr": "Judd Trump gets lucky twice in the same frame as he makes two flukes in his UK Championship final against Wu Yize.",
-      "long_summary": "Judd Trump gets lucky twice in the same frame as he makes two flukes in his UK Championship final against Wu Yize.",
-      "long_summary_tr": "Judd Trump gets lucky twice in the same frame as he makes two flukes in his UK Championship final against Wu Yize.",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "title_tr": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "summary_tr": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "long_summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "long_summary_tr": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
       "why_important": [
         "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
         "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7cc/live/a4d991e0-f1b6-11f1-99b6-a35a62fa4264.jpg",
-      "published_at": "2026-12-06T20:52:19+00:00"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89e/live/f79de440-f1c4-11f1-8371-3dace62db518.png",
+      "published_at": "2026-12-06T22:06:07+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "Sky Sports",
+      "title": "Clinical Scheffler wins Hero World Challenge as Tiger flickers while coming last",
+      "title_tr": "Clinical Scheffler wins Hero World Challenge as Tiger flickers while coming last",
+      "summary": "Scottie Scheffler eased to a third Hero World Challenge title in four years as Tiger Woods finished last in his comeback event after closing with a three-over par 75 and an overall score of 12 over.",
+      "summary_tr": "Scottie Scheffler eased to a third Hero World Challenge title in four years as Tiger Woods finished last in his comeback event after closing with a three-over par 75 and an overall score of 12 over.",
+      "long_summary": "Scottie Scheffler eased to a third Hero World Challenge title in four years as Tiger Woods finished last in his comeback event after closing with a three-over par 75 and an overall score of 12 over.",
+      "long_summary_tr": "Scottie Scheffler eased to a third Hero World Challenge title in four years as Tiger Woods finished last in his comeback event after closing with a three-over par 75 and an overall score of 12 over.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.skysports.com/golf/news/12040/13621008/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tiger-woods-pga-tour-golf-sunday_7426326.jpg?20261206163424",
+      "published_at": "2026-12-06T22:00:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "ABD ordusu açıkladı: Hürmüz Boğazı'nda düşen F-16'yı başka bir ABD uçağı hedef aldı",
+      "title_tr": "ABD ordusu açıkladı: Hürmüz Boğazı'nda düşen F-16'yı başka bir ABD uçağı hedef aldı",
+      "summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta Hürmüz Boğazı yakınlarında düşen ABD Hava Kuvvetlerine ait F-16 savaş uçağının, başka bir Amerikan savaş uçağı tarafından yanlışlıkla hedef alın...",
+      "summary_tr": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta Hürmüz Boğazı yakınlarında düşen ABD Hava Kuvvetlerine ait F-16 savaş uçağının, başka bir Amerikan savaş uçağı tarafından yanlışlıkla hedef alın...",
+      "long_summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta Hürmüz Boğazı yakınlarında düşen ABD Hava Kuvvetlerine ait F-16 savaş uçağının, başka bir Amerikan savaş uçağı tarafından yanlışlıkla hedef alın...",
+      "long_summary_tr": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), 4 Aralık'ta Hürmüz Boğazı yakınlarında düşen ABD Hava Kuvvetlerine ait F-16 savaş uçağının, başka bir Amerikan savaş uçağı tarafından yanlışlıkla hedef alın...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b15da9502cc4f6e7349db76/PICNEWS/tr/abd-ordusu-acikladi-hurmuz-bogazi-nda-dusen-f-16-yi-baska-bir-abd-ucagi-hedef-aldi-07-12-26/",
+      "image": "https://news-files.foreks.com/images/dffb164a06164eeb8fc35d9cf6abaa79.jpeg",
+      "published_at": "2026-12-06T21:58:45+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "ABD, yapay zeka ile şifreleme araştırmalarına kısıtlama getirmeye hazırlanıyor",
+      "title_tr": "ABD, yapay zeka ile şifreleme araştırmalarına kısıtlama getirmeye hazırlanıyor",
+      "summary": "ABD Ulusal Güvenlik Ajansının (NSA), yapay zeka destekli kriptografi araştırmalarına yönelik kapsamlı kısıtlamalar getirmeyi değerlendirdiği bildirildi. Google, OpenAI ve Anthropic'in NSA'nın talebi ü...",
+      "summary_tr": "ABD Ulusal Güvenlik Ajansının (NSA), yapay zeka destekli kriptografi araştırmalarına yönelik kapsamlı kısıtlamalar getirmeyi değerlendirdiği bildirildi. Google, OpenAI ve Anthropic'in NSA'nın talebi ü...",
+      "long_summary": "ABD Ulusal Güvenlik Ajansının (NSA), yapay zeka destekli kriptografi araştırmalarına yönelik kapsamlı kısıtlamalar getirmeyi değerlendirdiği bildirildi. Google, OpenAI ve Anthropic'in NSA'nın talebi ü...",
+      "long_summary_tr": "ABD Ulusal Güvenlik Ajansının (NSA), yapay zeka destekli kriptografi araştırmalarına yönelik kapsamlı kısıtlamalar getirmeyi değerlendirdiği bildirildi. Google, OpenAI ve Anthropic'in NSA'nın talebi ü...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b15da4502cc4f6e7349db75/PICNEWS/tr/abd-yapay-zeka-ile-sifreleme-arastirmalarina-kisitlama-getirmeye-hazirlaniyor-07-12-26/",
+      "image": "https://news-files.foreks.com/images/3048f2fff1eb47208fed834b97c9c8b8.jpeg",
+      "published_at": "2026-12-06T21:57:25+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "'It takes time' - Woods reflects after finishing last on return",
+      "title_tr": "'It takes time' - Woods reflects after finishing last on return",
+      "summary": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+      "summary_tr": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+      "long_summary": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+      "long_summary_tr": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c6zjrw31nprgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3173/live/a25a1950-f1be-11f1-9630-09b3bd638639.jpg",
+      "published_at": "2026-12-06T21:53:21+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Bakan Çiftçi'den turuncu kod verilen 6 ile tedbir çağrısı",
+      "title_tr": "Bakan Çiftçi'den turuncu kod verilen 6 ile tedbir çağrısı",
+      "summary": "İçişleri Bakanı Mustafa Çiftçi, \"Özellikle turuncu kodla uyarı verilen Düzce, Ordu, Giresun, Erzincan, Malatya ve Bingöl'de yaşayan vatandaşlarımızdan azami hassasiyet göstermelerini istirham ediyorum\" ifadesini kullandı",
+      "summary_tr": "İçişleri Bakanı Mustafa Çiftçi, \"Özellikle turuncu kodla uyarı verilen Düzce, Ordu, Giresun, Erzincan, Malatya ve Bingöl'de yaşayan vatandaşlarımızdan azami hassasiyet göstermelerini istirham ediyorum\" ifadesini kullandı",
+      "long_summary": "İçişleri Bakanı Mustafa Çiftçi, \"Özellikle turuncu kodla uyarı verilen Düzce, Ordu, Giresun, Erzincan, Malatya ve Bingöl'de yaşayan vatandaşlarımızdan azami hassasiyet göstermelerini istirham ediyorum\" ifadesini kullandı",
+      "long_summary_tr": "İçişleri Bakanı Mustafa Çiftçi, \"Özellikle turuncu kodla uyarı verilen Düzce, Ordu, Giresun, Erzincan, Malatya ve Bingöl'de yaşayan vatandaşlarımızdan azami hassasiyet göstermelerini istirham ediyorum\" ifadesini kullandı",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/icisleri-bakani-ciftci-den-turuncu-kod-verilen-6-ile-tedbir-cagrisi-3932827",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796593652/3932827/jpg/1920x1080",
+      "published_at": "2026-12-06T21:47:47+00:00"
     },
     {
       "origin": "turkiye",
@@ -997,21 +1041,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "NTV",
-      "title": "İstanbul'dan kar manzaraları. Lapa lapa yağıyor",
-      "title_tr": "İstanbul'dan kar manzaraları. Lapa lapa yağıyor",
-      "summary": "İstanbul'un birçok ilçesinde beklenen kar yağışının etkisiyle yollar beyaza büründü.",
-      "summary_tr": "İstanbul'un birçok ilçesinde beklenen kar yağışının etkisiyle yollar beyaza büründü.",
-      "long_summary": "İstanbul'un birçok ilçesinde beklenen kar yağışının etkisiyle yollar beyaza büründü.",
-      "long_summary_tr": "İstanbul'un birçok ilçesinde beklenen kar yağışının etkisiyle yollar beyaza büründü.",
+      "title": "Yurdun birçok noktasında yoğun kar var. Araçlar mahsur kaldı, ulaşımda aksamalar yaşanıyor",
+      "title_tr": "Yurdun birçok noktasında yoğun kar var. Araçlar mahsur kaldı, ulaşımda aksamalar yaşanıyor",
+      "summary": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
+      "summary_tr": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
+      "long_summary": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
+      "long_summary_tr": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.ntv.com.tr/turkiye/galeri-istanbuldan-kar-manzaralari-lapa-lapa-yagiyor-1754258",
-      "image": "https://images.ntv.com.tr/images/AW848226_01-995073.jpg",
-      "published_at": "2026-12-06T20:51:30+00:00"
+      "url": "https://www.ntv.com.tr/turkiye/galeri-yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ekipler-kurtardi-1754254",
+      "image": "https://images.ntv.com.tr/images/AA-20261206-43282369-43282361-KONYA_AFYONKARAHISAR_VE_KARAMANDA_KAR_YAGISI_ETKISINI_SURDURUYOR-141657.jpg",
+      "published_at": "2026-12-06T21:46:30+00:00"
     },
     {
       "origin": "turkiye",
@@ -1019,65 +1063,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Riyad'da gökdelene İHA saldırısı",
-      "title_tr": "Riyad'da gökdelene İHA saldırısı",
-      "summary": "Suudi Arabistan'ın başkenti Riyad'daki gökdelenlerden biri olan Faysaliye Kulesi'ne Husiler tarafından insansız hava aracıyla saldırı düzenlendi. Saldırıda ölen ya da yaralanan olmadığı belirtildi",
-      "summary_tr": "Suudi Arabistan'ın başkenti Riyad'daki gökdelenlerden biri olan Faysaliye Kulesi'ne Husiler tarafından insansız hava aracıyla saldırı düzenlendi. Saldırıda ölen ya da yaralanan olmadığı belirtildi",
-      "long_summary": "Suudi Arabistan'ın başkenti Riyad'daki gökdelenlerden biri olan Faysaliye Kulesi'ne Husiler tarafından insansız hava aracıyla saldırı düzenlendi. Saldırıda ölen ya da yaralanan olmadığı belirtildi",
-      "long_summary_tr": "Suudi Arabistan'ın başkenti Riyad'daki gökdelenlerden biri olan Faysaliye Kulesi'ne Husiler tarafından insansız hava aracıyla saldırı düzenlendi. Saldırıda ölen ya da yaralanan olmadığı belirtildi",
+      "title": "Milan 83'te üç puanı kaptı!",
+      "title_tr": "Milan 83'te üç puanı kaptı!",
+      "summary": "İtalya Serie A'nın 14. haftasında Milan, sahasında Parma'yı 1-0 mağlup etti. 83. dakikada Ardon Jashari'nin kaydettiği golle ligdeki galibiyet serisini 5 maça çıkaran Milan, haftayı 33 puanla 4. sırada tamamladı. Ligde üst üste 4. kez yenilgi yaşayan ve 90+5. dakikada Giovanni Fabbian'ın gördüğü kırmızı kartla mücadeleyi 10 kişi bitiren Parma ise 8 puanda kaldı.",
+      "summary_tr": "İtalya Serie A'nın 14. haftasında Milan, sahasında Parma'yı 1-0 mağlup etti. 83. dakikada Ardon Jashari'nin kaydettiği golle ligdeki galibiyet serisini 5 maça çıkaran Milan, haftayı 33 puanla 4. sırada tamamladı. Ligde üst üste 4. kez yenilgi yaşayan ve 90+5. dakikada Giovanni Fabbian'ın gördüğü kırmızı kartla mücadeleyi 10 kişi bitiren Parma ise 8 puanda kaldı.",
+      "long_summary": "İtalya Serie A'nın 14. haftasında Milan, sahasında Parma'yı 1-0 mağlup etti. 83. dakikada Ardon Jashari'nin kaydettiği golle ligdeki galibiyet serisini 5 maça çıkaran Milan, haftayı 33 puanla 4. sırada tamamladı. Ligde üst üste 4. kez yenilgi yaşayan ve 90+5. dakikada Giovanni Fabbian'ın gördüğü kırmızı kartla mücadeleyi 10 kişi bitiren Parma ise 8 puanda kaldı.",
+      "long_summary_tr": "İtalya Serie A'nın 14. haftasında Milan, sahasında Parma'yı 1-0 mağlup etti. 83. dakikada Ardon Jashari'nin kaydettiği golle ligdeki galibiyet serisini 5 maça çıkaran Milan, haftayı 33 puanla 4. sırada tamamladı. Ligde üst üste 4. kez yenilgi yaşayan ve 90+5. dakikada Giovanni Fabbian'ın gördüğü kırmızı kartla mücadeleyi 10 kişi bitiren Parma ise 8 puanda kaldı.",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/dunya/suudi-arabistan-in-baskenti-riyad-da-gokdelene-iha-saldirisi-3932817",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796589671/3932817/jpg/1920x1080",
-      "published_at": "2026-12-06T20:43:30+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Magazin",
-      "category_slug": "magazin",
-      "is_local": false,
-      "source": "Elle",
-      "title": "Julia Roberts and Daniel Moder’s Complete Relationship Timeline",
-      "title_tr": "Julia Roberts and Daniel Moder’s Complete Relationship Timeline",
-      "summary": "Julia Roberts and Daniel Moder’s Complete Relationship Timeline",
-      "summary_tr": "Julia Roberts and Daniel Moder’s Complete Relationship Timeline",
-      "long_summary": "Julia Roberts and Daniel Moder’s Complete Relationship Timeline",
-      "long_summary_tr": "Julia Roberts and Daniel Moder’s Complete Relationship Timeline",
-      "why_important": [
-        "Kamuoyunun ve medyanın ilgisini çekmesi"
-      ],
-      "possible_impacts": [
-        "Kamuoyunun ilgisi farklı alanlara kayabilir"
-      ],
-      "url": "https://www.elle.com/culture/celebrities/a61754909/julia-roberts-daniel-moder-relationship-timeline/",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/68690156-e6e7-455b-b883-8e8b3776717e.jpeg",
-      "published_at": "2026-12-06T20:40:00+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Magazin",
-      "category_slug": "magazin",
-      "is_local": false,
-      "source": "Elle",
-      "title": "Bridgerton Season 5: What We Know So Far",
-      "title_tr": "Bridgerton Season 5: What We Know So Far",
-      "summary": "Another Bridgerton sibling will get their turn in the spotlight.",
-      "summary_tr": "Another Bridgerton sibling will get their turn in the spotlight.",
-      "long_summary": "Another Bridgerton sibling will get their turn in the spotlight.",
-      "long_summary_tr": "Another Bridgerton sibling will get their turn in the spotlight.",
-      "why_important": [
-        "Kamuoyunun ve medyanın ilgisini çekmesi"
-      ],
-      "possible_impacts": [
-        "Kamuoyunun ilgisi farklı alanlara kayabilir"
-      ],
-      "url": "https://www.elle.com/culture/movies-tv/a64795264/bridgerton-season-5-release-date-news-cast-plot-details/",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/91c898f8-7e95-4cfc-a14c-0eb29737f84c.jpeg",
-      "published_at": "2026-12-06T20:36:00+00:00"
+      "url": "https://www.haberturk.com/spor/milan-parma-mac-sonucu-iste-milan-parma-maci-ozeti-italya-serie-a-3932826",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796593521/3932826/jpg/1920x1080",
+      "published_at": "2026-12-06T21:46:01+00:00"
     },
     {
       "origin": "turkiye",
@@ -1085,21 +1085,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "İsrail'de hükümet kuruldu",
-      "title_tr": "İsrail'de hükümet kuruldu",
-      "summary": "İsrail’de \"Değişim Bloku\" ve Yashar Partisi lideri Gadi Eisenkot, mevcut Başbakan Binyamin Netanyahu dönemini sonlandıracak koalisyon hükümetini kurduğunu bildirdi. Eisenkot hükümetinin güven oylamasının çarşamba günü İsrail Meclisinde yapılması bekleniyor",
-      "summary_tr": "İsrail’de \"Değişim Bloku\" ve Yashar Partisi lideri Gadi Eisenkot, mevcut Başbakan Binyamin Netanyahu dönemini sonlandıracak koalisyon hükümetini kurduğunu bildirdi. Eisenkot hükümetinin güven oylamasının çarşamba günü İsrail Meclisinde yapılması bekleniyor",
-      "long_summary": "İsrail’de \"Değişim Bloku\" ve Yashar Partisi lideri Gadi Eisenkot, mevcut Başbakan Binyamin Netanyahu dönemini sonlandıracak koalisyon hükümetini kurduğunu bildirdi. Eisenkot hükümetinin güven oylamasının çarşamba günü İsrail Meclisinde yapılması bekleniyor",
-      "long_summary_tr": "İsrail’de \"Değişim Bloku\" ve Yashar Partisi lideri Gadi Eisenkot, mevcut Başbakan Binyamin Netanyahu dönemini sonlandıracak koalisyon hükümetini kurduğunu bildirdi. Eisenkot hükümetinin güven oylamasının çarşamba günü İsrail Meclisinde yapılması bekleniyor",
+      "title": "İran: Top tamamen ABD'nin sahasında",
+      "title_tr": "İran: Top tamamen ABD'nin sahasında",
+      "summary": "İran Dışişleri Bakanı Abbas Erakçi, ABD ile geçmişte yürütülen müzakerelerin savaşla veya Washington yönetiminin kendi yaptığı anlaşmaları ihlal etmesiyle sonuçlandığını belirtti. Güvenin yeniden tesis edilmesi için kullanılabilecek bazı adımlar bulunduğunu kaydeden Erakçi, \"Bize göre top tamamen ABD'nin sahasında.\" ifadesini kullandı",
+      "summary_tr": "İran Dışişleri Bakanı Abbas Erakçi, ABD ile geçmişte yürütülen müzakerelerin savaşla veya Washington yönetiminin kendi yaptığı anlaşmaları ihlal etmesiyle sonuçlandığını belirtti. Güvenin yeniden tesis edilmesi için kullanılabilecek bazı adımlar bulunduğunu kaydeden Erakçi, \"Bize göre top tamamen ABD'nin sahasında.\" ifadesini kullandı",
+      "long_summary": "İran Dışişleri Bakanı Abbas Erakçi, ABD ile geçmişte yürütülen müzakerelerin savaşla veya Washington yönetiminin kendi yaptığı anlaşmaları ihlal etmesiyle sonuçlandığını belirtti. Güvenin yeniden tesis edilmesi için kullanılabilecek bazı adımlar bulunduğunu kaydeden Erakçi, \"Bize göre top tamamen ABD'nin sahasında.\" ifadesini kullandı",
+      "long_summary_tr": "İran Dışişleri Bakanı Abbas Erakçi, ABD ile geçmişte yürütülen müzakerelerin savaşla veya Washington yönetiminin kendi yaptığı anlaşmaları ihlal etmesiyle sonuçlandığını belirtti. Güvenin yeniden tesis edilmesi için kullanılabilecek bazı adımlar bulunduğunu kaydeden Erakçi, \"Bize göre top tamamen ABD'nin sahasında.\" ifadesini kullandı",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/dunya/son-dakika-israil-de-hukumet-kuruldu-3932812",
-      "image": "https://im.haberturk.com/l/2026/12/06/ver1796589282/3932812/jpg/1920x1080",
-      "published_at": "2026-12-06T20:35:37+00:00"
+      "url": "https://www.haberturk.com/dunya/iran-top-tamamen-abd-nin-sahasinda-3932825",
+      "image": "https://im.haberturk.com/l/2026/12/07/ver1796593354/3932825/jpg/1920x1080",
+      "published_at": "2026-12-06T21:43:35+00:00"
     }
   ]
 }
