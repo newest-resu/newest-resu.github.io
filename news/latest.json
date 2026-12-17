@@ -1,71 +1,643 @@
 {
-  "updated_at": "2026-12-17T00:56:02.734934+00:00",
+  "updated_at": "2026-12-17T07:04:56.203390+00:00",
   "articles": [
+    {
+      "origin": "yabanci",
+      "category": "Magazin",
+      "category_slug": "magazin",
+      "is_local": false,
+      "source": "Elle",
+      "title": "Pisces Daily Horoscope",
+      "title_tr": "Pisces Daily Horoscope",
+      "summary": "(February 19 - March 20)",
+      "summary_tr": "(February 19 - March 20)",
+      "long_summary": "(February 19 - March 20)",
+      "long_summary_tr": "(February 19 - March 20)",
+      "why_important": [
+        "Kamuoyunun ve medyanın ilgisini çekmesi"
+      ],
+      "possible_impacts": [
+        "Kamuoyunun ilgisi farklı alanlara kayabilir"
+      ],
+      "url": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg",
+      "published_at": "2026-12-17T07:00:03+00:00"
+    },
     {
       "origin": "turkiye",
       "category": "Gündem",
       "category_slug": "gundem",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "AB’den Putin’e net mesaj",
-      "title_tr": "AB’den Putin’e net mesaj",
-      "summary": "Avrupa Birliği (AB) liderleri, Brüksel’de düzenlenen yılın son olağan zirvesinde Ukrayna’ya siyasi, askeri ve mali desteğin sürdürüleceği mesajını yinelerken Rusya’ya yönelik yaptırımların artırılması, Karadeniz’de sivil gemilerin güvenli geçişinin sağlanması ve Moskova’nın barış konusunda somut adım atması çağrısında bulundu. Ukrayna Devlet Başkanı Volodimir Zelenskiy’nin de katıldığı zirvede, Avrupa’nın güvenliğini ilgilendiren müzakerelerin Avrupa olmadan yürütülemeyeceği vurgulanırken Ukrayna’nın acil finansman ihtiyacının bir sonraki zirvede yeniden ele alınması kararlaştırıldı. AB’nin genişleme süreci ve Avrupa’nın rekabet gücü de gündeme gelirken, Birliğin 2028-2034 dönemini kapsayan uzun vadeli bütçesi konusunda ise uzlaşma sağlanamadı",
-      "summary_tr": "Avrupa Birliği (AB) liderleri, Brüksel’de düzenlenen yılın son olağan zirvesinde Ukrayna’ya siyasi, askeri ve mali desteğin sürdürüleceği mesajını yinelerken Rusya’ya yönelik yaptırımların artırılması, Karadeniz’de sivil gemilerin güvenli geçişinin sağlanması ve Moskova’nın barış konusunda somut adım atması çağrısında bulundu. Ukrayna Devlet Başkanı Volodimir Zelenskiy’nin de katıldığı zirvede, Avrupa’nın güvenliğini ilgilendiren müzakerelerin Avrupa olmadan yürütülemeyeceği vurgulanırken Ukrayna’nın acil finansman ihtiyacının bir sonraki zirvede yeniden ele alınması kararlaştırıldı. AB’nin genişleme süreci ve Avrupa’nın rekabet gücü de gündeme gelirken, Birliğin 2028-2034 dönemini kapsayan uzun vadeli bütçesi konusunda ise uzlaşma sağlanamadı",
-      "long_summary": "Avrupa Birliği (AB) liderleri, Brüksel’de düzenlenen yılın son olağan zirvesinde Ukrayna’ya siyasi, askeri ve mali desteğin sürdürüleceği mesajını yinelerken Rusya’ya yönelik yaptırımların artırılması, Karadeniz’de sivil gemilerin güvenli geçişinin sağlanması ve Moskova’nın barış konusunda somut adım atması çağrısında bulundu. Ukrayna Devlet Başkanı Volodimir Zelenskiy’nin de katıldığı zirvede, Avrupa’nın güvenliğini ilgilendiren müzakerelerin Avrupa olmadan yürütülemeyeceği vurgulanırken",
-      "long_summary_tr": "Avrupa Birliği (AB) liderleri, Brüksel’de düzenlenen yılın son olağan zirvesinde Ukrayna’ya siyasi, askeri ve mali desteğin sürdürüleceği mesajını yinelerken Rusya’ya yönelik yaptırımların artırılması, Karadeniz’de sivil gemilerin güvenli geçişinin sağlanması ve Moskova’nın barış konusunda somut adım atması çağrısında bulundu. Ukrayna Devlet Başkanı Volodimir Zelenskiy’nin de katıldığı zirvede, Avrupa’nın güvenliğini ilgilendiren müzakerelerin Avrupa olmadan yürütülemeyeceği vurgulanırken",
+      "source": "NTV",
+      "title": "Annesi minibüsün altında kaldı: Küçük kızın çığlıkları yürek burktu",
+      "title_tr": "Annesi minibüsün altında kaldı: Küçük kızın çığlıkları yürek burktu",
+      "summary": "Hakkâri’de kar yağışı ve buzlanma nedeniyle kontrolden çıkan minibüs, rampadan aşağı kayarak yolda yürüyen kadına çarptı.",
+      "summary_tr": "Hakkâri’de kar yağışı ve buzlanma nedeniyle kontrolden çıkan minibüs, rampadan aşağı kayarak yolda yürüyen kadına çarptı.",
+      "long_summary": "Hakkâri’de kar yağışı ve buzlanma nedeniyle kontrolden çıkan minibüs, rampadan aşağı kayarak yolda yürüyen kadına çarptı.",
+      "long_summary_tr": "Hakkâri’de kar yağışı ve buzlanma nedeniyle kontrolden çıkan minibüs, rampadan aşağı kayarak yolda yürüyen kadına çarptı.",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/dunya/ab-liderlerinden-kisaltilmis-zirve-3935564",
-      "image": "https://im.haberturk.com/l/2026/12/17/ver1797465283/3935564/jpg/1920x1080",
-      "published_at": "2026-12-17T00:36:19+00:00"
+      "url": "https://www.ntv.com.tr/turkiye/video-annesi-minibusun-altinda-kaldi-kucuk-kizin-cigliklari-yurek-burktu-1755930",
+      "image": "https://images.ntv.com.tr/images/ssddd-465306.png",
+      "published_at": "2026-12-17T06:58:48+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "PİYASAYA BAKIŞ- Borsa güne yükselişle başladı",
+      "title_tr": "PİYASAYA BAKIŞ- Borsa güne yükselişle başladı",
+      "summary": "BIST 100 endeksi güne 67,88 puan artışla 10775,67 puandan başladı.ForInvest Haber anketine göre BIST 100 endeksinin güne 22,0 puan artışla başlaması bekleniyordu.ForInvest Haber'in BIST100 endeksi açı...",
+      "summary_tr": "BIST 100 endeksi güne 67,88 puan artışla 10775,67 puandan başladı.ForInvest Haber anketine göre BIST 100 endeksinin güne 22,0 puan artışla başlaması bekleniyordu.ForInvest Haber'in BIST100 endeksi açı...",
+      "long_summary": "BIST 100 endeksi güne 67,88 puan artışla 10775,67 puandan başladı.ForInvest Haber anketine göre BIST 100 endeksinin güne 22,0 puan artışla başlaması bekleniyordu.ForInvest Haber'in BIST100 endeksi açı...",
+      "long_summary_tr": "BIST 100 endeksi güne 67,88 puan artışla 10775,67 puandan başladı.ForInvest Haber anketine göre BIST 100 endeksinin güne 22,0 puan artışla başlaması bekleniyordu.ForInvest Haber'in BIST100 endeksi açı...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b2388015a74165cc0945def/PICNEWS/tr/piyasaya-bakis-borsa-gune-yukselisle-basladi-17-12-26/",
+      "image": "https://news-files.foreks.com/images/9bed727106ad4007ba803cc3a45dfde7.jpeg",
+      "published_at": "2026-12-17T06:58:09+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "Netaş'tan 39,5 milyon dolarlık yeni sipariş",
+      "title_tr": "Netaş'tan 39,5 milyon dolarlık yeni sipariş",
+      "summary": "Netaş Telekomünikasyon (NETAS), Türkiye'nin önde gelen telekomünikasyon operatörlerinden birinden toplam 39 milyon 465 bin 565 dolar tutarında sipariş aldı.",
+      "summary_tr": "Netaş Telekomünikasyon (NETAS), Türkiye'nin önde gelen telekomünikasyon operatörlerinden birinden toplam 39 milyon 465 bin 565 dolar tutarında sipariş aldı.",
+      "long_summary": "Netaş Telekomünikasyon (NETAS), Türkiye'nin önde gelen telekomünikasyon operatörlerinden birinden toplam 39 milyon 465 bin 565 dolar tutarında sipariş aldı.",
+      "long_summary_tr": "Netaş Telekomünikasyon (NETAS), Türkiye'nin önde gelen telekomünikasyon operatörlerinden birinden toplam 39 milyon 465 bin 565 dolar tutarında sipariş aldı.",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b2387815a74165cc0945de9/PICNEWS/tr/netas-tan-39-5-milyon-dolarlik-yeni-siparis-17-12-26/",
+      "image": "https://news-files.foreks.com/images/c8fb94e58a264f34a94a2585b79d7409.jpeg",
+      "published_at": "2026-12-17T06:56:01+00:00"
     },
     {
       "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
+      "category": "Spor",
+      "category_slug": "spor",
       "is_local": false,
-      "source": "IGN",
-      "title": "These $12 Roller Blade Style Caster Wheels Are a Big Upgrade For Your Gaming Chair",
-      "title_tr": "These $12 Roller Blade Style Caster Wheels Are a Big Upgrade For Your Gaming Chair",
-      "summary": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more",
-      "summary_tr": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more",
-      "long_summary": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more",
-      "long_summary_tr": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more",
+      "source": "Sky Sports",
+      "title": "Smith out ill as Tribe debuts for England in first Test vs South Africa LIVE!",
+      "title_tr": "Smith out ill as Tribe debuts for England in first Test vs South Africa LIVE!",
+      "summary": "Smith out ill as Tribe debuts for England in first Test vs South Africa LIVE!",
+      "summary_tr": "Smith out ill as Tribe debuts for England in first Test vs South Africa LIVE!",
+      "long_summary": "Smith out ill as Tribe debuts for England in first Test vs South Africa LIVE!",
+      "long_summary_tr": "Smith out ill as Tribe debuts for England in first Test vs South Africa LIVE!",
       "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
+        "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.ign.com/articles/roller-blade-style-gaming-chair-caster-wheels-deal-december-2026",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/ollvancasters-1797461924293.jpg",
-      "published_at": "2026-12-17T00:35:00+00:00"
+      "url": "https://www.skysports.com/cricket/live-blog/12040/13624486/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-play-at-wanderers-in-johannesburg",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-asa-tribe-england-lions-cricket_7417863.jpg?20261127140118",
+      "published_at": "2026-12-17T06:55:00+00:00"
     },
     {
-      "origin": "yabanci",
-      "category": "Dünya",
-      "category_slug": "dunya",
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
       "is_local": false,
-      "source": "BBC World",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "title_tr": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "summary_tr": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "long_summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "long_summary_tr": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "source": "Dünya Gazetesi",
+      "title": "Altın mı, dolar mı, borsa mı? 464 milyar doları yönetenlerin tercihleri belli oldu",
+      "title_tr": "Altın mı, dolar mı, borsa mı? 464 milyar doları yönetenlerin tercihleri belli oldu",
+      "summary": "Bank of America&#039;nın aralık ayı Küresel Fon Yöneticileri Anketi, 2027 yılı öncesinde büyük yatırımcıların portföylerindeki değişimi ortaya koydu. Altının değerinin altında işlem gördüğünü düşünenlerin net oranı rekor kırarken dolara yönelik pozisyonlar yaklaşık dört yıl sonra yeniden ilk sıraya yerleşti. Fon yöneticilerinin piyasalara yönelik iyimserliğine rağmen bankadan dikkat çeken bir düşüş uyarısı geldi.",
+      "summary_tr": "Bank of America&#039;nın aralık ayı Küresel Fon Yöneticileri Anketi, 2027 yılı öncesinde büyük yatırımcıların portföylerindeki değişimi ortaya koydu. Altının değerinin altında işlem gördüğünü düşünenlerin net oranı rekor kırarken dolara yönelik pozisyonlar yaklaşık dört yıl sonra yeniden ilk sıraya yerleşti. Fon yöneticilerinin piyasalara yönelik iyimserliğine rağmen bankadan dikkat çeken bir düşüş uyarısı geldi.",
+      "long_summary": "Bank of America&#039;nın aralık ayı Küresel Fon Yöneticileri Anketi, 2027 yılı öncesinde büyük yatırımcıların portföylerindeki değişimi ortaya koydu. Altının değerinin altında işlem gördüğünü düşünenlerin net oranı rekor kırarken dolara yönelik pozisyonlar yaklaşık dört yıl sonra yeniden ilk sıraya yerleşti. Fon yöneticilerinin piyasalara yönelik iyimserliğine rağmen bankadan dikkat çeken bir düşüş uyarısı geldi.",
+      "long_summary_tr": "Bank of America&#039;nın aralık ayı Küresel Fon Yöneticileri Anketi, 2027 yılı öncesinde büyük yatırımcıların portföylerindeki değişimi ortaya koydu. Altının değerinin altında işlem gördüğünü düşünenlerin net oranı rekor kırarken dolara yönelik pozisyonlar yaklaşık dört yıl sonra yeniden ilk sıraya yerleşti. Fon yöneticilerinin piyasalara yönelik iyimserliğine rağmen bankadan dikkat çeken bir düşüş uyarısı geldi.",
       "why_important": [
-        "Uluslararası dengeleri ilgilendirmesi"
+        "Makro ekonomik dengeler açısından önem taşıması"
       ],
       "possible_impacts": [
-        "Uluslararası ilişkilerde dengeler değişebilir"
+        "Ekonomik beklentiler yeniden şekillenebilir"
       ],
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a28/live/8fe2fc80-f581-11f1-9aeb-93c1e64a38f2.jpg",
-      "published_at": "2026-12-17T00:30:57+00:00"
+      "url": "https://www.dunya.com/foto-galeri/ekonomi/altin-mi-dolar-mi-borsa-mi-464-milyar-dolari-yonetenlerin-tercihleri-belli-oldu-galeri-851304",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/00-ana-gorsel-mezk_cover.jpg",
+      "published_at": "2026-12-17T06:52:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Bloomberg HT",
+      "title": "AB liderlerinden Hernandez de Cos'a onay",
+      "title_tr": "AB liderlerinden Hernandez de Cos'a onay",
+      "summary": "Avrupa Birliği liderleri, İspanyol Pablo Hernandez de Cos'u bir sonraki Avrupa Merkez Bankası (AMB) Başkanı olarak atadı. Böylelikle Avrupa'nın en güçlü finans kurumunda politika sürekliliğinde bir kesinti yaşanmamış oldu.",
+      "summary_tr": "Avrupa Birliği liderleri, İspanyol Pablo Hernandez de Cos'u bir sonraki Avrupa Merkez Bankası (AMB) Başkanı olarak atadı. Böylelikle Avrupa'nın en güçlü finans kurumunda politika sürekliliğinde bir kesinti yaşanmamış oldu.",
+      "long_summary": "Avrupa Birliği liderleri, İspanyol Pablo Hernandez de Cos'u bir sonraki Avrupa Merkez Bankası (AMB) Başkanı olarak atadı. Böylelikle Avrupa'nın en güçlü finans kurumunda politika sürekliliğinde bir kesinti yaşanmamış oldu.",
+      "long_summary_tr": "Avrupa Birliği liderleri, İspanyol Pablo Hernandez de Cos'u bir sonraki Avrupa Merkez Bankası (AMB) Başkanı olarak atadı. Böylelikle Avrupa'nın en güçlü finans kurumunda politika sürekliliğinde bir kesinti yaşanmamış oldu.",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.bloomberght.com/ab-liderlerinden-de-cosa-onay-3797973",
+      "image": "https://geoim.bloomberght.com/l/2026/12/17/ver1797490452/3797973/jpg/1280x720",
+      "published_at": "2026-12-17T06:52:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Limon alırken bu ayrıntıya dikkat: Hem daha lezzetli hem de daha uzun süre dayanıyor",
+      "title_tr": "Limon alırken bu ayrıntıya dikkat: Hem daha lezzetli hem de daha uzun süre dayanıyor",
+      "summary": "Market ve pazar tezgahlarında birbirine benzeyen limonlar arasında lezzet ve dayanıklılık açısından önemli farklılıklar bulunuyor. Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, tüketicilerin sıklıkla tercih ettiği limon çeşitleri arasındaki farkları anlattı. Gerçek limonun hangisi olduğunu açıklayan Doğan, yoğun aroması ve uzun raf ömrüyle öne çıkan çeşidin bahçede kilosunun 12 liradan satıldığını söyledi.",
+      "summary_tr": "Market ve pazar tezgahlarında birbirine benzeyen limonlar arasında lezzet ve dayanıklılık açısından önemli farklılıklar bulunuyor. Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, tüketicilerin sıklıkla tercih ettiği limon çeşitleri arasındaki farkları anlattı. Gerçek limonun hangisi olduğunu açıklayan Doğan, yoğun aroması ve uzun raf ömrüyle öne çıkan çeşidin bahçede kilosunun 12 liradan satıldığını söyledi.",
+      "long_summary": "Market ve pazar tezgahlarında birbirine benzeyen limonlar arasında lezzet ve dayanıklılık açısından önemli farklılıklar bulunuyor. Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, tüketicilerin sıklıkla tercih ettiği limon çeşitleri arasındaki farkları anlattı. Gerçek limonun hangisi olduğunu açıklayan Doğan, yoğun aroması ve uzun raf ömrüyle öne çıkan çeşidin bahçede kilosunun 12 liradan satıldığını söyledi.",
+      "long_summary_tr": "Market ve pazar tezgahlarında birbirine benzeyen limonlar arasında lezzet ve dayanıklılık açısından önemli farklılıklar bulunuyor. Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan, tüketicilerin sıklıkla tercih ettiği limon çeşitleri arasındaki farkları anlattı. Gerçek limonun hangisi olduğunu açıklayan Doğan, yoğun aroması ve uzun raf ömrüyle öne çıkan çeşidin bahçede kilosunun 12 liradan satıldığını söyledi.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/video-galeri/ekonomi/limon-alirken-bu-ayrintiya-dikkat-hem-daha-lezzetli-hem-de-daha-uzun-sure-dayaniyor-video-851303",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/yeni-proje-2026-12-17t094950-oeww_cover.jpg",
+      "published_at": "2026-12-17T06:51:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Avrupa Merkez Bankası Başkanı belli oldu",
+      "title_tr": "Avrupa Merkez Bankası Başkanı belli oldu",
+      "summary": "Avrupa Konseyi, eski İspanya Merkez Bankası Başkanı Pablo Hernandez de Cos'un Avrupa Merkez Bankası (ECB) Başkanı olarak atadı. Hernandez de Cos, 8 Şubat 2027 tarihinden itibaren görevden ayrılacak olan Christine Lagarde'ın yerini alacak",
+      "summary_tr": "Avrupa Konseyi, eski İspanya Merkez Bankası Başkanı Pablo Hernandez de Cos'un Avrupa Merkez Bankası (ECB) Başkanı olarak atadı. Hernandez de Cos, 8 Şubat 2027 tarihinden itibaren görevden ayrılacak olan Christine Lagarde'ın yerini alacak",
+      "long_summary": "Avrupa Konseyi, eski İspanya Merkez Bankası Başkanı Pablo Hernandez de Cos'un Avrupa Merkez Bankası (ECB) Başkanı olarak atadı. Hernandez de Cos, 8 Şubat 2027 tarihinden itibaren görevden ayrılacak olan Christine Lagarde'ın yerini alacak",
+      "long_summary_tr": "Avrupa Konseyi, eski İspanya Merkez Bankası Başkanı Pablo Hernandez de Cos'un Avrupa Merkez Bankası (ECB) Başkanı olarak atadı. Hernandez de Cos, 8 Şubat 2027 tarihinden itibaren görevden ayrılacak olan Christine Lagarde'ın yerini alacak",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/ekonomi/avrupa-merkez-bankasi-baskani-belli-oldu-3935606",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797490092/3935606/jpg/1920x1080",
+      "published_at": "2026-12-17T06:49:31+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Vitamin takviyelerinde içerik çakışması riskine dikkat!",
+      "title_tr": "Vitamin takviyelerinde içerik çakışması riskine dikkat!",
+      "summary": "Bağışıklığı güçlendirmek, hastalıklardan korunmak ve genç kalmak için sıkça başvurulan vitamin-mineral takviyelerinin bilinçsiz kullanımı sağlığımızı tehlikeye atabiliyor. Çevre tavsiyesiyle alınan ya da evde bulunan takviye ürünlerin fazla ve kontrolsüzce tüketimi hastalıklara davetiye çıkarıyor. Uzmanlar aynı anda çok sayıda takviye ürün kullanılmasının da içerik çakışmasına neden olarak metabolik dengesizlikler hatta organ hasarlarına yol açabileceği konusunda uyarıyor. İç Hastalıkları Uzmanı Uzm. Dr. Bilal Uğurlukişi, vitamin ve mineral takviyeleriyle ilgili dikkat edilmesi gerekenleri anlattı",
+      "summary_tr": "Bağışıklığı güçlendirmek, hastalıklardan korunmak ve genç kalmak için sıkça başvurulan vitamin-mineral takviyelerinin bilinçsiz kullanımı sağlığımızı tehlikeye atabiliyor. Çevre tavsiyesiyle alınan ya da evde bulunan takviye ürünlerin fazla ve kontrolsüzce tüketimi hastalıklara davetiye çıkarıyor. Uzmanlar aynı anda çok sayıda takviye ürün kullanılmasının da içerik çakışmasına neden olarak metabolik dengesizlikler hatta organ hasarlarına yol açabileceği konusunda uyarıyor. İç Hastalıkları Uzmanı Uzm. Dr. Bilal Uğurlukişi, vitamin ve mineral takviyeleriyle ilgili dikkat edilmesi gerekenleri anlattı",
+      "long_summary": "Bağışıklığı güçlendirmek, hastalıklardan korunmak ve genç kalmak için sıkça başvurulan vitamin-mineral takviyelerinin bilinçsiz kullanımı sağlığımızı tehlikeye atabiliyor. Çevre tavsiyesiyle alınan ya da evde bulunan takviye ürünlerin fazla ve kontrolsüzce tüketimi hastalıklara davetiye çıkarıyor. Uzmanlar aynı anda çok sayıda takviye ürün kullanılmasının da içerik çakışmasına neden olarak metabolik dengesizlikler hatta organ hasarlarına yol açabileceği konusunda uyarıyor. İç Hastalıkları",
+      "long_summary_tr": "Bağışıklığı güçlendirmek, hastalıklardan korunmak ve genç kalmak için sıkça başvurulan vitamin-mineral takviyelerinin bilinçsiz kullanımı sağlığımızı tehlikeye atabiliyor. Çevre tavsiyesiyle alınan ya da evde bulunan takviye ürünlerin fazla ve kontrolsüzce tüketimi hastalıklara davetiye çıkarıyor. Uzmanlar aynı anda çok sayıda takviye ürün kullanılmasının da içerik çakışmasına neden olarak metabolik dengesizlikler hatta organ hasarlarına yol açabileceği konusunda uyarıyor. İç Hastalıkları",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/saglik/vitamin-takviyelerinde-icerik-cakismasi-riskine-dikkat-haberler-3935599",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797489418/3935599/jpg/1920x1080",
+      "published_at": "2026-12-17T06:49:25+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Arjantin ekonomisi teknik resesyona girdi",
+      "title_tr": "Arjantin ekonomisi teknik resesyona girdi",
+      "summary": "Arjantin ekonomisi, yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 1,6, yıllık bazda ise yüzde 1,3 daralarak teknik resesyona girdi. Ekonomistlerin 2026 yılına ilişkin büyüme beklentisi yüzde 0,6&#039;ya kadar gerilerken, son ekonomik göstergeler yılın son çeyreğinde toparlanmaya işaret etti.",
+      "summary_tr": "Arjantin ekonomisi, yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 1,6, yıllık bazda ise yüzde 1,3 daralarak teknik resesyona girdi. Ekonomistlerin 2026 yılına ilişkin büyüme beklentisi yüzde 0,6&#039;ya kadar gerilerken, son ekonomik göstergeler yılın son çeyreğinde toparlanmaya işaret etti.",
+      "long_summary": "Arjantin ekonomisi, yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 1,6, yıllık bazda ise yüzde 1,3 daralarak teknik resesyona girdi. Ekonomistlerin 2026 yılına ilişkin büyüme beklentisi yüzde 0,6&#039;ya kadar gerilerken, son ekonomik göstergeler yılın son çeyreğinde toparlanmaya işaret etti.",
+      "long_summary_tr": "Arjantin ekonomisi, yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 1,6, yıllık bazda ise yüzde 1,3 daralarak teknik resesyona girdi. Ekonomistlerin 2026 yılına ilişkin büyüme beklentisi yüzde 0,6&#039;ya kadar gerilerken, son ekonomik göstergeler yılın son çeyreğinde toparlanmaya işaret etti.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/dunya/arjantin-ekonomisi-teknik-resesyona-girdi-haberi-851302",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/arjantin-sfrw_cover.jpg",
+      "published_at": "2026-12-17T06:48:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Kozinoğlu soruşturmasında 2 oyuncu serbest bırakıldı",
+      "title_tr": "Kozinoğlu soruşturmasında 2 oyuncu serbest bırakıldı",
+      "summary": "Eski MİT görevlisi Kaşif Kozinoğlu'nun şüpheli ölümüne ilişkin yürütülen soruşturma kapsamında dün gözaltına alınan Kurtlar Vadisi Pusu dizisinin oyuncuları Erdem Ergüney ve Adnan Erdoğan, adli kontrol şartıyla serbest bırakıldı",
+      "summary_tr": "Eski MİT görevlisi Kaşif Kozinoğlu'nun şüpheli ölümüne ilişkin yürütülen soruşturma kapsamında dün gözaltına alınan Kurtlar Vadisi Pusu dizisinin oyuncuları Erdem Ergüney ve Adnan Erdoğan, adli kontrol şartıyla serbest bırakıldı",
+      "long_summary": "Eski MİT görevlisi Kaşif Kozinoğlu'nun şüpheli ölümüne ilişkin yürütülen soruşturma kapsamında dün gözaltına alınan Kurtlar Vadisi Pusu dizisinin oyuncuları Erdem Ergüney ve Adnan Erdoğan, adli kontrol şartıyla serbest bırakıldı",
+      "long_summary_tr": "Eski MİT görevlisi Kaşif Kozinoğlu'nun şüpheli ölümüne ilişkin yürütülen soruşturma kapsamında dün gözaltına alınan Kurtlar Vadisi Pusu dizisinin oyuncuları Erdem Ergüney ve Adnan Erdoğan, adli kontrol şartıyla serbest bırakıldı",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/son-dakika-kozinoglu-sorusturmasinda-2-oyuncu-serbest-birakildi-3935607",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797490008/3935607/jpg/1920x1080",
+      "published_at": "2026-12-17T06:46:36+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Teknoloji",
+      "category_slug": "teknoloji",
+      "is_local": false,
+      "source": "Webtekno",
+      "title": "Spotify Kullanıcılarının Beklediği Özellik Geliyor: Dinlediğiniz Şarkılara Daha Kolay Ulaşacaksınız",
+      "title_tr": "Spotify Kullanıcılarının Beklediği Özellik Geliyor: Dinlediğiniz Şarkılara Daha Kolay Ulaşacaksınız",
+      "summary": "Spotify, dinleme geçmişimize doğrudan ana ekrandan ulaşabileceğimiz iki farklı tasarım üzerinde çalışıyor. Bu değişiklik hayata geçerse son dinlediğimiz şarkılara dönmek için profil menüsünü açmamıza gerek kalmayacak.",
+      "summary_tr": "Spotify, dinleme geçmişimize doğrudan ana ekrandan ulaşabileceğimiz iki farklı tasarım üzerinde çalışıyor. Bu değişiklik hayata geçerse son dinlediğimiz şarkılara dönmek için profil menüsünü açmamıza gerek kalmayacak.",
+      "long_summary": "Spotify, dinleme geçmişimize doğrudan ana ekrandan ulaşabileceğimiz iki farklı tasarım üzerinde çalışıyor. Bu değişiklik hayata geçerse son dinlediğimiz şarkılara dönmek için profil menüsünü açmamıza gerek kalmayacak.",
+      "long_summary_tr": "Spotify, dinleme geçmişimize doğrudan ana ekrandan ulaşabileceğimiz iki farklı tasarım üzerinde çalışıyor. Bu değişiklik hayata geçerse son dinlediğimiz şarkılara dönmek için profil menüsünü açmamıza gerek kalmayacak.",
+      "why_important": [
+        "Yeni teknolojik gelişmeler içermesi"
+      ],
+      "possible_impacts": [
+        "Yeni ürün ve hizmetler gündeme gelebilir"
+      ],
+      "url": "https://www.webtekno.com/spotify-son-calinanlar-ana-ekran-tasarimi-h230791.html",
+      "image": "https://imgrosetta.webtekno.com/file/703405/703405-640xauto.jpg",
+      "published_at": "2026-12-17T06:46:32+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "NTV",
+      "title": "20 ilde kuvvetli kar uyarısı. İşte kar beklenen iller",
+      "title_tr": "20 ilde kuvvetli kar uyarısı. İşte kar beklenen iller",
+      "summary": "Yurdun büyük bir bölümünde pus, kuvvetli sağanak ve kar yağışı etkisini sürdürüyor. 5 ilde okullar tatil edilirken 20 kent için de kuvvetli kar yağışı uyarısı yapıldı.",
+      "summary_tr": "Yurdun büyük bir bölümünde pus, kuvvetli sağanak ve kar yağışı etkisini sürdürüyor. 5 ilde okullar tatil edilirken 20 kent için de kuvvetli kar yağışı uyarısı yapıldı.",
+      "long_summary": "Yurdun büyük bir bölümünde pus, kuvvetli sağanak ve kar yağışı etkisini sürdürüyor. 5 ilde okullar tatil edilirken 20 kent için de kuvvetli kar yağışı uyarısı yapıldı.",
+      "long_summary_tr": "Yurdun büyük bir bölümünde pus, kuvvetli sağanak ve kar yağışı etkisini sürdürüyor. 5 ilde okullar tatil edilirken 20 kent için de kuvvetli kar yağışı uyarısı yapıldı.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.ntv.com.tr/turkiye/galeri-20-ilde-kuvvetli-kar-uyarisi-iste-kar-beklenen-iller-1755922",
+      "image": "https://images.ntv.com.tr/images/kar-128953.jpg",
+      "published_at": "2026-12-17T06:46:20+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "AB ile Hindistan arasında STA imzalandı",
+      "title_tr": "AB ile Hindistan arasında STA imzalandı",
+      "summary": "Avrupa Birliği (AB) ile Hindistan, yaklaşık 20 yıldır müzakere edilen Serbest Ticaret Anlaşması'nı (STA) Brüksel'de düzenlenen törenle imzaladı.",
+      "summary_tr": "Avrupa Birliği (AB) ile Hindistan, yaklaşık 20 yıldır müzakere edilen Serbest Ticaret Anlaşması'nı (STA) Brüksel'de düzenlenen törenle imzaladı.",
+      "long_summary": "Avrupa Birliği (AB) ile Hindistan, yaklaşık 20 yıldır müzakere edilen Serbest Ticaret Anlaşması'nı (STA) Brüksel'de düzenlenen törenle imzaladı.",
+      "long_summary_tr": "Avrupa Birliği (AB) ile Hindistan, yaklaşık 20 yıldır müzakere edilen Serbest Ticaret Anlaşması'nı (STA) Brüksel'de düzenlenen törenle imzaladı.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/ekonomi/ab-ile-hindistan-arasinda-sta-imzalandi-3935604",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797489825/3935604/jpg/1920x1080",
+      "published_at": "2026-12-17T06:44:02+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Yeni bölüm tanıtımı yayınlandı",
+      "title_tr": "Yeni bölüm tanıtımı yayınlandı",
+      "summary": "SHOW TV'nin sevilen programı 'Güldür Güldür Show'un yeni bölüm tanıtımı izleyiciyle buluştu",
+      "summary_tr": "SHOW TV'nin sevilen programı 'Güldür Güldür Show'un yeni bölüm tanıtımı izleyiciyle buluştu",
+      "long_summary": "SHOW TV'nin sevilen programı 'Güldür Güldür Show'un yeni bölüm tanıtımı izleyiciyle buluştu",
+      "long_summary_tr": "SHOW TV'nin sevilen programı 'Güldür Güldür Show'un yeni bölüm tanıtımı izleyiciyle buluştu",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/magazin/guldur-guldur-show-un-yeni-bolum-tanitimi-yayinlandi-3935603",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797489780/3935603/jpg/1920x1080",
+      "published_at": "2026-12-17T06:43:23+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Küresel piyasalarda ECB ve BoE kararları bekleniyor",
+      "title_tr": "Küresel piyasalarda ECB ve BoE kararları bekleniyor",
+      "summary": "Küresel piyasalarda, yapay zeka sektörünün geleceğine ilişkin beklentilerin iyileşmesi risk iştahını artırırken, bugün Avrupa ve İngiltere merkez bankalarının alacağı para politikası kararları yatırımcıların odağına yerleşti",
+      "summary_tr": "Küresel piyasalarda, yapay zeka sektörünün geleceğine ilişkin beklentilerin iyileşmesi risk iştahını artırırken, bugün Avrupa ve İngiltere merkez bankalarının alacağı para politikası kararları yatırımcıların odağına yerleşti",
+      "long_summary": "Küresel piyasalarda, yapay zeka sektörünün geleceğine ilişkin beklentilerin iyileşmesi risk iştahını artırırken, bugün Avrupa ve İngiltere merkez bankalarının alacağı para politikası kararları yatırımcıların odağına yerleşti",
+      "long_summary_tr": "Küresel piyasalarda, yapay zeka sektörünün geleceğine ilişkin beklentilerin iyileşmesi risk iştahını artırırken, bugün Avrupa ve İngiltere merkez bankalarının alacağı para politikası kararları yatırımcıların odağına yerleşti",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/ekonomi/kuresel-piyasalarda-gozler-ecb-ve-boe-nin-faiz-kararlarina-cevrildi-3935602",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797489749/3935602/jpg/1920x1080",
+      "published_at": "2026-12-17T06:43:16+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Reklam Kurulu'ndan yanıltıcı indirimlere 47 milyon lirayı aşan ceza",
+      "title_tr": "Reklam Kurulu'ndan yanıltıcı indirimlere 47 milyon lirayı aşan ceza",
+      "summary": "İndirim kampanyalarını mercek altına alan Reklam Kurulu, yılbaşından bu yana mevzuata aykırı bulunan 159 dosyada reklamların durdurulmasına karar verirken, toplam 47 milyon lirayı aşan idari para cezası uyguladı. Kasım ayı kampanyalarına yönelik incelemelerin ise sürdüğü bildirildi.",
+      "summary_tr": "İndirim kampanyalarını mercek altına alan Reklam Kurulu, yılbaşından bu yana mevzuata aykırı bulunan 159 dosyada reklamların durdurulmasına karar verirken, toplam 47 milyon lirayı aşan idari para cezası uyguladı. Kasım ayı kampanyalarına yönelik incelemelerin ise sürdüğü bildirildi.",
+      "long_summary": "İndirim kampanyalarını mercek altına alan Reklam Kurulu, yılbaşından bu yana mevzuata aykırı bulunan 159 dosyada reklamların durdurulmasına karar verirken, toplam 47 milyon lirayı aşan idari para cezası uyguladı. Kasım ayı kampanyalarına yönelik incelemelerin ise sürdüğü bildirildi.",
+      "long_summary_tr": "İndirim kampanyalarını mercek altına alan Reklam Kurulu, yılbaşından bu yana mevzuata aykırı bulunan 159 dosyada reklamların durdurulmasına karar verirken, toplam 47 milyon lirayı aşan idari para cezası uyguladı. Kasım ayı kampanyalarına yönelik incelemelerin ise sürdüğü bildirildi.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/ekonomi/reklam-kurulundan-yaniltici-indirimlere-47-milyon-lirayi-asan-ceza-haberi-851301",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/yeni-proje-2026-12-17t094423-dfpt_cover.jpg",
+      "published_at": "2026-12-17T06:43:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "\"Emekli maaşımla geçiniyorum\"",
+      "title_tr": "\"Emekli maaşımla geçiniyorum\"",
+      "summary": "Merhum sanatçı Ferdi Tayfur’un büyük oğlu Timur Turanbayburt, babasına böbreğini 50 milyon TL ve bir daire karşılığında verdiği yönündeki iddialara açıklık getirdi. Hakkındaki söylentilerin gerçek dışı olduğunu söyleyen Turanbayburt, emekli maaşıyla geçindiğini belirtti",
+      "summary_tr": "Merhum sanatçı Ferdi Tayfur’un büyük oğlu Timur Turanbayburt, babasına böbreğini 50 milyon TL ve bir daire karşılığında verdiği yönündeki iddialara açıklık getirdi. Hakkındaki söylentilerin gerçek dışı olduğunu söyleyen Turanbayburt, emekli maaşıyla geçindiğini belirtti",
+      "long_summary": "Merhum sanatçı Ferdi Tayfur’un büyük oğlu Timur Turanbayburt, babasına böbreğini 50 milyon TL ve bir daire karşılığında verdiği yönündeki iddialara açıklık getirdi. Hakkındaki söylentilerin gerçek dışı olduğunu söyleyen Turanbayburt, emekli maaşıyla geçindiğini belirtti",
+      "long_summary_tr": "Merhum sanatçı Ferdi Tayfur’un büyük oğlu Timur Turanbayburt, babasına böbreğini 50 milyon TL ve bir daire karşılığında verdiği yönündeki iddialara açıklık getirdi. Hakkındaki söylentilerin gerçek dışı olduğunu söyleyen Turanbayburt, emekli maaşıyla geçindiğini belirtti",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/magazin/ferdi-tayfur-un-buyuk-oglu-timur-turanbayburt-emekli-maasimla-geciniyorum-3935591",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797488233/3935591/jpg/1920x1080",
+      "published_at": "2026-12-17T06:42:35+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Ümmügül hemşire kurtarılamadı",
+      "title_tr": "Ümmügül hemşire kurtarılamadı",
+      "summary": "Adana’nın İmamoğlu ilçesinde 14 Aralık’ta otomobilinin takla atması sonucu ağır yaralanan 36 yaşındaki hemşire Ümmügül Asıcı, tedavi gördüğü hastanede 3 gün sonra hayatını kaybetti",
+      "summary_tr": "Adana’nın İmamoğlu ilçesinde 14 Aralık’ta otomobilinin takla atması sonucu ağır yaralanan 36 yaşındaki hemşire Ümmügül Asıcı, tedavi gördüğü hastanede 3 gün sonra hayatını kaybetti",
+      "long_summary": "Adana’nın İmamoğlu ilçesinde 14 Aralık’ta otomobilinin takla atması sonucu ağır yaralanan 36 yaşındaki hemşire Ümmügül Asıcı, tedavi gördüğü hastanede 3 gün sonra hayatını kaybetti",
+      "long_summary_tr": "Adana’nın İmamoğlu ilçesinde 14 Aralık’ta otomobilinin takla atması sonucu ağır yaralanan 36 yaşındaki hemşire Ümmügül Asıcı, tedavi gördüğü hastanede 3 gün sonra hayatını kaybetti",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/kazada-agir-yaralanan-ummugul-hemsire-yasamini-yitirdi-3935600",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797489328/3935600/jpg/1920x1080",
+      "published_at": "2026-12-17T06:39:35+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "NTV",
+      "title": "Ünlü fenomen spor yaptığı sırada evi basıldı",
+      "title_tr": "Ünlü fenomen spor yaptığı sırada evi basıldı",
+      "summary": "İtalya'nın Milano kentinde fitness fenomeni Maria Sole Barbieri ve eşi Andrea Ruscica'nın evine giren maskeli hırsızlar, 100 bin euro nakit para, mücevher ve 1 milyon euroyu aşan değerde eşya çaldı.",
+      "summary_tr": "İtalya'nın Milano kentinde fitness fenomeni Maria Sole Barbieri ve eşi Andrea Ruscica'nın evine giren maskeli hırsızlar, 100 bin euro nakit para, mücevher ve 1 milyon euroyu aşan değerde eşya çaldı.",
+      "long_summary": "İtalya'nın Milano kentinde fitness fenomeni Maria Sole Barbieri ve eşi Andrea Ruscica'nın evine giren maskeli hırsızlar, 100 bin euro nakit para, mücevher ve 1 milyon euroyu aşan değerde eşya çaldı.",
+      "long_summary_tr": "İtalya'nın Milano kentinde fitness fenomeni Maria Sole Barbieri ve eşi Andrea Ruscica'nın evine giren maskeli hırsızlar, 100 bin euro nakit para, mücevher ve 1 milyon euroyu aşan değerde eşya çaldı.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.ntv.com.tr/turkiye/video-italyada-film-gibi-soygun-unlu-fenomen-spor-yaptigi-sirada-evi-basildi-1755920",
+      "image": "https://images.ntv.com.tr/images/MariaSoleBarbieri2-872060-750224.png",
+      "published_at": "2026-12-17T06:39:10+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "2027'de yapay zekanın başarısını iş sonuçları belirleyecek",
+      "title_tr": "2027'de yapay zekanın başarısını iş sonuçları belirleyecek",
+      "summary": "Araştırmalara göre, küresel yapay zeka harcamalarının 2027'de 4 trilyon doları aşacağı öngörülüyor. Yatırımlardaki artışa paralel olarak şirketlerde de yapay zeka kullanımı hızla yaygınlaşıyor. Dünya ...",
+      "summary_tr": "Araştırmalara göre, küresel yapay zeka harcamalarının 2027'de 4 trilyon doları aşacağı öngörülüyor. Yatırımlardaki artışa paralel olarak şirketlerde de yapay zeka kullanımı hızla yaygınlaşıyor. Dünya ...",
+      "long_summary": "Araştırmalara göre, küresel yapay zeka harcamalarının 2027'de 4 trilyon doları aşacağı öngörülüyor. Yatırımlardaki artışa paralel olarak şirketlerde de yapay zeka kullanımı hızla yaygınlaşıyor. Dünya ...",
+      "long_summary_tr": "Araştırmalara göre, küresel yapay zeka harcamalarının 2027'de 4 trilyon doları aşacağı öngörülüyor. Yatırımlardaki artışa paralel olarak şirketlerde de yapay zeka kullanımı hızla yaygınlaşıyor. Dünya ...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b23836102cc4f6e734a454a/PICNEWS/tr/2027-de-yapay-zekanin-basarisini-is-sonuclari-belirleyecek-17-12-26/",
+      "image": "https://news-files.foreks.com/images/bb26ada05ae44c5e94134c411e604057.jpeg",
+      "published_at": "2026-12-17T06:38:25+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Bir şarkı duyunca neden yıllar öncesine dönüyoruz?",
+      "title_tr": "Bir şarkı duyunca neden yıllar öncesine dönüyoruz?",
+      "summary": "Yıllar önce dinlediğiniz bir şarkı, hiç beklemediğiniz bir anda sizi çocukluğunuza, eski bir arkadaşınıza ya da unutmaya çalıştığınız bir döneme götürebiliyor. Üstelik bazen tek bir melodi, uzun zamandır hatırlamadığınız ayrıntıları yeniden canlandırabiliyor. Peki müzik ile hafıza arasındaki bu güçlü bağın arkasında ne var? Bilim insanlarının dikkat çektiği araştırmalar, bu ilginç durumun nedenlerini ortaya koyuyor.",
+      "summary_tr": "Yıllar önce dinlediğiniz bir şarkı, hiç beklemediğiniz bir anda sizi çocukluğunuza, eski bir arkadaşınıza ya da unutmaya çalıştığınız bir döneme götürebiliyor. Üstelik bazen tek bir melodi, uzun zamandır hatırlamadığınız ayrıntıları yeniden canlandırabiliyor. Peki müzik ile hafıza arasındaki bu güçlü bağın arkasında ne var? Bilim insanlarının dikkat çektiği araştırmalar, bu ilginç durumun nedenlerini ortaya koyuyor.",
+      "long_summary": "Yıllar önce dinlediğiniz bir şarkı, hiç beklemediğiniz bir anda sizi çocukluğunuza, eski bir arkadaşınıza ya da unutmaya çalıştığınız bir döneme götürebiliyor. Üstelik bazen tek bir melodi, uzun zamandır hatırlamadığınız ayrıntıları yeniden canlandırabiliyor. Peki müzik ile hafıza arasındaki bu güçlü bağın arkasında ne var? Bilim insanlarının dikkat çektiği araştırmalar, bu ilginç durumun nedenlerini ortaya koyuyor.",
+      "long_summary_tr": "Yıllar önce dinlediğiniz bir şarkı, hiç beklemediğiniz bir anda sizi çocukluğunuza, eski bir arkadaşınıza ya da unutmaya çalıştığınız bir döneme götürebiliyor. Üstelik bazen tek bir melodi, uzun zamandır hatırlamadığınız ayrıntıları yeniden canlandırabiliyor. Peki müzik ile hafıza arasındaki bu güçlü bağın arkasında ne var? Bilim insanlarının dikkat çektiği araştırmalar, bu ilginç durumun nedenlerini ortaya koyuyor.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/bilgi/bir-sarki-duyunca-neden-yillar-oncesine-donuyoruz-hafizanin-bilinmeyen-gucu-3935598",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797489164/3935598/jpg/1920x1080",
+      "published_at": "2026-12-17T06:37:45+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Bursa Hakimiyet",
+      "title": "Tayland'a giriş ücretli oluyor: Türk turistler de 676 TL ödeyecek!",
+      "title_tr": "Tayland'a giriş ücretli oluyor: Türk turistler de 676 TL ödeyecek!",
+      "summary": "Tayland, yabancı turistlerden 450 baht giriş ücreti alınmasını onayladı. Sigorta kapsamını da içerecek yeni uygulama, aşamalı olarak yürürlüğe girecek. Vizesiz seyahat edebilen Türk vatandaşları da muafiyet kapsamına girmedikleri takdirde ödeme yapacak.Tayland hükümeti, ülkeye giriş yapacak yabancı turistler için 450 Tayland Bahtı tutarında yeni bir ücret uygulamasını kabul etti.\n\nİLK OLARAK HAVA YOLUYLA GELENLERDEN ALINACAK\n\nHükümet Sözcü Yardımcısı Lalida Persvivatana'nın açıkladığı düzenleme kapsamında, ödeme yapan ziyaretçilere 30 gün boyunca çoklu giriş ve çıkış hakkı tanınacak.\n\nUygulama kademeli şekilde devreye alınacak. Kararın Resmî Gazete'de yayımlanmasının ardından 180 gün geçince hava yoluyla ülkeye gelen turistlerden ücret tahsil edilmeye başlanacak. Kara ve deniz sınır kapılarını kullanan yolcular için ise uygulama bir yıl sonra başlayacak.\n\n\n\nÖDEME UÇAK BİLETİNE EKLENEBİLECEK\n\nSınır kapılarında yoğunluk oluşmaması için farklı ödeme seçenekleri üzerinde duruluyor. Ücretin uçak biletine dahil edilmesi, mobil uygulamalardan tahsil edilmesi veya havalimanlarında kurulacak ödeme kiosklarının kullanılması planlanıyor.\n\nDüzenlemede bazı yolcular için muafiyet de bulunuyor. Diplomatik ve resmî pasaport sahipleri, Tayland'da çalışma izni bulunan kişiler, uluslararası transit yolcular, ticari araç ve uçak mürettebatı ile 2 yaş ve altındaki çocuklar giriş ücretinden muaf tutulacak.\n\n\n\nTÜRK TURİSTLER DE 450 BAHT ÖDEYECEK\n\nVizesiz seyahat edilebilen Tayland'a turistik amaçla gitmeyi planlayan Türk vatandaşları da yeni düzenlemeden etkilenecek.\n\nDiplomatik veya resmî pasaport gibi muafiyet sağlayan belgeleri bulunmayan Türk turistlerin 450 baht, yaklaşık 676 TL tutarındaki giriş ücretini ödemesi gerekecek.\n\nTURİZM VE GÜVENLİK İÇİN KULLANILACAK\n\nThe Nation Thailand'ın haberine göre, kamuoyu araştırmalarında katılımcıların yüzde 80,50'sinin destek verdiği düzenlemenin ülke ekonomisine yılda yaklaşık 14,9 milyar baht gelir sağlaması bekleniyor.\n\nToplanacak paranın turistik bölgelerin altyapısının geliştirilmesi, güvenlik standartlarının yükseltilmesi ve ziyaretçilerin karşılaşabileceği acil durumlar ile sağlık giderlerinin karşılanması için kullanılması öngörülüyor.",
+      "summary_tr": "Tayland, yabancı turistlerden 450 baht giriş ücreti alınmasını onayladı. Sigorta kapsamını da içerecek yeni uygulama, aşamalı olarak yürürlüğe girecek. Vizesiz seyahat edebilen Türk vatandaşları da muafiyet kapsamına girmedikleri takdirde ödeme yapacak.Tayland hükümeti, ülkeye giriş yapacak yabancı turistler için 450 Tayland Bahtı tutarında yeni bir ücret uygulamasını kabul etti.\n\nİLK OLARAK HAVA YOLUYLA GELENLERDEN ALINACAK\n\nHükümet Sözcü Yardımcısı Lalida Persvivatana'nın açıkladığı düzenleme kapsamında, ödeme yapan ziyaretçilere 30 gün boyunca çoklu giriş ve çıkış hakkı tanınacak.\n\nUygulama kademeli şekilde devreye alınacak. Kararın Resmî Gazete'de yayımlanmasının ardından 180 gün geçince hava yoluyla ülkeye gelen turistlerden ücret tahsil edilmeye başlanacak. Kara ve deniz sınır kapılarını kullanan yolcular için ise uygulama bir yıl sonra başlayacak.\n\n\n\nÖDEME UÇAK BİLETİNE EKLENEBİLECEK\n\nSınır kapılarında yoğunluk oluşmaması için farklı ödeme seçenekleri üzerinde duruluyor. Ücretin uçak biletine dahil edilmesi, mobil uygulamalardan tahsil edilmesi veya havalimanlarında kurulacak ödeme kiosklarının kullanılması planlanıyor.\n\nDüzenlemede bazı yolcular için muafiyet de bulunuyor. Diplomatik ve resmî pasaport sahipleri, Tayland'da çalışma izni bulunan kişiler, uluslararası transit yolcular, ticari araç ve uçak mürettebatı ile 2 yaş ve altındaki çocuklar giriş ücretinden muaf tutulacak.\n\n\n\nTÜRK TURİSTLER DE 450 BAHT ÖDEYECEK\n\nVizesiz seyahat edilebilen Tayland'a turistik amaçla gitmeyi planlayan Türk vatandaşları da yeni düzenlemeden etkilenecek.\n\nDiplomatik veya resmî pasaport gibi muafiyet sağlayan belgeleri bulunmayan Türk turistlerin 450 baht, yaklaşık 676 TL tutarındaki giriş ücretini ödemesi gerekecek.\n\nTURİZM VE GÜVENLİK İÇİN KULLANILACAK\n\nThe Nation Thailand'ın haberine göre, kamuoyu araştırmalarında katılımcıların yüzde 80,50'sinin destek verdiği düzenlemenin ülke ekonomisine yılda yaklaşık 14,9 milyar baht gelir sağlaması bekleniyor.\n\nToplanacak paranın turistik bölgelerin altyapısının geliştirilmesi, güvenlik standartlarının yükseltilmesi ve ziyaretçilerin karşılaşabileceği acil durumlar ile sağlık giderlerinin karşılanması için kullanılması öngörülüyor.",
+      "long_summary": "Tayland, yabancı turistlerden 450 baht giriş ücreti alınmasını onayladı. Sigorta kapsamını da içerecek yeni uygulama, aşamalı olarak yürürlüğe girecek. Vizesiz seyahat edebilen Türk vatandaşları da muafiyet kapsamına girmedikleri takdirde ödeme yapacak.Tayland hükümeti, ülkeye giriş yapacak yabancı turistler için 450 Tayland Bahtı tutarında yeni bir ücret uygulamasını kabul etti.\n\nİLK OLARAK HAVA YOLUYLA GELENLERDEN ALINACAK\n\nHükümet Sözcü Yardımcısı Lalida Persvivatana'nın açıkladığı düzenleme",
+      "long_summary_tr": "Tayland, yabancı turistlerden 450 baht giriş ücreti alınmasını onayladı. Sigorta kapsamını da içerecek yeni uygulama, aşamalı olarak yürürlüğe girecek. Vizesiz seyahat edebilen Türk vatandaşları da muafiyet kapsamına girmedikleri takdirde ödeme yapacak.Tayland hükümeti, ülkeye giriş yapacak yabancı turistler için 450 Tayland Bahtı tutarında yeni bir ücret uygulamasını kabul etti.\n\nİLK OLARAK HAVA YOLUYLA GELENLERDEN ALINACAK\n\nHükümet Sözcü Yardımcısı Lalida Persvivatana'nın açıkladığı düzenleme",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.bursahakimiyet.com.tr/gundem/tayland-a-giris-ucretli-oluyor-turk-turistler-de-676-tl-odeyecek-1775546",
+      "image": "https://www.bursahakimiyet.com.tr/static/2026/12/17/tayland-a-giris-ucretli-oluyor-turk-turistler-de-676-tl-odeyecek-1797489601-483_large.webp",
+      "published_at": "2026-12-17T06:34:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Investing TR",
+      "title": "Nestlé Malezya, dondurma birimini Froneri’ye 431 milyon dolara sattı",
+      "title_tr": "Nestlé Malezya, dondurma birimini Froneri’ye 431 milyon dolara sattı",
+      "summary": "Nestlé Malezya, dondurma birimini Froneri’ye 431 milyon dolara sattı",
+      "summary_tr": "Nestlé Malezya, dondurma birimini Froneri’ye 431 milyon dolara sattı",
+      "long_summary": "Nestlé Malezya, dondurma birimini Froneri’ye 431 milyon dolara sattı",
+      "long_summary_tr": "Nestlé Malezya, dondurma birimini Froneri’ye 431 milyon dolara sattı",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://tr.investing.com/news/stock-market-news/nestle-malezya-dondurma-birimini-froneriye-431-milyon-dolara-satt-93CH-4198249",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0E0NG_M.jpg",
+      "published_at": "2026-12-17T06:31:51+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Trabzonspor Avrupa'da ilk 8 için sahaya çıkıyor",
+      "title_tr": "Trabzonspor Avrupa'da ilk 8 için sahaya çıkıyor",
+      "summary": "UEFA Konferans Ligi&#039;nin 6. ve son haftasında Trabzonspor, deplasmanda Sırbistan temsilcisi Kızılyıldız ile karşı karşıya gelecek. Lig aşamasında 12 puanla üçüncü sırada bulunan bordo-mavililer, galibiyetle son 16 turuna doğrudan yükselmeyi hedefliyor.",
+      "summary_tr": "UEFA Konferans Ligi&#039;nin 6. ve son haftasında Trabzonspor, deplasmanda Sırbistan temsilcisi Kızılyıldız ile karşı karşıya gelecek. Lig aşamasında 12 puanla üçüncü sırada bulunan bordo-mavililer, galibiyetle son 16 turuna doğrudan yükselmeyi hedefliyor.",
+      "long_summary": "UEFA Konferans Ligi&#039;nin 6. ve son haftasında Trabzonspor, deplasmanda Sırbistan temsilcisi Kızılyıldız ile karşı karşıya gelecek. Lig aşamasında 12 puanla üçüncü sırada bulunan bordo-mavililer, galibiyetle son 16 turuna doğrudan yükselmeyi hedefliyor.",
+      "long_summary_tr": "UEFA Konferans Ligi&#039;nin 6. ve son haftasında Trabzonspor, deplasmanda Sırbistan temsilcisi Kızılyıldız ile karşı karşıya gelecek. Lig aşamasında 12 puanla üçüncü sırada bulunan bordo-mavililer, galibiyetle son 16 turuna doğrudan yükselmeyi hedefliyor.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/spor/trabzonspor-avrupada-ilk-8-icin-sahaya-cikiyor-haberi-851299",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/10/15/trabzonspor-xhku_cover.jpg",
+      "published_at": "2026-12-17T06:31:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "AB ile Hindistan arasında tarihi imza: Türk ihracatçısını ne bekliyor?",
+      "title_tr": "AB ile Hindistan arasında tarihi imza: Türk ihracatçısını ne bekliyor?",
+      "summary": "Avrupa Birliği ile Hindistan, yaklaşık 20 yıllık müzakere sürecinin ardından Serbest Ticaret Anlaşması&#039;na imza attı. Yaklaşık 2 milyar insanı kapsayan anlaşmayla Hintli üreticilerin Avrupa pazarındaki gümrük vergisi avantajı genişlerken Türk ihracatçılarının da yeni bir rekabet sınavıyla karşı karşıya kalması bekleniyor.",
+      "summary_tr": "Avrupa Birliği ile Hindistan, yaklaşık 20 yıllık müzakere sürecinin ardından Serbest Ticaret Anlaşması&#039;na imza attı. Yaklaşık 2 milyar insanı kapsayan anlaşmayla Hintli üreticilerin Avrupa pazarındaki gümrük vergisi avantajı genişlerken Türk ihracatçılarının da yeni bir rekabet sınavıyla karşı karşıya kalması bekleniyor.",
+      "long_summary": "Avrupa Birliği ile Hindistan, yaklaşık 20 yıllık müzakere sürecinin ardından Serbest Ticaret Anlaşması&#039;na imza attı. Yaklaşık 2 milyar insanı kapsayan anlaşmayla Hintli üreticilerin Avrupa pazarındaki gümrük vergisi avantajı genişlerken Türk ihracatçılarının da yeni bir rekabet sınavıyla karşı karşıya kalması bekleniyor.",
+      "long_summary_tr": "Avrupa Birliği ile Hindistan, yaklaşık 20 yıllık müzakere sürecinin ardından Serbest Ticaret Anlaşması&#039;na imza attı. Yaklaşık 2 milyar insanı kapsayan anlaşmayla Hintli üreticilerin Avrupa pazarındaki gümrük vergisi avantajı genişlerken Türk ihracatçılarının da yeni bir rekabet sınavıyla karşı karşıya kalması bekleniyor.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/ihracat/ab-ile-hindistan-arasinda-tarihi-imza-turk-ihracatcisini-ne-bekliyor-haberi-851300",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/00-ana-gorsel-gh4s_cover.jpg",
+      "published_at": "2026-12-17T06:31:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Feci kaza! Minibüs kadının üzerinden geçti!",
+      "title_tr": "Feci kaza! Minibüs kadının üzerinden geçti!",
+      "summary": "Hakkari'de yaşanan feci kazada, kar ve buzlanma nedeniyle kontrolden çıkan minibüs, bir kadının üzerinden geçti. Olayda, kadının yanındaki kızının attığı çığlıklar ise güvenlik kamerasına yansıdı",
+      "summary_tr": "Hakkari'de yaşanan feci kazada, kar ve buzlanma nedeniyle kontrolden çıkan minibüs, bir kadının üzerinden geçti. Olayda, kadının yanındaki kızının attığı çığlıklar ise güvenlik kamerasına yansıdı",
+      "long_summary": "Hakkari'de yaşanan feci kazada, kar ve buzlanma nedeniyle kontrolden çıkan minibüs, bir kadının üzerinden geçti. Olayda, kadının yanındaki kızının attığı çığlıklar ise güvenlik kamerasına yansıdı",
+      "long_summary_tr": "Hakkari'de yaşanan feci kazada, kar ve buzlanma nedeniyle kontrolden çıkan minibüs, bir kadının üzerinden geçti. Olayda, kadının yanındaki kızının attığı çığlıklar ise güvenlik kamerasına yansıdı",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/gundem/feci-kaza-minibus-kadinin-uzerinden-gecti-3935594",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797488628/3935594/jpg/1920x1080",
+      "published_at": "2026-12-17T06:30:31+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Bloomberg HT",
+      "title": "Dolar ne kadar oldu? 17 Aralık 2026, Dolar kurunda son durum ne?",
+      "title_tr": "Dolar ne kadar oldu? 17 Aralık 2026, Dolar kurunda son durum ne?",
+      "summary": "Serbest piyasada dolar 51.3077 liradan güne başladı. Euro ise 54.9228 lirayı gördü. Dolar, euro ve diğer döviz kurlarıyla ile ilgili en son gelişmeler hakkında aradığınız tüm detayları; 1 dolar/euro kaç TL, dolar/euro ne kadar? gibi merak edilenleri sayfamızda bulabilirsiniz...",
+      "summary_tr": "Serbest piyasada dolar 51.3077 liradan güne başladı. Euro ise 54.9228 lirayı gördü. Dolar, euro ve diğer döviz kurlarıyla ile ilgili en son gelişmeler hakkında aradığınız tüm detayları; 1 dolar/euro kaç TL, dolar/euro ne kadar? gibi merak edilenleri sayfamızda bulabilirsiniz...",
+      "long_summary": "Serbest piyasada dolar 51.3077 liradan güne başladı. Euro ise 54.9228 lirayı gördü. Dolar, euro ve diğer döviz kurlarıyla ile ilgili en son gelişmeler hakkında aradığınız tüm detayları; 1 dolar/euro kaç TL, dolar/euro ne kadar? gibi merak edilenleri sayfamızda bulabilirsiniz...",
+      "long_summary_tr": "Serbest piyasada dolar 51.3077 liradan güne başladı. Euro ise 54.9228 lirayı gördü. Dolar, euro ve diğer döviz kurlarıyla ile ilgili en son gelişmeler hakkında aradığınız tüm detayları; 1 dolar/euro kaç TL, dolar/euro ne kadar? gibi merak edilenleri sayfamızda bulabilirsiniz...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.bloomberght.com/dolar-ne-kadar-oldu-17-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3797970",
+      "image": null,
+      "published_at": "2026-12-17T06:30:02+00:00"
     },
     {
       "origin": "turkiye",
@@ -87,29 +659,315 @@
       ],
       "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-17-aralik-2026-1755874",
       "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-      "published_at": "2026-12-17T00:30:00+00:00"
+      "published_at": "2026-12-17T06:30:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Bursa Hakimiyet",
+      "title": "Altın fiyatlarında son durum nedir?",
+      "title_tr": "Altın fiyatlarında son durum nedir?",
+      "summary": "Gram altın, güne yükselişle başlamasının ardından 6 bin 65 liradan işlem görüyor. Çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.Gram altın dün günü yüzde 1,22 azalışla 6 bin 28 liradan tamamladı. Güne alıcılı başlayan gram altın saat 09.25 itibarıyla önceki kapanışa göre yüzde 0,62 yükselişle 6 bin 65 liradan işlem görüyor. Aynı dakikalar itibarıyla çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.\n\nAltının onsu ise doların sınırlı değer kaybıyla ve dün yaşadığı sert düşüşün ardından bugün sınırlı toparlanma eğilimiyle yüzde 0,6 artışla 3 bin 681 dolardan işlem görüyor.\n\nKüresel piyasalarda bugün Avrupa ve İngiltere merkez bankalarının alacağı para politikası kararları yatırımcıların odağında bulunuyor. Her iki bankanın da politika faizini 25 baz puan artıracağı öngörüsü güçlü şekilde piyasalar tarafından fiyatlanıyor.\n\nABD'de ise sanayi üretiminin yavaşlama sinyalleri vermesiyle büyümeye ilişkin soru işaretleri varlığını korurken, bu durum ABD Merkez Bankasının (Fed) gelecek dönemde enflasyonla mücadele ile ekonomik aktiviteyi destekleme arasında daha fazla sıkışabileceğine yönelik değerlendirmeleri gündeme taşıdı.\n\nGözler Fed'in faiz kararında\n\nPara piyasalarında Fed'in ocak toplantısında faiz artışı ihtimali güçlü kalmaya devam ediyor. Bankanın sonraki toplantılarda ise şahin adımlarını yavaşlatabileceği olasılıkları masada duruyor.\n\nDolar endeksi dün yüzde 0,8 artışla 106,6 seviyesine yükselerek 21 ayın zirvelerinde tutundu. Endeks, yeni günde yüzde 0,1 düşüşle 106,5 seviyesinde seyrediyor.\n\nJeopolitik tarafta ise İran Devrim Muhafızları Ordusundan yapılan yazılı açıklamada, Hürmüz Boğazı'nın doğusunda ve batısında \"izinsiz güzergahı\" kullanan 4 petrol tankerinin patladığı belirtildi. Bu gelişme enerji arz endişelerini körüklerken şubat vadeli Brent petrolün varil fiyatı yüzde 2,2 artışla 88,1 dolara çıktı.\n\nAnalistler, bugün yurt içinde Türkiye Cumhuriyet Merkez Bankası (TCMB) Para Politikası Kurulu (PPK) toplantı özeti, yurt dışında ise Avrupa Merkez Bankası (ECB) ile İngiltere Merkez Bankasının (BoE) faiz kararları başta olmak üzere yoğun veri gündeminin takip edileceğini belirtti.",
+      "summary_tr": "Gram altın, güne yükselişle başlamasının ardından 6 bin 65 liradan işlem görüyor. Çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.Gram altın dün günü yüzde 1,22 azalışla 6 bin 28 liradan tamamladı. Güne alıcılı başlayan gram altın saat 09.25 itibarıyla önceki kapanışa göre yüzde 0,62 yükselişle 6 bin 65 liradan işlem görüyor. Aynı dakikalar itibarıyla çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.\n\nAltının onsu ise doların sınırlı değer kaybıyla ve dün yaşadığı sert düşüşün ardından bugün sınırlı toparlanma eğilimiyle yüzde 0,6 artışla 3 bin 681 dolardan işlem görüyor.\n\nKüresel piyasalarda bugün Avrupa ve İngiltere merkez bankalarının alacağı para politikası kararları yatırımcıların odağında bulunuyor. Her iki bankanın da politika faizini 25 baz puan artıracağı öngörüsü güçlü şekilde piyasalar tarafından fiyatlanıyor.\n\nABD'de ise sanayi üretiminin yavaşlama sinyalleri vermesiyle büyümeye ilişkin soru işaretleri varlığını korurken, bu durum ABD Merkez Bankasının (Fed) gelecek dönemde enflasyonla mücadele ile ekonomik aktiviteyi destekleme arasında daha fazla sıkışabileceğine yönelik değerlendirmeleri gündeme taşıdı.\n\nGözler Fed'in faiz kararında\n\nPara piyasalarında Fed'in ocak toplantısında faiz artışı ihtimali güçlü kalmaya devam ediyor. Bankanın sonraki toplantılarda ise şahin adımlarını yavaşlatabileceği olasılıkları masada duruyor.\n\nDolar endeksi dün yüzde 0,8 artışla 106,6 seviyesine yükselerek 21 ayın zirvelerinde tutundu. Endeks, yeni günde yüzde 0,1 düşüşle 106,5 seviyesinde seyrediyor.\n\nJeopolitik tarafta ise İran Devrim Muhafızları Ordusundan yapılan yazılı açıklamada, Hürmüz Boğazı'nın doğusunda ve batısında \"izinsiz güzergahı\" kullanan 4 petrol tankerinin patladığı belirtildi. Bu gelişme enerji arz endişelerini körüklerken şubat vadeli Brent petrolün varil fiyatı yüzde 2,2 artışla 88,1 dolara çıktı.\n\nAnalistler, bugün yurt içinde Türkiye Cumhuriyet Merkez Bankası (TCMB) Para Politikası Kurulu (PPK) toplantı özeti, yurt dışında ise Avrupa Merkez Bankası (ECB) ile İngiltere Merkez Bankasının (BoE) faiz kararları başta olmak üzere yoğun veri gündeminin takip edileceğini belirtti.",
+      "long_summary": "Gram altın, güne yükselişle başlamasının ardından 6 bin 65 liradan işlem görüyor. Çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.Gram altın dün günü yüzde 1,22 azalışla 6 bin 28 liradan tamamladı. Güne alıcılı başlayan gram altın saat 09.25 itibarıyla önceki kapanışa göre yüzde 0,62 yükselişle 6 bin 65 liradan işlem görüyor. Aynı dakikalar itibarıyla çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.\n\nAltının onsu ise doların sınırlı",
+      "long_summary_tr": "Gram altın, güne yükselişle başlamasının ardından 6 bin 65 liradan işlem görüyor. Çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.Gram altın dün günü yüzde 1,22 azalışla 6 bin 28 liradan tamamladı. Güne alıcılı başlayan gram altın saat 09.25 itibarıyla önceki kapanışa göre yüzde 0,62 yükselişle 6 bin 65 liradan işlem görüyor. Aynı dakikalar itibarıyla çeyrek altın 10 bin 90 liradan, Cumhuriyet altını 40 bin 360 liradan satılıyor.\n\nAltının onsu ise doların sınırlı",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.bursahakimiyet.com.tr/ekonomi/altin-fiyatlarinda-son-durum-nedir-1775540",
+      "image": "https://www.bursahakimiyet.com.tr/static/2026/12/17/altin-fiyatlarinda-son-durum-nedir-1797489076-882_large.webp",
+      "published_at": "2026-12-17T06:30:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Bursa Hakimiyet",
+      "title": "Bursa'da bu otobüs hattının sefer saatleri değişti! Yeni düzenleme geldi...",
+      "title_tr": "Bursa'da bu otobüs hattının sefer saatleri değişti! Yeni düzenleme geldi...",
+      "summary": "Bursa Özel Halk Otobüsleri, yolcu yoğunluğu nedeniyle B/44B hattının sefer saatlerinde düzenlemeye gidildiğini duyurdu. 17 Aralık 2026 Perşembe gününden itibaren Fatih Mahallesi'nden Uludağ Üniversitesi yönüne hareket eden otobüsler, sabah saatlerinde ortalama 10 dakikada bir hizmet verecek.Bursa'da toplu ulaşımı kullanan vatandaşları ilgilendiren yeni bir düzenleme yapıldı.\n\nBursa Özel Halk Otobüsleri tarafından yapılan açıklamada, B/44B hattında yaşanan yolcu yoğunluğu nedeniyle sefer saatlerinin yeniden düzenlendiği bildirildi.\n\nSABAH SAATLERİNDE 10 DAKİKADA BİR SEFER\n\nYeni düzenleme kapsamında Fatih Mahallesi'nden Uludağ Üniversitesi yönüne hareket eden B/44B hattındaki otobüsler, saat 07.00 ile 09.00 arasında ortalama 10 dakikalık sefer aralıklarıyla hizmet verecek.\n\nYolcu yoğunluğunun dikkate alınarak yapılan düzenleme, 17 Aralık 2026 Perşembe gününden itibaren geçerli olacak.\n\nGÜNCEL SEFER SAATLERİ BURSAKART'TAN ÖĞRENİLEBİLECEK\n\nBursa Özel Halk Otobüsleri, vatandaşların güncel sefer saatleri ve ayrıntılı bilgilere ulaşım hattı üzerinden veya Bursakart uygulaması aracılığıyla ulaşabileceklerini bildirdi.",
+      "summary_tr": "Bursa Özel Halk Otobüsleri, yolcu yoğunluğu nedeniyle B/44B hattının sefer saatlerinde düzenlemeye gidildiğini duyurdu. 17 Aralık 2026 Perşembe gününden itibaren Fatih Mahallesi'nden Uludağ Üniversitesi yönüne hareket eden otobüsler, sabah saatlerinde ortalama 10 dakikada bir hizmet verecek.Bursa'da toplu ulaşımı kullanan vatandaşları ilgilendiren yeni bir düzenleme yapıldı.\n\nBursa Özel Halk Otobüsleri tarafından yapılan açıklamada, B/44B hattında yaşanan yolcu yoğunluğu nedeniyle sefer saatlerinin yeniden düzenlendiği bildirildi.\n\nSABAH SAATLERİNDE 10 DAKİKADA BİR SEFER\n\nYeni düzenleme kapsamında Fatih Mahallesi'nden Uludağ Üniversitesi yönüne hareket eden B/44B hattındaki otobüsler, saat 07.00 ile 09.00 arasında ortalama 10 dakikalık sefer aralıklarıyla hizmet verecek.\n\nYolcu yoğunluğunun dikkate alınarak yapılan düzenleme, 17 Aralık 2026 Perşembe gününden itibaren geçerli olacak.\n\nGÜNCEL SEFER SAATLERİ BURSAKART'TAN ÖĞRENİLEBİLECEK\n\nBursa Özel Halk Otobüsleri, vatandaşların güncel sefer saatleri ve ayrıntılı bilgilere ulaşım hattı üzerinden veya Bursakart uygulaması aracılığıyla ulaşabileceklerini bildirdi.",
+      "long_summary": "Bursa Özel Halk Otobüsleri, yolcu yoğunluğu nedeniyle B/44B hattının sefer saatlerinde düzenlemeye gidildiğini duyurdu. 17 Aralık 2026 Perşembe gününden itibaren Fatih Mahallesi'nden Uludağ Üniversitesi yönüne hareket eden otobüsler, sabah saatlerinde ortalama 10 dakikada bir hizmet verecek.Bursa'da toplu ulaşımı kullanan vatandaşları ilgilendiren yeni bir düzenleme yapıldı.\n\nBursa Özel Halk Otobüsleri tarafından yapılan açıklamada, B/44B hattında yaşanan yolcu yoğunluğu nedeniyle sefer",
+      "long_summary_tr": "Bursa Özel Halk Otobüsleri, yolcu yoğunluğu nedeniyle B/44B hattının sefer saatlerinde düzenlemeye gidildiğini duyurdu. 17 Aralık 2026 Perşembe gününden itibaren Fatih Mahallesi'nden Uludağ Üniversitesi yönüne hareket eden otobüsler, sabah saatlerinde ortalama 10 dakikada bir hizmet verecek.Bursa'da toplu ulaşımı kullanan vatandaşları ilgilendiren yeni bir düzenleme yapıldı.\n\nBursa Özel Halk Otobüsleri tarafından yapılan açıklamada, B/44B hattında yaşanan yolcu yoğunluğu nedeniyle sefer",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-bu-otobus-hattinin-sefer-saatleri-degisti-yeni-duzenleme-geldi-1775543",
+      "image": "https://www.bursahakimiyet.com.tr/static/2026/12/17/bursa-da-bu-otobus-hattinin-sefer-saatleri-degisti-yolcu-yogunlugu-nedeniyle-yeni-duzenleme-1797489053-371_large.webp",
+      "published_at": "2026-12-17T06:29:00+00:00"
     },
     {
       "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
+      "category": "Spor",
+      "category_slug": "spor",
       "is_local": false,
-      "source": "IGN",
-      "title": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
-      "title_tr": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
-      "summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
-      "summary_tr": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
-      "long_summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
-      "long_summary_tr": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
+      "source": "BBC Sport",
+      "title": "Who am I? Plus today's other quizzes",
+      "title_tr": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "summary_tr": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "long_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "long_summary_tr": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
+        "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene",
-      "image": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
-      "published_at": "2026-12-17T00:26:34+00:00"
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+      "published_at": "2026-12-17T06:28:04+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Teknoloji",
+      "category_slug": "teknoloji",
+      "is_local": false,
+      "source": "Webtekno",
+      "title": "Yüksek Oktanlı Benzin Ne İşe Yarar?",
+      "title_tr": "Yüksek Oktanlı Benzin Ne İşe Yarar?",
+      "summary": "Benzinde oktan değeri nedir? Yüksek oktanlı benzin ne işe yarar? Tüm soruların cevabını veriyoruz!",
+      "summary_tr": "Benzinde oktan değeri nedir? Yüksek oktanlı benzin ne işe yarar? Tüm soruların cevabını veriyoruz!",
+      "long_summary": "Benzinde oktan değeri nedir? Yüksek oktanlı benzin ne işe yarar? Tüm soruların cevabını veriyoruz!",
+      "long_summary_tr": "Benzinde oktan değeri nedir? Yüksek oktanlı benzin ne işe yarar? Tüm soruların cevabını veriyoruz!",
+      "why_important": [
+        "Yeni teknolojik gelişmeler içermesi"
+      ],
+      "possible_impacts": [
+        "Yeni ürün ve hizmetler gündeme gelebilir"
+      ],
+      "url": "https://www.webtekno.com/yuksek-oktanli-benzin-ne-ise-yarar-h230662.html",
+      "image": "https://imgrosetta.webtekno.com/file/703048/703048-640xauto.jpg",
+      "published_at": "2026-12-17T06:25:44+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Teknoloji",
+      "category_slug": "teknoloji",
+      "is_local": false,
+      "source": "Webtekno",
+      "title": "Tesla Aralık 2026 Fiyat Listesi, Güncel Kampanyalar ve İndirim Fırsatları",
+      "title_tr": "Tesla Aralık 2026 Fiyat Listesi, Güncel Kampanyalar ve İndirim Fırsatları",
+      "summary": "Aralık 2026 Tesla güncel kampanyalar, indirimler ve finansman seçenekleri Webtekno'da!",
+      "summary_tr": "Aralık 2026 Tesla güncel kampanyalar, indirimler ve finansman seçenekleri Webtekno'da!",
+      "long_summary": "Aralık 2026 Tesla güncel kampanyalar, indirimler ve finansman seçenekleri Webtekno'da!",
+      "long_summary_tr": "Aralık 2026 Tesla güncel kampanyalar, indirimler ve finansman seçenekleri Webtekno'da!",
+      "why_important": [
+        "Yeni teknolojik gelişmeler içermesi"
+      ],
+      "possible_impacts": [
+        "Yeni ürün ve hizmetler gündeme gelebilir"
+      ],
+      "url": "https://www.webtekno.com/tesla-aralik-2026-fiyat-indirim-kredi-kampanya-h230521.html",
+      "image": "https://imgrosetta.webtekno.com/file/684796/684796-640xauto.jpg",
+      "published_at": "2026-12-17T06:24:28+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "title_tr": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "summary_tr": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "long_summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "long_summary_tr": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64b9/live/ded479b0-f868-11f1-9530-a1ac7bb3bb16.jpg",
+      "published_at": "2026-12-17T06:24:11+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Bursa Hakimiyet",
+      "title": "Sağlık Bakanlığı bazı eklem içi enjeksiyon ürünlerinin dışarıdan temin edildiğini tespit etti",
+      "title_tr": "Sağlık Bakanlığı bazı eklem içi enjeksiyon ürünlerinin dışarıdan temin edildiğini tespit etti",
+      "summary": "Sağlık Bakanlığı, 81 il valiliğine gönderdiği genelge ile bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin tespit edildiğini ve bunun için önleyici tedbirlerin alınması gerektiğini bildirdi.Sağlık Bakanlığı tarafından 11 Aralık'ta 81 il valiliğine gönderilen genelgede, sağlık tesislerindeki inceleme ve yerinde değerlendirmeler ile iletilen şikâyetler sonucunda bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin ve hastalar tarafından tesis dışından temin edildiğinin tespit edildiği bildirildi. Gönderilen yazıya göre söz konusu tespit, Sağlık Market üzerinden tedariki sağlanan hyalüronik asit içerikli ürünlerin dışında kalan ve kolajen, peptit, eksozom, polinükleotit ve poliakrilamid vb. içeriklere sahip eklem içi enjeksiyon ürünlerini kapsıyor. Bakanlık, bu ürünlerin hastalar aracılığıyla dışarıdan temin ettirilmemesini isterken, usulsüzlük belirlenmesi durumunda inceleme ve soruşturma dahil tüm işlemlerin tamamlanarak sonucun Bakanlığa iletilmesi talimatını verdi.\n\nReçete, barkod ve ürün listesiyle yönlendirme yapılamayacak\n\nYazıda, ürün temini amacıyla hastalara reçete düzenlenmemesi, ürün adı veya barkod bilgisi verilmemesi ve ürün listesi hazırlanmaması gerektiği belirtilerek, hastaların sözlü ya da yazılı biçimde eczanelere, medikal satış merkezlerine, firmalara, firma temsilcilerine ve internet satış kanallarına yönlendirilemeyeceği kaydedildi. Hastalara sağlık tesisi dışından ürün temin ettiren veya bu amaçla yönlendirme yapan personel ve birimler hakkında gerekli idari takip ve işlemlerin yürütülmesi ve önleyici tedbirlerin alınması gerektiği ifade edildi. Talimatların 81 ildeki İl Sağlık Müdürlükleri aracılığıyla kamu sağlık tesislerinin başhekimliklerine iletilmesi, uygulamaları gerçekleştiren tüm hekimler ile temin süreçlerinde görev alan personele de imza karşılığında tebliğ edilmesi istendi.\n\nÜrünleri hastaneler temin edecek\n\nSağlık Bakanlığı, talimatın dayanağı olarak Kamu Sağlık Hizmetleri Fiyat Tarifesi'nde yer alan ve ayakta veya yatarak tedavide kullanılan tüm ilaç ve malzemelerin sağlık hizmet sunucusu tarafından temin edilmesini öngören hükmü gösterdi. Teknik şartname işlemleri tamamlanan ve firma başvuruları uygun bulunan hyalüronik asit içerikli ürünlerin Sağlık Market kataloğuna eklenerek siparişe açıldığı aktarılan yazıda, katalogdaki ürünlerin sağlık tesislerince bu sistem üzerinden tedarik edilmesi gerektiği bildirildi. Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmayan ürünler ile bu ürünlerin kullanıldığı sağlık hizmetlerinin ise Kamu Sağlık Hizmetleri Fiyat Tarifesi hükümlerine göre ücretlendirileceği ve bedelin ilgili kişiden tahsil edileceği belirtildi.\n\nŞartname dışındaki ürünler için komisyon karar verecek\n\nYazıda, Plateletten Zengin Plazma (PRP) kiti ve sodyum hyalüronik asit içeren eklem içi enjeksiyon sıvısına ait teknik şartnamelerin kapsamı dışında kalan ürünlerin Genel Müdürlük bünyesindeki bilimsel komisyon tarafından ele alınacağı, kamu sağlık tesislerindeki kullanım esaslarının da alınacak karar doğrultusunda duyurulacağı açıklandı.\n\nSağlık Bakanlığı, 8 Ağustos 2025 ve 21 Temmuz 2026 tarihli önceki yazılarında da PRP ve hyalüronik asit uygulamalarında kullanılacak ürünlerin hastalara dışarıdan reçeteyle aldırılmamasını ve sağlık tesislerince temin edilmesini istemişti.",
+      "summary_tr": "Sağlık Bakanlığı, 81 il valiliğine gönderdiği genelge ile bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin tespit edildiğini ve bunun için önleyici tedbirlerin alınması gerektiğini bildirdi.Sağlık Bakanlığı tarafından 11 Aralık'ta 81 il valiliğine gönderilen genelgede, sağlık tesislerindeki inceleme ve yerinde değerlendirmeler ile iletilen şikâyetler sonucunda bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin ve hastalar tarafından tesis dışından temin edildiğinin tespit edildiği bildirildi. Gönderilen yazıya göre söz konusu tespit, Sağlık Market üzerinden tedariki sağlanan hyalüronik asit içerikli ürünlerin dışında kalan ve kolajen, peptit, eksozom, polinükleotit ve poliakrilamid vb. içeriklere sahip eklem içi enjeksiyon ürünlerini kapsıyor. Bakanlık, bu ürünlerin hastalar aracılığıyla dışarıdan temin ettirilmemesini isterken, usulsüzlük belirlenmesi durumunda inceleme ve soruşturma dahil tüm işlemlerin tamamlanarak sonucun Bakanlığa iletilmesi talimatını verdi.\n\nReçete, barkod ve ürün listesiyle yönlendirme yapılamayacak\n\nYazıda, ürün temini amacıyla hastalara reçete düzenlenmemesi, ürün adı veya barkod bilgisi verilmemesi ve ürün listesi hazırlanmaması gerektiği belirtilerek, hastaların sözlü ya da yazılı biçimde eczanelere, medikal satış merkezlerine, firmalara, firma temsilcilerine ve internet satış kanallarına yönlendirilemeyeceği kaydedildi. Hastalara sağlık tesisi dışından ürün temin ettiren veya bu amaçla yönlendirme yapan personel ve birimler hakkında gerekli idari takip ve işlemlerin yürütülmesi ve önleyici tedbirlerin alınması gerektiği ifade edildi. Talimatların 81 ildeki İl Sağlık Müdürlükleri aracılığıyla kamu sağlık tesislerinin başhekimliklerine iletilmesi, uygulamaları gerçekleştiren tüm hekimler ile temin süreçlerinde görev alan personele de imza karşılığında tebliğ edilmesi istendi.\n\nÜrünleri hastaneler temin edecek\n\nSağlık Bakanlığı, talimatın dayanağı olarak Kamu Sağlık Hizmetleri Fiyat Tarifesi'nde yer alan ve ayakta veya yatarak tedavide kullanılan tüm ilaç ve malzemelerin sağlık hizmet sunucusu tarafından temin edilmesini öngören hükmü gösterdi. Teknik şartname işlemleri tamamlanan ve firma başvuruları uygun bulunan hyalüronik asit içerikli ürünlerin Sağlık Market kataloğuna eklenerek siparişe açıldığı aktarılan yazıda, katalogdaki ürünlerin sağlık tesislerince bu sistem üzerinden tedarik edilmesi gerektiği bildirildi. Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmayan ürünler ile bu ürünlerin kullanıldığı sağlık hizmetlerinin ise Kamu Sağlık Hizmetleri Fiyat Tarifesi hükümlerine göre ücretlendirileceği ve bedelin ilgili kişiden tahsil edileceği belirtildi.\n\nŞartname dışındaki ürünler için komisyon karar verecek\n\nYazıda, Plateletten Zengin Plazma (PRP) kiti ve sodyum hyalüronik asit içeren eklem içi enjeksiyon sıvısına ait teknik şartnamelerin kapsamı dışında kalan ürünlerin Genel Müdürlük bünyesindeki bilimsel komisyon tarafından ele alınacağı, kamu sağlık tesislerindeki kullanım esaslarının da alınacak karar doğrultusunda duyurulacağı açıklandı.\n\nSağlık Bakanlığı, 8 Ağustos 2025 ve 21 Temmuz 2026 tarihli önceki yazılarında da PRP ve hyalüronik asit uygulamalarında kullanılacak ürünlerin hastalara dışarıdan reçeteyle aldırılmamasını ve sağlık tesislerince temin edilmesini istemişti.",
+      "long_summary": "Sağlık Bakanlığı, 81 il valiliğine gönderdiği genelge ile bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin tespit edildiğini ve bunun için önleyici tedbirlerin alınması gerektiğini bildirdi.Sağlık Bakanlığı tarafından 11 Aralık'ta 81 il valiliğine gönderilen genelgede, sağlık tesislerindeki inceleme ve yerinde değerlendirmeler ile iletilen şikâyetler sonucunda bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin ve hastalar tarafından tesis dışından temin",
+      "long_summary_tr": "Sağlık Bakanlığı, 81 il valiliğine gönderdiği genelge ile bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin tespit edildiğini ve bunun için önleyici tedbirlerin alınması gerektiğini bildirdi.Sağlık Bakanlığı tarafından 11 Aralık'ta 81 il valiliğine gönderilen genelgede, sağlık tesislerindeki inceleme ve yerinde değerlendirmeler ile iletilen şikâyetler sonucunda bazı eklem içi enjeksiyon ürünlerinin hekimlerce reçete edildiğinin ve hastalar tarafından tesis dışından temin",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.bursahakimiyet.com.tr/gundem/saglik-bakanligi-bazi-eklem-ici-enjeksiyon-urunlerinin-disaridan-temin-edildigini-tespit-etti-1775537",
+      "image": "https://www.bursahakimiyet.com.tr/static/2026/12/17/saglik-bakanligi-bazi-eklem-ici-enjeksiyon-urunlerinin-disaridan-temin-edildigini-tespit-etti-1797488785-564_large.webp",
+      "published_at": "2026-12-17T06:24:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "Aldatıcı indirim reklamlarına 47 milyon TL'yi aşan ceza",
+      "title_tr": "Aldatıcı indirim reklamlarına 47 milyon TL'yi aşan ceza",
+      "summary": "Ticaret Bakanlığı, tüketicileri aldatmaya yönelik indirimli satış reklamlarına ilişkin 2026 yılında 47 milyon TL'yi aşan idari para cezası uygulandığını açıkladı.",
+      "summary_tr": "Ticaret Bakanlığı, tüketicileri aldatmaya yönelik indirimli satış reklamlarına ilişkin 2026 yılında 47 milyon TL'yi aşan idari para cezası uygulandığını açıkladı.",
+      "long_summary": "Ticaret Bakanlığı, tüketicileri aldatmaya yönelik indirimli satış reklamlarına ilişkin 2026 yılında 47 milyon TL'yi aşan idari para cezası uygulandığını açıkladı.",
+      "long_summary_tr": "Ticaret Bakanlığı, tüketicileri aldatmaya yönelik indirimli satış reklamlarına ilişkin 2026 yılında 47 milyon TL'yi aşan idari para cezası uygulandığını açıkladı.",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b237fec5a74165cc0945db9/PICNEWS/tr/aldatici-indirim-reklamlarina-47-milyon-tl-yi-asan-ceza-17-12-26/",
+      "image": "https://news-files.foreks.com/images/7c15bb423e7f445aba454d74aeb55cc8.jpeg",
+      "published_at": "2026-12-17T06:23:40+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "Küresel kömür talebinde tarihi rekor: Enerji krizi tüketimi artırıyor",
+      "title_tr": "Küresel kömür talebinde tarihi rekor: Enerji krizi tüketimi artırıyor",
+      "summary": "Uluslararası Enerji Ajansı (IEA), Orta Doğu'daki çatışmaların petrol ve doğal gaz arzını aksatması nedeniyle küresel kömür talebinin 2026 yılında yüzde 0,3 artarak 8,9 milyar tonla tarihi zirveye ulaş...",
+      "summary_tr": "Uluslararası Enerji Ajansı (IEA), Orta Doğu'daki çatışmaların petrol ve doğal gaz arzını aksatması nedeniyle küresel kömür talebinin 2026 yılında yüzde 0,3 artarak 8,9 milyar tonla tarihi zirveye ulaş...",
+      "long_summary": "Uluslararası Enerji Ajansı (IEA), Orta Doğu'daki çatışmaların petrol ve doğal gaz arzını aksatması nedeniyle küresel kömür talebinin 2026 yılında yüzde 0,3 artarak 8,9 milyar tonla tarihi zirveye ulaş...",
+      "long_summary_tr": "Uluslararası Enerji Ajansı (IEA), Orta Doğu'daki çatışmaların petrol ve doğal gaz arzını aksatması nedeniyle küresel kömür talebinin 2026 yılında yüzde 0,3 artarak 8,9 milyar tonla tarihi zirveye ulaş...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b237fc15a74165cc0945db7/PICNEWS/tr/kuresel-komur-talebinde-tarihi-rekor-enerji-krizi-tuketimi-artiriyor-17-12-26/",
+      "image": "https://news-files.foreks.com/images/e92406c290194c4989d71d76a4284f1e.jpeg",
+      "published_at": "2026-12-17T06:22:57+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "I've always been called slow & now I know why - Joyce",
+      "title_tr": "I've always been called slow & now I know why - Joyce",
+      "summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+      "summary_tr": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+      "long_summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+      "long_summary_tr": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7953/live/c38b72a0-f889-11f1-9640-53a78e398cb4.jpg",
+      "published_at": "2026-12-17T06:20:18+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Sağlık Bakanlığı bilişim personeli arıyor: İşte başvuru tarihleri, şartlar ve kadrolar",
+      "title_tr": "Sağlık Bakanlığı bilişim personeli arıyor: İşte başvuru tarihleri, şartlar ve kadrolar",
+      "summary": "Sağlık Bakanlığı, Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere 9 sözleşmeli bilişim personeli alımı yapacak. Kadrolar arasında kıdemli yazılım uzmanı, yapay zekâ uzmanı, sızma testi uzmanı, Windows sistem uzmanı ve Linux sistem uzmanı bulunuyor. Başvurular bugün başladı ve 4 Ocak 2027 saat 15.00&#039;te sona erecek.",
+      "summary_tr": "Sağlık Bakanlığı, Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere 9 sözleşmeli bilişim personeli alımı yapacak. Kadrolar arasında kıdemli yazılım uzmanı, yapay zekâ uzmanı, sızma testi uzmanı, Windows sistem uzmanı ve Linux sistem uzmanı bulunuyor. Başvurular bugün başladı ve 4 Ocak 2027 saat 15.00&#039;te sona erecek.",
+      "long_summary": "Sağlık Bakanlığı, Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere 9 sözleşmeli bilişim personeli alımı yapacak. Kadrolar arasında kıdemli yazılım uzmanı, yapay zekâ uzmanı, sızma testi uzmanı, Windows sistem uzmanı ve Linux sistem uzmanı bulunuyor. Başvurular bugün başladı ve 4 Ocak 2027 saat 15.00&#039;te sona erecek.",
+      "long_summary_tr": "Sağlık Bakanlığı, Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere 9 sözleşmeli bilişim personeli alımı yapacak. Kadrolar arasında kıdemli yazılım uzmanı, yapay zekâ uzmanı, sızma testi uzmanı, Windows sistem uzmanı ve Linux sistem uzmanı bulunuyor. Başvurular bugün başladı ve 4 Ocak 2027 saat 15.00&#039;te sona erecek.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/gundem/saglik-bakanligi-bilisim-personeli-ariyor-iste-basvuru-tarihleri-sartlar-ve-kadrolar-haberi-851297",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/04/saglik-bakanligi-pv1f_cover.jpg",
+      "published_at": "2026-12-17T06:18:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "ForInvest Haber borsa açılış tahmini anketi sonuçlandı",
+      "title_tr": "ForInvest Haber borsa açılış tahmini anketi sonuçlandı",
+      "summary": "ForInvest Haber tarafından analistlerle düzenlenen ankette, BIST100 Endeksi açılış fark değerine ilişkin medyan tahmin 22,0 puan, ortalama tahmini ise 23,36 puan oldu.Ankette, en yüksek beklenti 84,82...",
+      "summary_tr": "ForInvest Haber tarafından analistlerle düzenlenen ankette, BIST100 Endeksi açılış fark değerine ilişkin medyan tahmin 22,0 puan, ortalama tahmini ise 23,36 puan oldu.Ankette, en yüksek beklenti 84,82...",
+      "long_summary": "ForInvest Haber tarafından analistlerle düzenlenen ankette, BIST100 Endeksi açılış fark değerine ilişkin medyan tahmin 22,0 puan, ortalama tahmini ise 23,36 puan oldu.Ankette, en yüksek beklenti 84,82...",
+      "long_summary_tr": "ForInvest Haber tarafından analistlerle düzenlenen ankette, BIST100 Endeksi açılış fark değerine ilişkin medyan tahmin 22,0 puan, ortalama tahmini ise 23,36 puan oldu.Ankette, en yüksek beklenti 84,82...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b237e4f02cc4f6e734a4525/PICNEWS/tr/forinvest-haber-borsa-acilis-tahmini-anketi-sonuclandi-17-12-26/",
+      "image": "https://news-files.foreks.com/images/f07cc8c6694349d1b4e6e3d07c38bb6b.jpeg",
+      "published_at": "2026-12-17T06:16:47+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "NTV",
+      "title": "Yeni ayrıntılar ortaya çıktı. Apandisit operasyonu kaydıyla cinsiyet değişikliği ameliyatı yapmışlar",
+      "title_tr": "Yeni ayrıntılar ortaya çıktı. Apandisit operasyonu kaydıyla cinsiyet değişikliği ameliyatı yapmışlar",
+      "summary": "Yasa dışı cinsiyet değişikliği soruşturmasında operasyonların apandisit ameliyatı adı altında düzenlendiği iddia edildi. Hastaların dikkat çekmemek için kiralık dairelerde tutulduğu öne sürüldü.",
+      "summary_tr": "Yasa dışı cinsiyet değişikliği soruşturmasında operasyonların apandisit ameliyatı adı altında düzenlendiği iddia edildi. Hastaların dikkat çekmemek için kiralık dairelerde tutulduğu öne sürüldü.",
+      "long_summary": "Yasa dışı cinsiyet değişikliği soruşturmasında operasyonların apandisit ameliyatı adı altında düzenlendiği iddia edildi. Hastaların dikkat çekmemek için kiralık dairelerde tutulduğu öne sürüldü.",
+      "long_summary_tr": "Yasa dışı cinsiyet değişikliği soruşturmasında operasyonların apandisit ameliyatı adı altında düzenlendiği iddia edildi. Hastaların dikkat çekmemek için kiralık dairelerde tutulduğu öne sürüldü.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.ntv.com.tr/turkiye/galeri-yeni-ayrintilar-ortaya-cikti-apandisit-operasyonu-kaydiyla-cinsiyet-degisikligi-ameliyati-yapmislar-1755905",
+      "image": "https://images.ntv.com.tr/images/cinsiyet-322730.jpg",
+      "published_at": "2026-12-17T06:16:08+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Foreks",
+      "title": "Avrupa'da yılbaşı öncesi havalimanlarına uyarı: Pasaport kuyrukları 3 saati aşabilir",
+      "title_tr": "Avrupa'da yılbaşı öncesi havalimanlarına uyarı: Pasaport kuyrukları 3 saati aşabilir",
+      "summary": "Avrupa'nın havalimanı ve havayolu kuruluşları, yılbaşı tatili yaklaşırken Schengen Giriş/Çıkış Sistemi'ndeki (EES) yapısal sorunların büyük ölçüde çözülmediğini açıkladı. Kuruluşlar acil önlem alınmaz...",
+      "summary_tr": "Avrupa'nın havalimanı ve havayolu kuruluşları, yılbaşı tatili yaklaşırken Schengen Giriş/Çıkış Sistemi'ndeki (EES) yapısal sorunların büyük ölçüde çözülmediğini açıkladı. Kuruluşlar acil önlem alınmaz...",
+      "long_summary": "Avrupa'nın havalimanı ve havayolu kuruluşları, yılbaşı tatili yaklaşırken Schengen Giriş/Çıkış Sistemi'ndeki (EES) yapısal sorunların büyük ölçüde çözülmediğini açıkladı. Kuruluşlar acil önlem alınmaz...",
+      "long_summary_tr": "Avrupa'nın havalimanı ve havayolu kuruluşları, yılbaşı tatili yaklaşırken Schengen Giriş/Çıkış Sistemi'ndeki (EES) yapısal sorunların büyük ölçüde çözülmediğini açıkladı. Kuruluşlar acil önlem alınmaz...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.foreks.com/haber/detay/6b237dcf5a74165cc0945dac/PICNEWS/tr/avrupa-da-yilbasi-oncesi-havalimanlarina-uyari-pasaport-kuyruklari-3-saati-asabilir-17-12-26/",
+      "image": "https://news-files.foreks.com/images/2a0af748a92746139c7a5b1966974378.jpeg",
+      "published_at": "2026-12-17T06:14:39+00:00"
     },
     {
       "origin": "turkiye",
@@ -117,131 +975,43 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Dilenciden pes dedirten oyun",
-      "title_tr": "Dilenciden pes dedirten oyun",
-      "summary": "Sarıyer’de otomobilden indikten sonra kıyafetlerini değiştirerek dilencilik yaptığı öne sürülen kadın, zabıta ekiplerinin takibi sonucu yakalandı. Sırtına bebek görünümü vermek için yorgan bağlayan şüphelinin 5 suç kaydı olduğu öğrenildi.",
-      "summary_tr": "Sarıyer’de otomobilden indikten sonra kıyafetlerini değiştirerek dilencilik yaptığı öne sürülen kadın, zabıta ekiplerinin takibi sonucu yakalandı. Sırtına bebek görünümü vermek için yorgan bağlayan şüphelinin 5 suç kaydı olduğu öğrenildi.",
-      "long_summary": "Sarıyer’de otomobilden indikten sonra kıyafetlerini değiştirerek dilencilik yaptığı öne sürülen kadın, zabıta ekiplerinin takibi sonucu yakalandı. Sırtına bebek görünümü vermek için yorgan bağlayan şüphelinin 5 suç kaydı olduğu öğrenildi.",
-      "long_summary_tr": "Sarıyer’de otomobilden indikten sonra kıyafetlerini değiştirerek dilencilik yaptığı öne sürülen kadın, zabıta ekiplerinin takibi sonucu yakalandı. Sırtına bebek görünümü vermek için yorgan bağlayan şüphelinin 5 suç kaydı olduğu öğrenildi.",
+      "title": "\"Kenara çekilmeyi hiç düşünmedim\"",
+      "title_tr": "\"Kenara çekilmeyi hiç düşünmedim\"",
+      "summary": "82 yaşındaki Nebahat Çehre, zamana meydan okuyan görüntüsünün arkasında \"kenara çekilmemek\" ve sosyalleşmeye devam etmek olduğunu söyledi",
+      "summary_tr": "82 yaşındaki Nebahat Çehre, zamana meydan okuyan görüntüsünün arkasında \"kenara çekilmemek\" ve sosyalleşmeye devam etmek olduğunu söyledi",
+      "long_summary": "82 yaşındaki Nebahat Çehre, zamana meydan okuyan görüntüsünün arkasında \"kenara çekilmemek\" ve sosyalleşmeye devam etmek olduğunu söyledi",
+      "long_summary_tr": "82 yaşındaki Nebahat Çehre, zamana meydan okuyan görüntüsünün arkasında \"kenara çekilmemek\" ve sosyalleşmeye devam etmek olduğunu söyledi",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/dilenciden-pes-dedirten-oyun-3935562",
-      "image": "https://im.haberturk.com/l/2026/12/17/ver1797459239/3935562/jpg/1920x1080",
-      "published_at": "2026-12-17T00:26:31+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "Why Arsenal & Man City enter play-offs without fear",
-      "title_tr": "Why Arsenal & Man City enter play-offs without fear",
-      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-      "summary_tr": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-      "long_summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-      "long_summary_tr": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
-      "published_at": "2026-12-17T00:20:59+00:00"
+      "url": "https://www.haberturk.com/magazin/nebahat-cehre-kenara-cekilmeyi-hic-dusunmedim-3935590",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797488051/3935590/jpg/1920x1080",
+      "published_at": "2026-12-17T06:14:16+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Investing TR",
-      "title": "Teknoloji hisselerindeki toparlanma Wall Street’i yukarı taşıdı",
-      "title_tr": "Teknoloji hisselerindeki toparlanma Wall Street’i yukarı taşıdı",
-      "summary": "Teknoloji hisselerindeki toparlanma Wall Street’i yukarı taşıdı",
-      "summary_tr": "Teknoloji hisselerindeki toparlanma Wall Street’i yukarı taşıdı",
-      "long_summary": "Teknoloji hisselerindeki toparlanma Wall Street’i yukarı taşıdı",
-      "long_summary_tr": "Teknoloji hisselerindeki toparlanma Wall Street’i yukarı taşıdı",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Bursa Hakimiyet",
+      "title": "MHP'den asgari ücret ve emekli maaşı için dikkat çeken çağrı: “Açlık sınırının üzerinde olmalı”",
+      "title_tr": "MHP'den asgari ücret ve emekli maaşı için dikkat çeken çağrı: “Açlık sınırının üzerinde olmalı”",
+      "summary": "2027 asgari ücret görüşmeleri ve emekli maaşlarına yönelik iyileştirme beklentisi gündemdeki yerini koruyor. TBMM'de konuşan MHP Grup Başkanvekili Filiz Kılıç, asgari ücretin açlık sınırının üzerinde belirlenmesi gerektiğini söylerken emekli aylıklarına refah payı eklenmesini istedi.Milyonlarca çalışanın ve emeklinin beklediği yeni maaş düzenlemeleriyle ilgili siyasi açıklamalar gelmeye devam ediyor.\n\n“EMEKLİ AYLIKLARINDA İYİLEŞTİRME YAPILMASINI ÖNEMLİ GÖRÜYORUZ”\n\nCumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçelerinin ele alındığı TBMM Genel Kurulu'nda siyasi partilerin grup başkanvekilleri de değerlendirmelerde bulundu.\n\nMHP Grup Başkanvekili Filiz Kılıç, çalışma hayatının toplumun tüm kesimlerini yakından ilgilendirdiğini belirterek sosyal güvenlik politikalarının yalnızca istihdam verileri üzerinden değerlendirilmemesi gerektiğini ifade etti.\n\nKadınların çalışma hayatına katılımını kolaylaştıracak kreş ve bakım hizmetlerinin yaygınlaştırılmasına da dikkat çeken Kılıç, yeni istihdam alanları oluşturacak mekanizmaların daha etkin hale getirilmesi gerektiğini söyledi.\n\n\n\nASGARİ ÜCRET İÇİN AÇLIK SINIRI VURGUSU\n\nAsgari ücretin belirlenme sürecine ilişkin görüşlerini paylaşan Kılıç, ücretin açlık sınırının üzerinde olması gerektiğini dile getirdi.\n\nBüyükşehirlerde çalışanların kira ve ulaşım masraflarının da hesaplamalarda dikkate alınmasını isteyen Kılıç, konuya ilişkin şu ifadeleri kullandı:\n\n“Yeni istihdam alanları oluşturacak mekanizmaların daha etkili çalışması gerektiğine inanıyoruz. Asgari ücretin açlık sınırının üzerinde belirlenmesini gerekli görüyoruz. Büyükşehirlerde yaşayan çalışanlarımızın kira ve ulaşım giderleri de göz önünde bulundurulmalıdır. Emekli aylıklarında iyileştirme yapılmasını önemli görüyoruz. Emekli aylıklarındaki artışlara refah payı mutlaka eklenmeli, artış genel enflasyon endeksi yerine emeklilerimizin tüketim kalıplarını ve hayat standartlarını dikkate alan özel endekse göre yapılmalıdır.”\n\n\n\n2027 ASGARİ ÜCRET İÇİN ZAM SENARYOLARI\n\nAsgari Ücret Tespit Komisyonu'nun önümüzdeki hafta gerçekleştirmesi beklenen üçüncü toplantısı öncesinde farklı zam oranlarına göre hesaplamalar da gündemde.\n\nMevcut 28 bin 75 TL'lik net asgari ücret üzerinden yapılan hesaplamalara göre olası artış senaryoları şöyle:\n\nYüzde 20 zam yapılması halinde: 33 bin 690 TL\n\nYüzde 25 zam yapılması halinde: 35 bin 94 TL\n\nYüzde 30 zam yapılması halinde: 36 bin 498 TL",
+      "summary_tr": "2027 asgari ücret görüşmeleri ve emekli maaşlarına yönelik iyileştirme beklentisi gündemdeki yerini koruyor. TBMM'de konuşan MHP Grup Başkanvekili Filiz Kılıç, asgari ücretin açlık sınırının üzerinde belirlenmesi gerektiğini söylerken emekli aylıklarına refah payı eklenmesini istedi.Milyonlarca çalışanın ve emeklinin beklediği yeni maaş düzenlemeleriyle ilgili siyasi açıklamalar gelmeye devam ediyor.\n\n“EMEKLİ AYLIKLARINDA İYİLEŞTİRME YAPILMASINI ÖNEMLİ GÖRÜYORUZ”\n\nCumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçelerinin ele alındığı TBMM Genel Kurulu'nda siyasi partilerin grup başkanvekilleri de değerlendirmelerde bulundu.\n\nMHP Grup Başkanvekili Filiz Kılıç, çalışma hayatının toplumun tüm kesimlerini yakından ilgilendirdiğini belirterek sosyal güvenlik politikalarının yalnızca istihdam verileri üzerinden değerlendirilmemesi gerektiğini ifade etti.\n\nKadınların çalışma hayatına katılımını kolaylaştıracak kreş ve bakım hizmetlerinin yaygınlaştırılmasına da dikkat çeken Kılıç, yeni istihdam alanları oluşturacak mekanizmaların daha etkin hale getirilmesi gerektiğini söyledi.\n\n\n\nASGARİ ÜCRET İÇİN AÇLIK SINIRI VURGUSU\n\nAsgari ücretin belirlenme sürecine ilişkin görüşlerini paylaşan Kılıç, ücretin açlık sınırının üzerinde olması gerektiğini dile getirdi.\n\nBüyükşehirlerde çalışanların kira ve ulaşım masraflarının da hesaplamalarda dikkate alınmasını isteyen Kılıç, konuya ilişkin şu ifadeleri kullandı:\n\n“Yeni istihdam alanları oluşturacak mekanizmaların daha etkili çalışması gerektiğine inanıyoruz. Asgari ücretin açlık sınırının üzerinde belirlenmesini gerekli görüyoruz. Büyükşehirlerde yaşayan çalışanlarımızın kira ve ulaşım giderleri de göz önünde bulundurulmalıdır. Emekli aylıklarında iyileştirme yapılmasını önemli görüyoruz. Emekli aylıklarındaki artışlara refah payı mutlaka eklenmeli, artış genel enflasyon endeksi yerine emeklilerimizin tüketim kalıplarını ve hayat standartlarını dikkate alan özel endekse göre yapılmalıdır.”\n\n\n\n2027 ASGARİ ÜCRET İÇİN ZAM SENARYOLARI\n\nAsgari Ücret Tespit Komisyonu'nun önümüzdeki hafta gerçekleştirmesi beklenen üçüncü toplantısı öncesinde farklı zam oranlarına göre hesaplamalar da gündemde.\n\nMevcut 28 bin 75 TL'lik net asgari ücret üzerinden yapılan hesaplamalara göre olası artış senaryoları şöyle:\n\nYüzde 20 zam yapılması halinde: 33 bin 690 TL\n\nYüzde 25 zam yapılması halinde: 35 bin 94 TL\n\nYüzde 30 zam yapılması halinde: 36 bin 498 TL",
+      "long_summary": "2027 asgari ücret görüşmeleri ve emekli maaşlarına yönelik iyileştirme beklentisi gündemdeki yerini koruyor. TBMM'de konuşan MHP Grup Başkanvekili Filiz Kılıç, asgari ücretin açlık sınırının üzerinde belirlenmesi gerektiğini söylerken emekli aylıklarına refah payı eklenmesini istedi.Milyonlarca çalışanın ve emeklinin beklediği yeni maaş düzenlemeleriyle ilgili siyasi açıklamalar gelmeye devam ediyor.\n\n“EMEKLİ AYLIKLARINDA İYİLEŞTİRME YAPILMASINI ÖNEMLİ GÖRÜYORUZ”\n\nCumhurbaşkanlığı ile Çalışma",
+      "long_summary_tr": "2027 asgari ücret görüşmeleri ve emekli maaşlarına yönelik iyileştirme beklentisi gündemdeki yerini koruyor. TBMM'de konuşan MHP Grup Başkanvekili Filiz Kılıç, asgari ücretin açlık sınırının üzerinde belirlenmesi gerektiğini söylerken emekli aylıklarına refah payı eklenmesini istedi.Milyonlarca çalışanın ve emeklinin beklediği yeni maaş düzenlemeleriyle ilgili siyasi açıklamalar gelmeye devam ediyor.\n\n“EMEKLİ AYLIKLARINDA İYİLEŞTİRME YAPILMASINI ÖNEMLİ GÖRÜYORUZ”\n\nCumhurbaşkanlığı ile Çalışma",
       "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
+        "Bölge halkının günlük yaşamını etkilemesi"
       ],
       "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
       ],
-      "url": "https://tr.investing.com/news/stock-market-news/teknoloji-hisselerindeki-toparlanma-wall-streeti-yukar-tasd-4198116",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3K18K_1200_L.jpg",
-      "published_at": "2026-12-17T00:15:48+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-      "title_tr": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-      "summary_tr": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-      "long_summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-      "long_summary_tr": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
-      "published_at": "2026-12-16T23:56:54+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "Channing Tatum Has One Requirement for Inde Navarrette’s Rogue",
-      "title_tr": "Channing Tatum Has One Requirement for Inde Navarrette’s Rogue",
-      "summary": "Channing Tatum revealed how he feels about Inde Navarrette getting cast as Rogue in Marvel’s upcoming X-Men reboot film, and there’s one thing he hopes she nails about the part.",
-      "summary_tr": "Channing Tatum revealed how he feels about Inde Navarrette getting cast as Rogue in Marvel’s upcoming X-Men reboot film, and there’s one thing he hopes she nails about the part.",
-      "long_summary": "Channing Tatum revealed how he feels about Inde Navarrette getting cast as Rogue in Marvel’s upcoming X-Men reboot film, and there’s one thing he hopes she nails about the part.",
-      "long_summary_tr": "Channing Tatum revealed how he feels about Inde Navarrette getting cast as Rogue in Marvel’s upcoming X-Men reboot film, and there’s one thing he hopes she nails about the part.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/channing-tatum-has-one-requirement-for-inde-navarrettes-rogue",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/channing-tatum-inde-navarrette-rogue-1797464620942.jpg",
-      "published_at": "2026-12-16T23:45:06+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "The $1,399 MSI Claw 8 EX AI+ Intel Arc G3 Extreme Is the Most Powerful Handheld Gaming PC You Can Get",
-      "title_tr": "The $1,399 MSI Claw 8 EX AI+ Intel Arc G3 Extreme Is the Most Powerful Handheld Gaming PC You Can Get",
-      "summary": "Intel's new Arc G3 Extreme APU is noticeablly better at gaming than AMD's Ryzen Z2 Extreme.",
-      "summary_tr": "Intel's new Arc G3 Extreme APU is noticeablly better at gaming than AMD's Ryzen Z2 Extreme.",
-      "long_summary": "Intel's new Arc G3 Extreme APU is noticeablly better at gaming than AMD's Ryzen Z2 Extreme.",
-      "long_summary_tr": "Intel's new Arc G3 Extreme APU is noticeablly better at gaming than AMD's Ryzen Z2 Extreme.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/msi-claw-8-ex-ai-intel-arc-g3-extreme-handheld-gaming-pc-december-2026",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/msiclaw8blue-1797460548829.jpg",
-      "published_at": "2026-12-16T23:35:00+00:00"
+      "url": "https://www.bursahakimiyet.com.tr/ekonomi/mhp-den-asgari-ucret-ve-emekli-maasi-icin-dikkat-ceken-cagri-aclik-sinirinin-uzerinde-olmali-1775534",
+      "image": "https://www.bursahakimiyet.com.tr/static/2026/12/17/mhp-den-asgari-ucret-ve-emekli-maasi-icin-dikkat-ceken-cagri-aclik-sinirinin-uzerinde-olmali-1797488079-515_large.webp",
+      "published_at": "2026-12-17T06:13:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -249,571 +1019,65 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "İsrail ve ABD'den İran görüşmesi",
-      "title_tr": "İsrail ve ABD'den İran görüşmesi",
-      "summary": "İsrail Savunma Bakanı Avigdor Liberman ile ABD Savunma Bakanı Pete Hegseth, gerçekleştirdikleri telefon görüşmesinde İran başta olmak üzere bölgesel konularda sürekli temas halinde kalma konusunda mutabık kaldı",
-      "summary_tr": "İsrail Savunma Bakanı Avigdor Liberman ile ABD Savunma Bakanı Pete Hegseth, gerçekleştirdikleri telefon görüşmesinde İran başta olmak üzere bölgesel konularda sürekli temas halinde kalma konusunda mutabık kaldı",
-      "long_summary": "İsrail Savunma Bakanı Avigdor Liberman ile ABD Savunma Bakanı Pete Hegseth, gerçekleştirdikleri telefon görüşmesinde İran başta olmak üzere bölgesel konularda sürekli temas halinde kalma konusunda mutabık kaldı",
-      "long_summary_tr": "İsrail Savunma Bakanı Avigdor Liberman ile ABD Savunma Bakanı Pete Hegseth, gerçekleştirdikleri telefon görüşmesinde İran başta olmak üzere bölgesel konularda sürekli temas halinde kalma konusunda mutabık kaldı",
+      "title": "Trump'tan Epstein tasarısına veto",
+      "title_tr": "Trump'tan Epstein tasarısına veto",
+      "summary": "ABD Başkanı Trump, Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\" tasarısını veto etti",
+      "summary_tr": "ABD Başkanı Trump, Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\" tasarısını veto etti",
+      "long_summary": "ABD Başkanı Trump, Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\" tasarısını veto etti",
+      "long_summary_tr": "ABD Başkanı Trump, Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\" tasarısını veto etti",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/dunya/israil-ve-abd-den-iran-gorusmesi-3935565",
-      "image": "https://im.haberturk.com/l/2026/12/17/ver1797464015/3935565/jpg/1920x1080",
-      "published_at": "2026-12-16T23:34:39+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "title_tr": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "summary_tr": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "long_summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "long_summary_tr": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png",
-      "published_at": "2026-12-16T23:24:15+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "Solid start for Humphries as flu-hit Barney beats Hayter",
-      "title_tr": "Solid start for Humphries as flu-hit Barney beats Hayter",
-      "summary": "Luke Humphries starts his bid for a second world title with a comfortable first-round victory, while Raymond van Barneveld beats Gemma Hayter and Josh Rock a suffers shock exit.",
-      "summary_tr": "Luke Humphries starts his bid for a second world title with a comfortable first-round victory, while Raymond van Barneveld beats Gemma Hayter and Josh Rock a suffers shock exit.",
-      "long_summary": "Luke Humphries starts his bid for a second world title with a comfortable first-round victory, while Raymond van Barneveld beats Gemma Hayter and Josh Rock a suffers shock exit.",
-      "long_summary_tr": "Luke Humphries starts his bid for a second world title with a comfortable first-round victory, while Raymond van Barneveld beats Gemma Hayter and Josh Rock a suffers shock exit.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/508e/live/40d9e2d0-f9a4-11f1-b7be-616b41f0c6e2.jpg",
-      "published_at": "2026-12-16T23:22:16+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "Adam Scott Lands Voice Over Role for Droid in Star Wars: Starfighter",
-      "title_tr": "Adam Scott Lands Voice Over Role for Droid in Star Wars: Starfighter",
-      "summary": "Beloved comedy actor Adam Scott will join Ryan Gosling in Star Wars: Starfighter.",
-      "summary_tr": "Beloved comedy actor Adam Scott will join Ryan Gosling in Star Wars: Starfighter.",
-      "long_summary": "Beloved comedy actor Adam Scott will join Ryan Gosling in Star Wars: Starfighter.",
-      "long_summary_tr": "Beloved comedy actor Adam Scott will join Ryan Gosling in Star Wars: Starfighter.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/adam-scott-lands-voice-over-role-for-droid-in-star-wars-starfighter",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/adam-scott-1797463075026.jpg",
-      "published_at": "2026-12-16T23:21:22+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
-      "title_tr": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
-      "summary": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
-      "summary_tr": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
-      "long_summary": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
-      "long_summary_tr": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
-      "image": "https://assets-prd.ignimgs.com/2026/09/15/wowoo-1789495563832.png",
-      "published_at": "2026-12-16T23:18:41+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
-      "title_tr": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
-      "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
-      "summary_tr": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
-      "long_summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
-      "long_summary_tr": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/football/news/12040/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614",
-      "published_at": "2026-12-16T23:11:00+00:00"
+      "url": "https://www.haberturk.com/dunya/trump-epstein-hakkinda-daha-fazla-belgenin-aciklanmasini-ongoren-tasariyi-veto-etti-3935592",
+      "image": "https://im.haberturk.com/l/2026/12/17/ver1797487862/3935592/jpg/1920x1080",
+      "published_at": "2026-12-17T06:12:29+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
       "is_local": false,
-      "source": "Investing TR",
-      "title": "S&P MidCap 400 ve SmallCap 600 değişiklikleriyle SS&C, Miami International ve KBR yükseldi",
-      "title_tr": "S&P MidCap 400 ve SmallCap 600 değişiklikleriyle SS&C, Miami International ve KBR yükseldi",
-      "summary": "S&P MidCap 400 ve SmallCap 600 değişiklikleriyle SS&C, Miami International ve KBR yükseldi",
-      "summary_tr": "S&P MidCap 400 ve SmallCap 600 değişiklikleriyle SS&C, Miami International ve KBR yükseldi",
-      "long_summary": "S&P MidCap 400 ve SmallCap 600 değişiklikleriyle SS&C, Miami International ve KBR yükseldi",
-      "long_summary_tr": "S&P MidCap 400 ve SmallCap 600 değişiklikleriyle SS&C, Miami International ve KBR yükseldi",
+      "source": "Dünya Gazetesi",
+      "title": "ABD'nin petrol stoklarında beklenmedik düşüş: EIA son verileri açıkladı",
+      "title_tr": "ABD'nin petrol stoklarında beklenmedik düşüş: EIA son verileri açıkladı",
+      "summary": "ABD&#039;nin ticari ham petrol stokları, piyasalardaki artış beklentisinin aksine geçen hafta 2 milyon 100 bin varil azalarak 422 milyon 500 bin varile geriledi. Stratejik petrol rezervlerinde de 4 milyon varillik düşüş yaşanırken benzin stokları arttı. Ülkenin günlük ham petrol üretimi ve ithalatı azalırken ihracatı yükseldi.",
+      "summary_tr": "ABD&#039;nin ticari ham petrol stokları, piyasalardaki artış beklentisinin aksine geçen hafta 2 milyon 100 bin varil azalarak 422 milyon 500 bin varile geriledi. Stratejik petrol rezervlerinde de 4 milyon varillik düşüş yaşanırken benzin stokları arttı. Ülkenin günlük ham petrol üretimi ve ithalatı azalırken ihracatı yükseldi.",
+      "long_summary": "ABD&#039;nin ticari ham petrol stokları, piyasalardaki artış beklentisinin aksine geçen hafta 2 milyon 100 bin varil azalarak 422 milyon 500 bin varile geriledi. Stratejik petrol rezervlerinde de 4 milyon varillik düşüş yaşanırken benzin stokları arttı. Ülkenin günlük ham petrol üretimi ve ithalatı azalırken ihracatı yükseldi.",
+      "long_summary_tr": "ABD&#039;nin ticari ham petrol stokları, piyasalardaki artış beklentisinin aksine geçen hafta 2 milyon 100 bin varil azalarak 422 milyon 500 bin varile geriledi. Stratejik petrol rezervlerinde de 4 milyon varillik düşüş yaşanırken benzin stokları arttı. Ülkenin günlük ham petrol üretimi ve ithalatı azalırken ihracatı yükseldi.",
       "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
+        "Makro ekonomik dengeler açısından önem taşıması"
       ],
       "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
+        "Ekonomik beklentiler yeniden şekillenebilir"
       ],
-      "url": "https://tr.investing.com/news/stock-market-news/sp-midcap-400-ve-smallcap-600-degisiklikleriyle-ssc-miami-international-ve-kbr-yukseldi-4198085",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3E1BM_1200_L.jpg",
-      "published_at": "2026-12-16T23:08:46+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Papers: Man Utd make Dortmund defender prime January target",
-      "title_tr": "Papers: Man Utd make Dortmund defender prime January target",
-      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
-      "summary_tr": "The top stories and transfer rumours from Thursday's newspapers...",
-      "long_summary": "The top stories and transfer rumours from Thursday's newspapers...",
-      "long_summary_tr": "The top stories and transfer rumours from Thursday's newspapers...",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "published_at": "2026-12-16T23:00:00+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Humphries gets Worlds title charge started as Barney earns win",
-      "title_tr": "Humphries gets Worlds title charge started as Barney earns win",
-      "summary": "Luke Humphries delivered a solid 3-0 win over Owen Bates in the first round of the World Darts Championship as he began his hunt for a second world title.",
-      "summary_tr": "Luke Humphries delivered a solid 3-0 win over Owen Bates in the first round of the World Darts Championship as he began his hunt for a second world title.",
-      "long_summary": "Luke Humphries delivered a solid 3-0 win over Owen Bates in the first round of the World Darts Championship as he began his hunt for a second world title.",
-      "long_summary_tr": "Luke Humphries delivered a solid 3-0 win over Owen Bates in the first round of the World Darts Championship as he began his hunt for a second world title.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/darts/news/12040/13624477/world-darts-championship-luke-humphries-begins-title-charge-as-raymond-van-barneveld-ends-three-year-wait-for-ally-pally-win",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-humphries-darts_7435031.jpg?20261216215003",
-      "published_at": "2026-12-16T23:00:00+00:00"
+      "url": "https://www.dunya.com/enerji/abdnin-petrol-stoklarinda-beklenmedik-dusus-eia-son-verileri-acikladi-haberi-851298",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/petroll-1-9cku_cover.jpg",
+      "published_at": "2026-12-17T06:12:00+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
       "is_local": false,
-      "source": "Habertürk",
-      "title": "Otomobil istinat duvarına çarptı: 2 ölü 4 yaralı",
-      "title_tr": "Otomobil istinat duvarına çarptı: 2 ölü 4 yaralı",
-      "summary": "Malatya'nın Battalgazi ilçesinde sürücüsünün kontrolünden çıkan otomobil istinat duvarına çarparak devrildi. Feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
-      "summary_tr": "Malatya'nın Battalgazi ilçesinde sürücüsünün kontrolünden çıkan otomobil istinat duvarına çarparak devrildi. Feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
-      "long_summary": "Malatya'nın Battalgazi ilçesinde sürücüsünün kontrolünden çıkan otomobil istinat duvarına çarparak devrildi. Feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
-      "long_summary_tr": "Malatya'nın Battalgazi ilçesinde sürücüsünün kontrolünden çıkan otomobil istinat duvarına çarparak devrildi. Feci kazada 2 kişi hayatını kaybetti, 4 kişi yaralandı",
+      "source": "Dünya Gazetesi",
+      "title": "ABD-İran görüşmeleri tıkandı: Dört Körfez ülkesi Tahran'la temasa geçti",
+      "title_tr": "ABD-İran görüşmeleri tıkandı: Dört Körfez ülkesi Tahran'la temasa geçti",
+      "summary": "ABD ile İran arasında savaşı sona erdirecek bir anlaşmaya varılmasına yönelik umutların zayıflaması, Körfez ülkelerini alternatif diplomatik girişimlere yöneltti. Suudi Arabistan, Katar, Birleşik Arap Emirlikleri ve Umman&#039;ın İran yönetimiyle ayrı ayrı görüşmeler gerçekleştirdiği bildirildi.",
+      "summary_tr": "ABD ile İran arasında savaşı sona erdirecek bir anlaşmaya varılmasına yönelik umutların zayıflaması, Körfez ülkelerini alternatif diplomatik girişimlere yöneltti. Suudi Arabistan, Katar, Birleşik Arap Emirlikleri ve Umman&#039;ın İran yönetimiyle ayrı ayrı görüşmeler gerçekleştirdiği bildirildi.",
+      "long_summary": "ABD ile İran arasında savaşı sona erdirecek bir anlaşmaya varılmasına yönelik umutların zayıflaması, Körfez ülkelerini alternatif diplomatik girişimlere yöneltti. Suudi Arabistan, Katar, Birleşik Arap Emirlikleri ve Umman&#039;ın İran yönetimiyle ayrı ayrı görüşmeler gerçekleştirdiği bildirildi.",
+      "long_summary_tr": "ABD ile İran arasında savaşı sona erdirecek bir anlaşmaya varılmasına yönelik umutların zayıflaması, Körfez ülkelerini alternatif diplomatik girişimlere yöneltti. Suudi Arabistan, Katar, Birleşik Arap Emirlikleri ve Umman&#039;ın İran yönetimiyle ayrı ayrı görüşmeler gerçekleştirdiği bildirildi.",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Makro ekonomik dengeler açısından önem taşıması"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Ekonomik beklentiler yeniden şekillenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/malatya-da-otomobil-istinat-duvarina-carpti-2-olu-4-yarali-3935563",
-      "image": "https://im.haberturk.com/l/2026/12/17/ver1797461689/3935563/jpg/1920x1080",
-      "published_at": "2026-12-16T22:55:13+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "Hearn considering offers for Matchroom Sport",
-      "title_tr": "Hearn considering offers for Matchroom Sport",
-      "summary": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
-      "summary_tr": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
-      "long_summary": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
-      "long_summary_tr": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8021/live/8a1b0200-f9a2-11f1-94ce-3539d1d2b8f1.jpg",
-      "published_at": "2026-12-16T22:52:08+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "Get a $16 Cordless Electric Air Duster and Say Goodbye to Diposable Compressed Air Canisters",
-      "title_tr": "Get a $16 Cordless Electric Air Duster and Say Goodbye to Diposable Compressed Air Canisters",
-      "summary": "Very practical and affordable Christmas gift idea.",
-      "summary_tr": "Very practical and affordable Christmas gift idea.",
-      "long_summary": "Very practical and affordable Christmas gift idea.",
-      "long_summary_tr": "Very practical and affordable Christmas gift idea.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/best-cordless-electric-air-duster-deal-december-2026",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/jvscamdusternoname-1797459166137.jpg",
-      "published_at": "2026-12-16T22:45:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "Trump ailesinin kripto serveti eridi: 4 milyar dolarlık kayıp",
-      "title_tr": "Trump ailesinin kripto serveti eridi: 4 milyar dolarlık kayıp",
-      "summary": "ABD Başkanı Donald Trump'ın ailesinin kripto para bağlantılı yatırımlarında 2026 yılında yaklaşık 4 milyar dolarlık değer kaybı yaşandı.",
-      "summary_tr": "ABD Başkanı Donald Trump'ın ailesinin kripto para bağlantılı yatırımlarında 2026 yılında yaklaşık 4 milyar dolarlık değer kaybı yaşandı.",
-      "long_summary": "ABD Başkanı Donald Trump'ın ailesinin kripto para bağlantılı yatırımlarında 2026 yılında yaklaşık 4 milyar dolarlık değer kaybı yaşandı.",
-      "long_summary_tr": "ABD Başkanı Donald Trump'ın ailesinin kripto para bağlantılı yatırımlarında 2026 yılında yaklaşık 4 milyar dolarlık değer kaybı yaşandı.",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b2312505623134edb2ddb14/PICNEWS/tr/trump-ailesinin-kripto-serveti-eridi-4-milyar-dolarlik-kayip-17-12-26/",
-      "image": "https://news-files.foreks.com/images/123f9418e1644af5a8a84d24e511f4ec.jpeg",
-      "published_at": "2026-12-16T22:36:00+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
-      "title_tr": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
-      "summary": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
-      "summary_tr": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
-      "long_summary": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
-      "long_summary_tr": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
-      "image": "https://assets-prd.ignimgs.com/2026/11/06/paththumb-1794004255776.png",
-      "published_at": "2026-12-16T22:34:19+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Investing TR",
-      "title": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
-      "title_tr": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
-      "summary": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
-      "summary_tr": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
-      "long_summary": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
-      "long_summary_tr": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://tr.investing.com/news/stock-market-news/hbt-financial-hissesi-30-milyon-dolarlk-geri-alm-programnn-ardndan-yukseldi-4198059",
-      "image": "https://content-media.investing.com/news/LYNXMPEB0508S_M.jpg",
-      "published_at": "2026-12-16T22:33:28+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "Kashi'de bitcoinin 25 bin dolara kadar düşme ihtimali yüzde 46'ya ulaştı",
-      "title_tr": "Kashi'de bitcoinin 25 bin dolara kadar düşme ihtimali yüzde 46'ya ulaştı",
-      "summary": "Tahmin piyasası platformu Kalshi'de işlem yapan yatırımcılar, Bitcoin'in 100 bin dolara ulaşmadan önce 25 bin dolara gerilemesi ihtimalini yüzde 46 olarak fiyatlıyor.",
-      "summary_tr": "Tahmin piyasası platformu Kalshi'de işlem yapan yatırımcılar, Bitcoin'in 100 bin dolara ulaşmadan önce 25 bin dolara gerilemesi ihtimalini yüzde 46 olarak fiyatlıyor.",
-      "long_summary": "Tahmin piyasası platformu Kalshi'de işlem yapan yatırımcılar, Bitcoin'in 100 bin dolara ulaşmadan önce 25 bin dolara gerilemesi ihtimalini yüzde 46 olarak fiyatlıyor.",
-      "long_summary_tr": "Tahmin piyasası platformu Kalshi'de işlem yapan yatırımcılar, Bitcoin'in 100 bin dolara ulaşmadan önce 25 bin dolara gerilemesi ihtimalini yüzde 46 olarak fiyatlıyor.",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b2311b35623134edb2ddb10/PICNEWS/tr/kashi-de-bitcoinin-25-bin-dolara-kadar-dusme-ihtimali-yuzde-46-ya-ulasti-17-12-26/",
-      "image": "https://news-files.foreks.com/images/40690e11a37244b8afc6239065a8797b.jpeg",
-      "published_at": "2026-12-16T22:33:23+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Investing TR",
-      "title": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
-      "title_tr": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
-      "summary": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
-      "summary_tr": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
-      "long_summary": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
-      "long_summary_tr": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://tr.investing.com/news/stock-market-news/zeta-global-hisseleri-400-milyon-dolarlk-geri-alm-programyla-yukseldi-4198055",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4J1W2_1200_L.jpg",
-      "published_at": "2026-12-16T22:30:26+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "Trump'tan Çin'e çip satışına yeşil ışık: Xi ile görüşmesinin detaylarını açıkladı",
-      "title_tr": "Trump'tan Çin'e çip satışına yeşil ışık: Xi ile görüşmesinin detaylarını açıkladı",
-      "summary": "ABD Başkanı Donald Trump, Çin Devlet Başkanı Xi Jinping ile yarı iletken sektöründe iş birliği, yapay zeka güvenliği, ticaret ve İran konularını görüştüklerini açıkladı.",
-      "summary_tr": "ABD Başkanı Donald Trump, Çin Devlet Başkanı Xi Jinping ile yarı iletken sektöründe iş birliği, yapay zeka güvenliği, ticaret ve İran konularını görüştüklerini açıkladı.",
-      "long_summary": "ABD Başkanı Donald Trump, Çin Devlet Başkanı Xi Jinping ile yarı iletken sektöründe iş birliği, yapay zeka güvenliği, ticaret ve İran konularını görüştüklerini açıkladı.",
-      "long_summary_tr": "ABD Başkanı Donald Trump, Çin Devlet Başkanı Xi Jinping ile yarı iletken sektöründe iş birliği, yapay zeka güvenliği, ticaret ve İran konularını görüştüklerini açıkladı.",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b2310b202cc4f6e734a4318/PICNEWS/tr/trump-tan-cin-e-cip-satisina-yesil-isik-xi-ile-gorusmesinin-detaylarini-acikladi-17-12-26/",
-      "image": "https://news-files.foreks.com/images/8cc80191738047fdad1f4261a45bfaf8.jpeg",
-      "published_at": "2026-12-16T22:29:06+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Investing TR",
-      "title": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
-      "title_tr": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
-      "summary": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
-      "summary_tr": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
-      "long_summary": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
-      "long_summary_tr": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://tr.investing.com/news/stock-market-news/ersodetug-faz-3-hedefini-tutturdu-rezolute-hisseleri-yukseldi-4198053",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3115H_1200_L.jpg",
-      "published_at": "2026-12-16T22:28:56+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
-      "title_tr": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
-      "summary": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
-      "summary_tr": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
-      "long_summary": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
-      "long_summary_tr": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
-      "image": "https://assets-prd.ignimgs.com/2026/09/25/halooo-1790360640056.jpeg",
-      "published_at": "2026-12-16T22:28:07+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Investing TR",
-      "title": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
-      "title_tr": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
-      "summary": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
-      "summary_tr": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
-      "long_summary": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
-      "long_summary_tr": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://tr.investing.com/news/stock-market-news/fluor-azerbaycan-rafinerisi-sozlesmesiyle-hisse-deger-kazand-4198051",
-      "image": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
-      "published_at": "2026-12-16T22:27:35+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Investing TR",
-      "title": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
-      "title_tr": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
-      "summary": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
-      "summary_tr": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
-      "long_summary": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
-      "long_summary_tr": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://tr.investing.com/news/stock-market-news/protara-therapeutics-hissesi-halka-arz-duyurusunun-ardndan-dustu-4198048",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4R1OV_1200_L.jpg",
-      "published_at": "2026-12-16T22:26:12+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "ABD borsaları yükselişle kapandı: Wall Street'te çip hisseleri uçuşa geçti",
-      "title_tr": "ABD borsaları yükselişle kapandı: Wall Street'te çip hisseleri uçuşa geçti",
-      "summary": "ABD borsaları, yapay zeka sektörüne ilişkin endişelerin hafiflemesi ve yarı iletken hisselerindeki güçlü yükselişlerin etkisiyle günü primli tamamladı. Dow Jones endeksi beş günlük düşüş serisini sonl...",
-      "summary_tr": "ABD borsaları, yapay zeka sektörüne ilişkin endişelerin hafiflemesi ve yarı iletken hisselerindeki güçlü yükselişlerin etkisiyle günü primli tamamladı. Dow Jones endeksi beş günlük düşüş serisini sonl...",
-      "long_summary": "ABD borsaları, yapay zeka sektörüne ilişkin endişelerin hafiflemesi ve yarı iletken hisselerindeki güçlü yükselişlerin etkisiyle günü primli tamamladı. Dow Jones endeksi beş günlük düşüş serisini sonl...",
-      "long_summary_tr": "ABD borsaları, yapay zeka sektörüne ilişkin endişelerin hafiflemesi ve yarı iletken hisselerindeki güçlü yükselişlerin etkisiyle günü primli tamamladı. Dow Jones endeksi beş günlük düşüş serisini sonl...",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b230fff02cc4f6e734a4316/PICNEWS/tr/abd-borsalari-yukselisle-kapandi-wall-street-te-cip-hisseleri-ucusa-gecti-17-12-26/",
-      "image": "https://news-files.foreks.com/images/9e12d4525d034ed2aa52c540c45bc07b.jpeg",
-      "published_at": "2026-12-16T22:26:07+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "Bessent'ten Fed'e sert eleştiri: Aşırı faiz artışı ekonomiyi yavaşlatabilir",
-      "title_tr": "Bessent'ten Fed'e sert eleştiri: Aşırı faiz artışı ekonomiyi yavaşlatabilir",
-      "summary": "ABD Hazine Bakanı Scott Bessent, ABD Merkez Bankası'nın (Fed) para politikasında geçmiş verilere fazla odaklandığını belirterek, aşırı parasal sıkılaşmaya ilişkin endişelerin hisse senedi piyasalarınd...",
-      "summary_tr": "ABD Hazine Bakanı Scott Bessent, ABD Merkez Bankası'nın (Fed) para politikasında geçmiş verilere fazla odaklandığını belirterek, aşırı parasal sıkılaşmaya ilişkin endişelerin hisse senedi piyasalarınd...",
-      "long_summary": "ABD Hazine Bakanı Scott Bessent, ABD Merkez Bankası'nın (Fed) para politikasında geçmiş verilere fazla odaklandığını belirterek, aşırı parasal sıkılaşmaya ilişkin endişelerin hisse senedi piyasalarınd...",
-      "long_summary_tr": "ABD Hazine Bakanı Scott Bessent, ABD Merkez Bankası'nın (Fed) para politikasında geçmiş verilere fazla odaklandığını belirterek, aşırı parasal sıkılaşmaya ilişkin endişelerin hisse senedi piyasalarınd...",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b230e9302cc4f6e734a4313/PICNEWS/tr/bessent-ten-fed-e-sert-elestiri-asiri-faiz-artisi-ekonomiyi-yavaslatabilir-17-12-26/",
-      "image": "https://news-files.foreks.com/images/684eab5443f14fa38ad48178061777a9.jpeg",
-      "published_at": "2026-12-16T22:20:03+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "Avrupa Merkez Bankası'nın yeni başkanı Pablo Hernandez de Cos oldu",
-      "title_tr": "Avrupa Merkez Bankası'nın yeni başkanı Pablo Hernandez de Cos oldu",
-      "summary": "AB liderleri, Avrupa Merkez Bankası'nın (ECB) yeni başkanı olarak İspanya Merkez Bankası eski Başkanı Pablo Hernandez de Cos'u atadı.",
-      "summary_tr": "AB liderleri, Avrupa Merkez Bankası'nın (ECB) yeni başkanı olarak İspanya Merkez Bankası eski Başkanı Pablo Hernandez de Cos'u atadı.",
-      "long_summary": "AB liderleri, Avrupa Merkez Bankası'nın (ECB) yeni başkanı olarak İspanya Merkez Bankası eski Başkanı Pablo Hernandez de Cos'u atadı.",
-      "long_summary_tr": "AB liderleri, Avrupa Merkez Bankası'nın (ECB) yeni başkanı olarak İspanya Merkez Bankası eski Başkanı Pablo Hernandez de Cos'u atadı.",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b230d9f5623134edb2ddb01/PICNEWS/tr/avrupa-merkez-bankasi-nin-yeni-baskani-pablo-hernandez-de-cos-oldu-17-12-26/",
-      "image": "https://news-files.foreks.com/images/f5d82c08570c43dfb86a5a8b09ab10ba.jpeg",
-      "published_at": "2026-12-16T22:15:59+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Oyun / Dijital",
-      "category_slug": "oyun_dijital",
-      "is_local": false,
-      "source": "IGN",
-      "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
-      "title_tr": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
-      "summary": "Mega Man: Dual Override is launching on April 23, 2027, as revealed during a Mega Man Anniversary Special Stream from Capcom today.",
-      "summary_tr": "Mega Man: Dual Override is launching on April 23, 2027, as revealed during a Mega Man Anniversary Special Stream from Capcom today.",
-      "long_summary": "Mega Man: Dual Override is launching on April 23, 2027, as revealed during a Mega Man Anniversary Special Stream from Capcom today.",
-      "long_summary_tr": "Mega Man: Dual Override is launching on April 23, 2027, as revealed during a Mega Man Anniversary Special Stream from Capcom today.",
-      "why_important": [
-        "Kullanıcı deneyimleri ve trendlerle ilgili olması"
-      ],
-      "possible_impacts": [
-        "Oyun sektöründe rekabet artabilir"
-      ],
-      "url": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
-      "image": "https://assets-prd.ignimgs.com/2026/08/25/megamandualoverridegamescom2026-1787684020716.jpg",
-      "published_at": "2026-12-16T22:15:49+00:00"
+      "url": "https://www.dunya.com/gundem/abd-iran-gorusmeleri-tikandi-dort-korfez-ulkesi-tahranla-temasa-gecti-haberi-851295",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2026/12/17/00-ana-gorsel-99dr_cover.jpg",
+      "published_at": "2026-12-17T06:11:00+00:00"
     },
     {
       "origin": "yabanci",
@@ -821,285 +1085,21 @@
       "category_slug": "dunya",
       "is_local": false,
       "source": "BBC World",
-      "title": "Latvian security guard jailed for spying for Russia",
-      "title_tr": "Latvian security guard jailed for spying for Russia",
-      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "summary_tr": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "long_summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "long_summary_tr": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "title_tr": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "summary_tr": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "long_summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "long_summary_tr": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
       "why_important": [
         "Uluslararası dengeleri ilgilendirmesi"
       ],
       "possible_impacts": [
         "Uluslararası ilişkilerde dengeler değişebilir"
       ],
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png",
-      "published_at": "2026-12-16T22:15:30+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "Resmi Gazete'de Bugün- 17 Aralık",
-      "title_tr": "Resmi Gazete'de Bugün- 17 Aralık",
-      "summary": "YÜRÜTME VE İDARE BÖLÜMÜHÂKİMLER VE SAVCILAR KURULU KARARI–– Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı KararıYÖNETMELİK–– Türk Silahlı Kuvvetlerinde, Jandarma Genel ...",
-      "summary_tr": "YÜRÜTME VE İDARE BÖLÜMÜHÂKİMLER VE SAVCILAR KURULU KARARI–– Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı KararıYÖNETMELİK–– Türk Silahlı Kuvvetlerinde, Jandarma Genel ...",
-      "long_summary": "YÜRÜTME VE İDARE BÖLÜMÜHÂKİMLER VE SAVCILAR KURULU KARARI–– Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı KararıYÖNETMELİK–– Türk Silahlı Kuvvetlerinde, Jandarma Genel ...",
-      "long_summary_tr": "YÜRÜTME VE İDARE BÖLÜMÜHÂKİMLER VE SAVCILAR KURULU KARARI–– Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı KararıYÖNETMELİK–– Türk Silahlı Kuvvetlerinde, Jandarma Genel ...",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b230c2b02cc4f6e734a4306/PICNEWS/tr/resmi-gazete-de-bugun-17-aralik-17-12-26/",
-      "image": "https://news-files.foreks.com/images/30c8e23dc2c04be0b7828ccef8143277.jpeg",
-      "published_at": "2026-12-16T22:09:47+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Foreks",
-      "title": "Merkez Bankası reeskont ve avans faiz oranlarını belirledi",
-      "title_tr": "Merkez Bankası reeskont ve avans faiz oranlarını belirledi",
-      "summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), reeskont ve avans işlemlerinde uygulanacak yıllık faiz oranlarını belirledi.",
-      "summary_tr": "Türkiye Cumhuriyet Merkez Bankası (TCMB), reeskont ve avans işlemlerinde uygulanacak yıllık faiz oranlarını belirledi.",
-      "long_summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), reeskont ve avans işlemlerinde uygulanacak yıllık faiz oranlarını belirledi.",
-      "long_summary_tr": "Türkiye Cumhuriyet Merkez Bankası (TCMB), reeskont ve avans işlemlerinde uygulanacak yıllık faiz oranlarını belirledi.",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.foreks.com/haber/detay/6b230b5d02cc4f6e734a4303/PICNEWS/tr/merkez-bankasi-reeskont-ve-avans-faiz-oranlarini-belirledi-17-12-26/",
-      "image": "https://news-files.foreks.com/images/40cc529409814f3ca307618040f311fd.jpeg",
-      "published_at": "2026-12-16T22:06:21+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Magazin",
-      "category_slug": "magazin",
-      "is_local": false,
-      "source": "Elle",
-      "title": "The Exact Neutral Pink Nail Polish Kylie Jenner and Amelia Gray Keep Wearing",
-      "title_tr": "The Exact Neutral Pink Nail Polish Kylie Jenner and Amelia Gray Keep Wearing",
-      "summary": "You can never go wrong with a classic.",
-      "summary_tr": "You can never go wrong with a classic.",
-      "long_summary": "You can never go wrong with a classic.",
-      "long_summary_tr": "You can never go wrong with a classic.",
-      "why_important": [
-        "Kamuoyunun ve medyanın ilgisini çekmesi"
-      ],
-      "possible_impacts": [
-        "Kamuoyunun ilgisi farklı alanlara kayabilir"
-      ],
-      "url": "https://www.elle.com/beauty/makeup-skin-care/a74712347/kylie-jenner-amelia-gray-pink-nail-polish/",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/97881cec-a3ee-4d26-85d7-d1e333b1101d.png",
-      "published_at": "2026-12-16T22:03:58+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Magazin",
-      "category_slug": "magazin",
-      "is_local": false,
-      "source": "Elle",
-      "title": "Katy Perry and Justin Trudeau’s Complete Relationship Timeline",
-      "title_tr": "Katy Perry and Justin Trudeau’s Complete Relationship Timeline",
-      "summary": "Katy Perry and Justin Trudeau’s Complete Relationship Timeline",
-      "summary_tr": "Katy Perry and Justin Trudeau’s Complete Relationship Timeline",
-      "long_summary": "Katy Perry and Justin Trudeau’s Complete Relationship Timeline",
-      "long_summary_tr": "Katy Perry and Justin Trudeau’s Complete Relationship Timeline",
-      "why_important": [
-        "Kamuoyunun ve medyanın ilgisini çekmesi"
-      ],
-      "possible_impacts": [
-        "Kamuoyunun ilgisi farklı alanlara kayabilir"
-      ],
-      "url": "https://www.elle.com/culture/celebrities/a65581518/katy-perry-justin-trudeau-relationship-timeline/",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/c432d58b-5b3b-412d-94e6-607e56da2355.jpg",
-      "published_at": "2026-12-16T22:03:51+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Investing TR",
-      "title": "SpaceX, özel yapay zeka çipi geliştirmek için Broadcom ile iş birliği yapıyor",
-      "title_tr": "SpaceX, özel yapay zeka çipi geliştirmek için Broadcom ile iş birliği yapıyor",
-      "summary": "SpaceX, özel yapay zeka çipi geliştirmek için Broadcom ile iş birliği yapıyor",
-      "summary_tr": "SpaceX, özel yapay zeka çipi geliştirmek için Broadcom ile iş birliği yapıyor",
-      "long_summary": "SpaceX, özel yapay zeka çipi geliştirmek için Broadcom ile iş birliği yapıyor",
-      "long_summary_tr": "SpaceX, özel yapay zeka çipi geliştirmek için Broadcom ile iş birliği yapıyor",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://tr.investing.com/news/stock-market-news/spacex-ozel-yapay-zeka-cipi-gelistirmek-icin-broadcom-ile-is-birligi-yapyor-4198033",
-      "image": "https://content-media.investing.com/news/LYNXMPEB3R08Z_M.jpg",
-      "published_at": "2026-12-16T22:03:11+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Kar tatili olan iller",
-      "title_tr": "Kar tatili olan iller",
-      "summary": "Kar yağışı, don ve buzlanma riski nedeniyle valiliklerden peş peşe tatil açıklamaları geldi. İşte eğitime 1 gün ara verilen iller ve ilçeler...",
-      "summary_tr": "Kar yağışı, don ve buzlanma riski nedeniyle valiliklerden peş peşe tatil açıklamaları geldi. İşte eğitime 1 gün ara verilen iller ve ilçeler...",
-      "long_summary": "Kar yağışı, don ve buzlanma riski nedeniyle valiliklerden peş peşe tatil açıklamaları geldi. İşte eğitime 1 gün ara verilen iller ve ilçeler...",
-      "long_summary_tr": "Kar yağışı, don ve buzlanma riski nedeniyle valiliklerden peş peşe tatil açıklamaları geldi. İşte eğitime 1 gün ara verilen iller ve ilçeler...",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/hakkari-sivas-ordu-ve-giresun-da-olumsuz-hava-kosullari-egitimi-aksatti-3935552",
-      "image": "https://im.haberturk.com/l/2026/12/16/ver1797451339/3935552/jpg/1920x1080",
-      "published_at": "2026-12-16T22:01:03+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Magazin",
-      "category_slug": "magazin",
-      "is_local": false,
-      "source": "Elle",
-      "title": "All About Hailee Steinfeld and Husband Josh Allen’s Relationship",
-      "title_tr": "All About Hailee Steinfeld and Husband Josh Allen’s Relationship",
-      "summary": "All About Hailee Steinfeld and Husband Josh Allen’s Relationship",
-      "summary_tr": "All About Hailee Steinfeld and Husband Josh Allen’s Relationship",
-      "long_summary": "All About Hailee Steinfeld and Husband Josh Allen’s Relationship",
-      "long_summary_tr": "All About Hailee Steinfeld and Husband Josh Allen’s Relationship",
-      "why_important": [
-        "Kamuoyunun ve medyanın ilgisini çekmesi"
-      ],
-      "possible_impacts": [
-        "Kamuoyunun ilgisi farklı alanlara kayabilir"
-      ],
-      "url": "https://www.elle.com/culture/celebrities/a44030360/who-is-josh-allen-hailee-steinfeld-rumored-boyfriend/",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/07789056-5677-47e2-925b-be45b2dc8809.jpg",
-      "published_at": "2026-12-16T22:00:15+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
-      "title_tr": "Man City drop into WCL play-offs despite Austria Wien victory",
-      "summary": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
-      "summary_tr": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
-      "long_summary": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
-      "long_summary_tr": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bunny-shaw-carlotta-wamser_7435041.jpg?20261216221058",
-      "published_at": "2026-12-16T22:00:00+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
-      "title_tr": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
-      "summary": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
-      "summary_tr": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
-      "long_summary": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
-      "long_summary_tr": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lola-brown-chelsea_7435036.jpg?20261216215851",
-      "published_at": "2026-12-16T22:00:00+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
-      "title_tr": "Russo nets hat-trick as Arsenal earn place in WCL knockout play-offs",
-      "summary": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
-      "summary_tr": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
-      "long_summary": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
-      "long_summary_tr": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alessia-russo-arsenal-women_7435054.jpg?20261216223120",
-      "published_at": "2026-12-16T22:00:00+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
-      "title_tr": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
-      "summary": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
-      "summary_tr": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
-      "long_summary": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
-      "long_summary_tr": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227",
-      "published_at": "2026-12-16T21:57:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Terkos Gölü'nde kaybolan son kişinin de cansız bedeni bulundu",
-      "title_tr": "Terkos Gölü'nde kaybolan son kişinin de cansız bedeni bulundu",
-      "summary": "İstanbul Arnavutköy'de balık tutmak için gittikleri Terkos Gölü'nde kaybolan 3 kişiden Enes Selim'in cansız bedenine ulaşıldı",
-      "summary_tr": "İstanbul Arnavutköy'de balık tutmak için gittikleri Terkos Gölü'nde kaybolan 3 kişiden Enes Selim'in cansız bedenine ulaşıldı",
-      "long_summary": "İstanbul Arnavutköy'de balık tutmak için gittikleri Terkos Gölü'nde kaybolan 3 kişiden Enes Selim'in cansız bedenine ulaşıldı",
-      "long_summary_tr": "İstanbul Arnavutköy'de balık tutmak için gittikleri Terkos Gölü'nde kaybolan 3 kişiden Enes Selim'in cansız bedenine ulaşıldı",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/terkos-golu-nde-kaybolan-son-kisinin-de-cansiz-bedeni-bulundu-3935561",
-      "image": "https://im.haberturk.com/l/2026/12/17/ver1797458058/3935561/jpg/1920x1080",
-      "published_at": "2026-12-16T21:56:06+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+      "published_at": "2026-12-17T06:10:50+00:00"
     }
   ]
 }
