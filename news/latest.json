@@ -1,49 +1,159 @@
 {
-  "updated_at": "2027-01-01T16:37:17.287651+00:00",
+  "updated_at": "2027-01-01T22:42:00.694596+00:00",
   "articles": [
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Doğu Türkistan'a Türkçe Yasağı!",
+      "title_tr": "Doğu Türkistan'a Türkçe Yasağı!",
+      "summary": "Doğu Türkistan'da Uygur Türkçesini Çince ile eşit sayan güvenceleri kaldıran yeni dil yönetmeliği yürürlüğe giriyor. Yalova Genç İHH Üniversite birimi Doğu Türkistan'da bir milletin dilini, benliğini ve özgürlüğünü elinden alan bu yönetmenliğe karşı tepki göstermek amacıyla bir araya geldi.",
+      "summary_tr": "Doğu Türkistan'da Uygur Türkçesini Çince ile eşit sayan güvenceleri kaldıran yeni dil yönetmeliği yürürlüğe giriyor. Yalova Genç İHH Üniversite birimi Doğu Türkistan'da bir milletin dilini, benliğini ve özgürlüğünü elinden alan bu yönetmenliğe karşı tepki göstermek amacıyla bir araya geldi.",
+      "long_summary": "Doğu Türkistan'da Uygur Türkçesini Çince ile eşit sayan güvenceleri kaldıran yeni dil yönetmeliği yürürlüğe giriyor. Yalova Genç İHH Üniversite birimi Doğu Türkistan'da bir milletin dilini, benliğini ve özgürlüğünü elinden alan bu yönetmenliğe karşı tepki göstermek amacıyla bir araya geldi.",
+      "long_summary_tr": "Doğu Türkistan'da Uygur Türkçesini Çince ile eşit sayan güvenceleri kaldıran yeni dil yönetmeliği yürürlüğe giriyor. Yalova Genç İHH Üniversite birimi Doğu Türkistan'da bir milletin dilini, benliğini ve özgürlüğünü elinden alan bu yönetmenliğe karşı tepki göstermek amacıyla bir araya geldi.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/dogu-turkistana-turkce-yasagi",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2027/01/haber/yalovadan-dogu-turkiistana-destek-haber-12.jpeg",
+      "published_at": "2027-01-01T22:35:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "BBC Sport",
+      "title": "Knight shines as Gloucester beat Bristol in snow",
+      "title_tr": "Knight shines as Gloucester beat Bristol in snow",
+      "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+      "summary_tr": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+      "long_summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+      "long_summary_tr": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3cf/live/c11a0ae0-0626-11f2-9eb8-877b30e7c4ae.jpg",
+      "published_at": "2027-01-01T22:33:32+00:00"
+    },
     {
       "origin": "turkiye",
       "category": "Gündem",
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Kadın emeğine özel vurgu",
-      "title_tr": "Kadın emeğine özel vurgu",
-      "summary": "Emine Erdoğan, yılın ilk gününde ziyaret ettiği Rize Kültür ve Sanat Merkezi'nde geleneksel sanat atölyelerini gezdi, kadınların el emeğiyle gerçekleştirdiği üretimler hakkında bilgi aldı",
-      "summary_tr": "Emine Erdoğan, yılın ilk gününde ziyaret ettiği Rize Kültür ve Sanat Merkezi'nde geleneksel sanat atölyelerini gezdi, kadınların el emeğiyle gerçekleştirdiği üretimler hakkında bilgi aldı",
-      "long_summary": "Emine Erdoğan, yılın ilk gününde ziyaret ettiği Rize Kültür ve Sanat Merkezi'nde geleneksel sanat atölyelerini gezdi, kadınların el emeğiyle gerçekleştirdiği üretimler hakkında bilgi aldı",
-      "long_summary_tr": "Emine Erdoğan, yılın ilk gününde ziyaret ettiği Rize Kültür ve Sanat Merkezi'nde geleneksel sanat atölyelerini gezdi, kadınların el emeğiyle gerçekleştirdiği üretimler hakkında bilgi aldı",
+      "title": "Bakan Gürlek'ten Turhan Çömez'e sert tepki",
+      "title_tr": "Bakan Gürlek'ten Turhan Çömez'e sert tepki",
+      "summary": "Adalet Bakanı Akın Gürlek, İYİ Parti'li Turhan Çömez'in, eski Bakan Fatma Betül Sayan Kaya'nın ev hapsini ihlal ettiği yönündeki iddialarına sert tepki gösterdi. Gürlek, \"Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi. Hep yalancıydın\" dedi",
+      "summary_tr": "Adalet Bakanı Akın Gürlek, İYİ Parti'li Turhan Çömez'in, eski Bakan Fatma Betül Sayan Kaya'nın ev hapsini ihlal ettiği yönündeki iddialarına sert tepki gösterdi. Gürlek, \"Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi. Hep yalancıydın\" dedi",
+      "long_summary": "Adalet Bakanı Akın Gürlek, İYİ Parti'li Turhan Çömez'in, eski Bakan Fatma Betül Sayan Kaya'nın ev hapsini ihlal ettiği yönündeki iddialarına sert tepki gösterdi. Gürlek, \"Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi. Hep yalancıydın\" dedi",
+      "long_summary_tr": "Adalet Bakanı Akın Gürlek, İYİ Parti'li Turhan Çömez'in, eski Bakan Fatma Betül Sayan Kaya'nın ev hapsini ihlal ettiği yönündeki iddialarına sert tepki gösterdi. Gürlek, \"Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi. Hep yalancıydın\" dedi",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/kultur-sanat/emine-erdogan-rize-kultur-ve-sanat-merkezi-nde-geleneksel-sanatlari-inceledi-3939475",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798819215/3939475/jpg/1920x1080",
-      "published_at": "2027-01-01T16:25:02+00:00"
+      "url": "https://www.haberturk.com/gundem/adalet-bakani-gurlek-ten-turhan-comez-e-sert-tepki-3939527",
+      "image": "https://im.haberturk.com/l/2027/01/02/ver1798842225/3939527/jpg/1920x1080",
+      "published_at": "2027-01-01T22:30:25+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Ekonomi",
-      "category_slug": "ekonomi",
+      "category": "Gündem",
+      "category_slug": "gundem",
       "is_local": false,
-      "source": "Dünya Gazetesi",
-      "title": "Ninelerinin maaşı kesilince ortaya çıktı: Haberleri olmadan taşınmışlar",
-      "title_tr": "Ninelerinin maaşı kesilince ortaya çıktı: Haberleri olmadan taşınmışlar",
-      "summary": "Mardin&#039;de ninelerinin sosyal yardım maaşının neden kesildiğini öğrenmek isteyen aile, Nüfus Müdürlüğünde beklemedikleri bir durumla karşılaştı. İkametgahlarının bilgileri dışında başka bir ilçeye alındığını öne süren aile, konuyu yargıya taşımaya hazırlanıyor.",
-      "summary_tr": "Mardin&#039;de ninelerinin sosyal yardım maaşının neden kesildiğini öğrenmek isteyen aile, Nüfus Müdürlüğünde beklemedikleri bir durumla karşılaştı. İkametgahlarının bilgileri dışında başka bir ilçeye alındığını öne süren aile, konuyu yargıya taşımaya hazırlanıyor.",
-      "long_summary": "Mardin&#039;de ninelerinin sosyal yardım maaşının neden kesildiğini öğrenmek isteyen aile, Nüfus Müdürlüğünde beklemedikleri bir durumla karşılaştı. İkametgahlarının bilgileri dışında başka bir ilçeye alındığını öne süren aile, konuyu yargıya taşımaya hazırlanıyor.",
-      "long_summary_tr": "Mardin&#039;de ninelerinin sosyal yardım maaşının neden kesildiğini öğrenmek isteyen aile, Nüfus Müdürlüğünde beklemedikleri bir durumla karşılaştı. İkametgahlarının bilgileri dışında başka bir ilçeye alındığını öne süren aile, konuyu yargıya taşımaya hazırlanıyor.",
+      "source": "NTV",
+      "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+      "title_tr": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+      "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir? Anlık deprem mi oldu? Son dakika canlı deprem Türkiye haritası..Kandilli rasathanesi ve deprem araştırma enstitüsü ve AFAD deprem haberleri..İstanbul'da deprem mi oldu? Ankara'da deprem mi oldu? İzmir'de deprem mi oldu? Hangi illerde deprem oldu ve hissedildi? Bugün deprem mi oldu? Deprem ne zaman ve kaç şiddetinde oldu? En son hangi bölgede deprem oldu? Deprem haberleriyle ilgili en çok merak edilenlerin cevabı haberde..",
+      "summary_tr": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir? Anlık deprem mi oldu? Son dakika canlı deprem Türkiye haritası..Kandilli rasathanesi ve deprem araştırma enstitüsü ve AFAD deprem haberleri..İstanbul'da deprem mi oldu? Ankara'da deprem mi oldu? İzmir'de deprem mi oldu? Hangi illerde deprem oldu ve hissedildi? Bugün deprem mi oldu? Deprem ne zaman ve kaç şiddetinde oldu? En son hangi bölgede deprem oldu? Deprem haberleriyle ilgili en çok merak edilenlerin cevabı haberde..",
+      "long_summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir? Anlık deprem mi oldu? Son dakika canlı deprem Türkiye haritası..Kandilli rasathanesi ve deprem araştırma enstitüsü ve AFAD deprem haberleri..İstanbul'da deprem mi oldu? Ankara'da deprem mi oldu? İzmir'de deprem mi oldu? Hangi",
+      "long_summary_tr": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem büyüklüğü ne kadar? Yakınımdaki depremler nelerdir? Anlık deprem mi oldu? Son dakika canlı deprem Türkiye haritası..Kandilli rasathanesi ve deprem araştırma enstitüsü ve AFAD deprem haberleri..İstanbul'da deprem mi oldu? Ankara'da deprem mi oldu? İzmir'de deprem mi oldu? Hangi",
       "why_important": [
-        "Makro ekonomik dengeler açısından önem taşıması"
+        "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
-        "Ekonomik beklentiler yeniden şekillenebilir"
+        "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.dunya.com/gundem/ninelerinin-maasi-kesilince-ortaya-cikti-haberleri-olmadan-tasinmislar-haberi-852876",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t192549-tewc_cover.jpg",
-      "published_at": "2027-01-01T16:24:00+00:00"
+      "url": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-02-ocak-2027-1758333",
+      "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+      "published_at": "2027-01-01T22:30:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "Sky Sports",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "title_tr": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "summary_tr": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "long_summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "long_summary_tr": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440",
+      "published_at": "2027-01-01T22:30:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Pasaportta yeni tarife!",
+      "title_tr": "Pasaportta yeni tarife!",
+      "summary": "Ocak ayına girilmesiyle birlikte pasaport ücretleri en çok aratılan konu başlığı oluyor. Yurt dışı seyahatinde bulunacak vatandaşlar zamlı pasaport ücretinde harç ve defter bedelini merak ediyor. Altı aylıktan 10 yıllığa kadar farklı geçerlilik süreleriyle düzenlenen pasaportların maliyeti, harç ve değerli kağıt bedelinden oluşuyor. Peki 2027 pasaport ücretleri ne kadar oldu, kaç TL? İşte, 6 aylık, 1,2,3, ve 10 yıllık zamlı pasaport ücretleri…",
+      "summary_tr": "Ocak ayına girilmesiyle birlikte pasaport ücretleri en çok aratılan konu başlığı oluyor. Yurt dışı seyahatinde bulunacak vatandaşlar zamlı pasaport ücretinde harç ve defter bedelini merak ediyor. Altı aylıktan 10 yıllığa kadar farklı geçerlilik süreleriyle düzenlenen pasaportların maliyeti, harç ve değerli kağıt bedelinden oluşuyor. Peki 2027 pasaport ücretleri ne kadar oldu, kaç TL? İşte, 6 aylık, 1,2,3, ve 10 yıllık zamlı pasaport ücretleri…",
+      "long_summary": "Ocak ayına girilmesiyle birlikte pasaport ücretleri en çok aratılan konu başlığı oluyor. Yurt dışı seyahatinde bulunacak vatandaşlar zamlı pasaport ücretinde harç ve defter bedelini merak ediyor. Altı aylıktan 10 yıllığa kadar farklı geçerlilik süreleriyle düzenlenen pasaportların maliyeti, harç ve değerli kağıt bedelinden oluşuyor. Peki 2027 pasaport ücretleri ne kadar oldu, kaç TL? İşte, 6 aylık, 1,2,3, ve 10 yıllık zamlı pasaport ücretleri…",
+      "long_summary_tr": "Ocak ayına girilmesiyle birlikte pasaport ücretleri en çok aratılan konu başlığı oluyor. Yurt dışı seyahatinde bulunacak vatandaşlar zamlı pasaport ücretinde harç ve defter bedelini merak ediyor. Altı aylıktan 10 yıllığa kadar farklı geçerlilik süreleriyle düzenlenen pasaportların maliyeti, harç ve değerli kağıt bedelinden oluşuyor. Peki 2027 pasaport ücretleri ne kadar oldu, kaç TL? İşte, 6 aylık, 1,2,3, ve 10 yıllık zamlı pasaport ücretleri…",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/bilgi/foto/pasaport-ucretleri-2027-6-aylik-1-2-3-ve-10-yillik-zamli-pasaport-ucretleri-ne-kadar-oldu-kac-tl-3939484",
+      "image": "https://im.haberturk.com/l/2027/01/01/ver1798821836/3939484/jpg/1920x1080",
+      "published_at": "2027-01-01T22:28:30+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Emeklinin zam hesabı şekilleniyor!",
+      "title_tr": "Emeklinin zam hesabı şekilleniyor!",
+      "summary": "Yeni yıla girilmesiyle birlikte gündemde emekli maaş zammı son dakika haberleri yer alıyor. En son kasım ayında enflasyonun yüzde 1,11 olarak açıklanmasıyla beş aylık enflasyon oranı yüzde 9,49'a ulaştı. Emekli maaşlarına her yıl ocak ve temmuz aylarında olmak üzere iki kez artış yapılıyor. Aralık ayı enflasyon verilerinin açıklanmasıyla birlikte 2027 yılının ilk altı ayında geçerli olacak zam oranı netleşecek. Emekliler 2027 emekli zammı dışında refah payı ve ilave zam olup olmayacağını da merak ediyor. Peki emekli maaş zammı ne zaman açıklanacak, hangi gün ve saatte? Ocak 2027’de SSK Bağkur emekli zammı ne kadar olacak? İşte detaylar",
+      "summary_tr": "Yeni yıla girilmesiyle birlikte gündemde emekli maaş zammı son dakika haberleri yer alıyor. En son kasım ayında enflasyonun yüzde 1,11 olarak açıklanmasıyla beş aylık enflasyon oranı yüzde 9,49'a ulaştı. Emekli maaşlarına her yıl ocak ve temmuz aylarında olmak üzere iki kez artış yapılıyor. Aralık ayı enflasyon verilerinin açıklanmasıyla birlikte 2027 yılının ilk altı ayında geçerli olacak zam oranı netleşecek. Emekliler 2027 emekli zammı dışında refah payı ve ilave zam olup olmayacağını da merak ediyor. Peki emekli maaş zammı ne zaman açıklanacak, hangi gün ve saatte? Ocak 2027’de SSK Bağkur emekli zammı ne kadar olacak? İşte detaylar",
+      "long_summary": "Yeni yıla girilmesiyle birlikte gündemde emekli maaş zammı son dakika haberleri yer alıyor. En son kasım ayında enflasyonun yüzde 1,11 olarak açıklanmasıyla beş aylık enflasyon oranı yüzde 9,49'a ulaştı. Emekli maaşlarına her yıl ocak ve temmuz aylarında olmak üzere iki kez artış yapılıyor. Aralık ayı enflasyon verilerinin açıklanmasıyla birlikte 2027 yılının ilk altı ayında geçerli olacak zam oranı netleşecek. Emekliler 2027 emekli zammı dışında refah payı ve ilave zam olup olmayacağını da",
+      "long_summary_tr": "Yeni yıla girilmesiyle birlikte gündemde emekli maaş zammı son dakika haberleri yer alıyor. En son kasım ayında enflasyonun yüzde 1,11 olarak açıklanmasıyla beş aylık enflasyon oranı yüzde 9,49'a ulaştı. Emekli maaşlarına her yıl ocak ve temmuz aylarında olmak üzere iki kez artış yapılıyor. Aralık ayı enflasyon verilerinin açıklanmasıyla birlikte 2027 yılının ilk altı ayında geçerli olacak zam oranı netleşecek. Emekliler 2027 emekli zammı dışında refah payı ve ilave zam olup olmayacağını da",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/bilgi/emekli-maas-zammi-ne-zaman-aciklanacak-ocak-2027-de-ssk-bagkur-emekli-zammi-ne-kadar-olacak-kac-tl-3939481",
+      "image": "https://im.haberturk.com/l/2027/01/01/ver1798820966/3939481/jpg/1920x1080",
+      "published_at": "2027-01-01T22:27:07+00:00"
     },
     {
       "origin": "yabanci",
@@ -51,8 +161,8 @@
       "category_slug": "dunya",
       "is_local": false,
       "source": "BBC World",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "title_tr": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "title_tr": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "summary_tr": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "long_summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -65,7 +175,7 @@
       ],
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "published_at": "2027-01-01T16:22:45+00:00"
+      "published_at": "2027-01-01T22:20:53+00:00"
     },
     {
       "origin": "turkiye",
@@ -73,87 +183,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "NTV",
-      "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
-      "title_tr": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
-      "summary": "Burdur'da annesi emzirdikten sonra nefes borusuna kusmuk kaçan 1 aylık bebek, 112 Acil Çağrı Merkezi'ndeki görevlinin telefonla yaptığı yönlendirmeyle kurtarıldı.",
-      "summary_tr": "Burdur'da annesi emzirdikten sonra nefes borusuna kusmuk kaçan 1 aylık bebek, 112 Acil Çağrı Merkezi'ndeki görevlinin telefonla yaptığı yönlendirmeyle kurtarıldı.",
-      "long_summary": "Burdur'da annesi emzirdikten sonra nefes borusuna kusmuk kaçan 1 aylık bebek, 112 Acil Çağrı Merkezi'ndeki görevlinin telefonla yaptığı yönlendirmeyle kurtarıldı.",
-      "long_summary_tr": "Burdur'da annesi emzirdikten sonra nefes borusuna kusmuk kaçan 1 aylık bebek, 112 Acil Çağrı Merkezi'ndeki görevlinin telefonla yaptığı yönlendirmeyle kurtarıldı.",
+      "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+      "title_tr": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+      "summary": "Fon soruşturması kapsamında ev hapsi şartıyla tahliye edilen Fatma Betül Sayan Kaya'nın AVM'de görüldüğü iddialarının asılsız olduğu belirtildi. Söz konusu paylaşımlara yönelik soruşturma başlatıldı.",
+      "summary_tr": "Fon soruşturması kapsamında ev hapsi şartıyla tahliye edilen Fatma Betül Sayan Kaya'nın AVM'de görüldüğü iddialarının asılsız olduğu belirtildi. Söz konusu paylaşımlara yönelik soruşturma başlatıldı.",
+      "long_summary": "Fon soruşturması kapsamında ev hapsi şartıyla tahliye edilen Fatma Betül Sayan Kaya'nın AVM'de görüldüğü iddialarının asılsız olduğu belirtildi. Söz konusu paylaşımlara yönelik soruşturma başlatıldı.",
+      "long_summary_tr": "Fon soruşturması kapsamında ev hapsi şartıyla tahliye edilen Fatma Betül Sayan Kaya'nın AVM'de görüldüğü iddialarının asılsız olduğu belirtildi. Söz konusu paylaşımlara yönelik soruşturma başlatıldı.",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.ntv.com.tr/turkiye/video-nefes-borusuna-kusmuk-kacan-bebek-112-gorevlisinin-yonlendirmesiyle-kurtarildi-1758310",
-      "image": "https://images.ntv.com.tr/images/NEFES-BORUSUNA-KUSMUK-KACAN-BEBEK-112-G_1688798_502165-439048.jpg",
-      "published_at": "2027-01-01T16:12:44+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-      "title_tr": "Superb Smith dismantles Anderson to book Joyce semi-final",
-      "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-      "summary_tr": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-      "long_summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-      "long_summary_tr": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e4/live/d33d39a0-05f8-11f2-9482-1fe8b740ebf2.jpg",
-      "published_at": "2027-01-01T16:12:40+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Bakanlık'tan 'beyaz et' açıklaması",
-      "title_tr": "Bakanlık'tan 'beyaz et' açıklaması",
-      "summary": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini açıkladı",
-      "summary_tr": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini açıkladı",
-      "long_summary": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini açıkladı",
-      "long_summary_tr": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini açıkladı",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/ekonomi/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-3939473",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798819766/3939473/jpg/1920x1080",
-      "published_at": "2027-01-01T16:09:33+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Teknoloji",
-      "category_slug": "teknoloji",
-      "is_local": false,
-      "source": "ShiftDelete",
-      "title": "PS5 oyun kayıtları USB'ye yedeklenebilir",
-      "title_tr": "PS5 oyun kayıtları USB'ye yedeklenebilir",
-      "summary": "Bir güvenlik araştırmacısı, kayıtları USB belleğe kopyalayan gizli menüyü ortaya çıkardı. Bugün ise PS5 kayıtlarını konsol dışında saklamak için PS Plus bulut depolamaya ihtiyacınız var.",
-      "summary_tr": "Bir güvenlik araştırmacısı, kayıtları USB belleğe kopyalayan gizli menüyü ortaya çıkardı. Bugün ise PS5 kayıtlarını konsol dışında saklamak için PS Plus bulut depolamaya ihtiyacınız var.",
-      "long_summary": "Bir güvenlik araştırmacısı, kayıtları USB belleğe kopyalayan gizli menüyü ortaya çıkardı. Bugün ise PS5 kayıtlarını konsol dışında saklamak için PS Plus bulut depolamaya ihtiyacınız var.",
-      "long_summary_tr": "Bir güvenlik araştırmacısı, kayıtları USB belleğe kopyalayan gizli menüyü ortaya çıkardı. Bugün ise PS5 kayıtlarını konsol dışında saklamak için PS Plus bulut depolamaya ihtiyacınız var.",
-      "why_important": [
-        "Yeni teknolojik gelişmeler içermesi"
-      ],
-      "possible_impacts": [
-        "Yeni ürün ve hizmetler gündeme gelebilir"
-      ],
-      "url": "https://shiftdelete.net/ps5-oyun-kayitlari-usb-yedekleme-ps-plus",
-      "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/ps5-bulut-kayit-yedekleme-kapak-0101.jpg",
-      "published_at": "2027-01-01T16:09:03+00:00"
+      "url": "https://www.ntv.com.tr/turkiye/fatma-betul-sayanin-avmde-goruldugunu-iddia-eden-paylasimlara-sorusturma-1758335",
+      "image": "https://images.ntv.com.tr/images/fatma-bet_C3_BCl-sayan-941856-974044.png",
+      "published_at": "2027-01-01T22:16:17+00:00"
     },
     {
       "origin": "yabanci",
@@ -161,65 +205,21 @@
       "category_slug": "spor",
       "is_local": false,
       "source": "Sky Sports",
-      "title": "Finished with a FLOURISH! Smith checks out 152 to beat Anderson in style",
-      "title_tr": "Finished with a FLOURISH! Smith checks out 152 to beat Anderson in style",
-      "summary": "Ross Smith capped off a fantastic performance against Gary Anderson by checking out 152 to seal his victory.",
-      "summary_tr": "Ross Smith capped off a fantastic performance against Gary Anderson by checking out 152 to seal his victory.",
-      "long_summary": "Ross Smith capped off a fantastic performance against Gary Anderson by checking out 152 to seal his victory.",
-      "long_summary_tr": "Ross Smith capped off a fantastic performance against Gary Anderson by checking out 152 to seal his victory.",
+      "title": "Papers: Man Utd open talks for defender amid PSG interest",
+      "title_tr": "Papers: Man Utd open talks for defender amid PSG interest",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "summary_tr": "The top stories and transfer rumours from Saturday's newspapers...",
+      "long_summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "long_summary_tr": "The top stories and transfer rumours from Saturday's newspapers...",
       "why_important": [
         "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
         "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.skysports.com/watch/video/13629108/finished-with-a-flourish-ross-smith-checks-out-152-to-beat-gary-anderson",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-ross-smith-winning_7445699.jpg?20270101160708",
-      "published_at": "2027-01-01T16:06:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Al Ahli'ye son dakikada NEOM çelmesi!",
-      "title_tr": "Al Ahli'ye son dakikada NEOM çelmesi!",
-      "summary": "Suudi Arabistan Pro Lig'in 17. haftasında NEOM ile Al Ahli karşı karşıya geldi. Mücadele 2-2 eşitlikle sona erdi.",
-      "summary_tr": "Suudi Arabistan Pro Lig'in 17. haftasında NEOM ile Al Ahli karşı karşıya geldi. Mücadele 2-2 eşitlikle sona erdi.",
-      "long_summary": "Suudi Arabistan Pro Lig'in 17. haftasında NEOM ile Al Ahli karşı karşıya geldi. Mücadele 2-2 eşitlikle sona erdi.",
-      "long_summary_tr": "Suudi Arabistan Pro Lig'in 17. haftasında NEOM ile Al Ahli karşı karşıya geldi. Mücadele 2-2 eşitlikle sona erdi.",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/spor/neom-2-al-ahli-2-mac-sonucu-ozeti-ve-golleri-3939476",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798819290/3939476/jpg/1920x1080",
-      "published_at": "2027-01-01T16:02:00+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "Sky Sports",
-      "title": "Smith storms past Anderson to set up semi-final date with Joyce",
-      "title_tr": "Smith storms past Anderson to set up semi-final date with Joyce",
-      "summary": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
-      "summary_tr": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
-      "long_summary": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
-      "long_summary_tr": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.skysports.com/darts/news/12040/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-ross-smith-darts_7445688.jpg?20270101155651",
-      "published_at": "2027-01-01T16:00:00+00:00"
+      "url": "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -227,21 +227,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "NTV",
-      "title": "KAAN 1'i gören öğrencilerin sevinci",
-      "title_tr": "KAAN 1'i gören öğrencilerin sevinci",
-      "summary": "Milli Muharip Uçak KAAN-1'in uçuşundan paylaşılan yeni görüntülerde ilkokul öğrencilerinin sevinci kameraya yansıdı.",
-      "summary_tr": "Milli Muharip Uçak KAAN-1'in uçuşundan paylaşılan yeni görüntülerde ilkokul öğrencilerinin sevinci kameraya yansıdı.",
-      "long_summary": "Milli Muharip Uçak KAAN-1'in uçuşundan paylaşılan yeni görüntülerde ilkokul öğrencilerinin sevinci kameraya yansıdı.",
-      "long_summary_tr": "Milli Muharip Uçak KAAN-1'in uçuşundan paylaşılan yeni görüntülerde ilkokul öğrencilerinin sevinci kameraya yansıdı.",
+      "title": "Fon soruşturmasında yeni tahliyeler",
+      "title_tr": "Fon soruşturmasında yeni tahliyeler",
+      "summary": "Fon soruşturmasında 8 şüpheli daha tahliye edildi. Serbest bırakılanlar arasında Altınbaş Holding Yönetim Kurulu Başkanı İnan Altınbaş da var.",
+      "summary_tr": "Fon soruşturmasında 8 şüpheli daha tahliye edildi. Serbest bırakılanlar arasında Altınbaş Holding Yönetim Kurulu Başkanı İnan Altınbaş da var.",
+      "long_summary": "Fon soruşturmasında 8 şüpheli daha tahliye edildi. Serbest bırakılanlar arasında Altınbaş Holding Yönetim Kurulu Başkanı İnan Altınbaş da var.",
+      "long_summary_tr": "Fon soruşturmasında 8 şüpheli daha tahliye edildi. Serbest bırakılanlar arasında Altınbaş Holding Yönetim Kurulu Başkanı İnan Altınbaş da var.",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.ntv.com.tr/turkiye/kaan-1i-goren-ogrencilerin-sevinc-cigligi-1758308",
-      "image": "https://images.ntv.com.tr/images/TARTISTIGI-SEVGILISINI-BOGAN-KADIN-GOZA_1688880_502180copy2-744238.jpg",
-      "published_at": "2027-01-01T15:56:32+00:00"
+      "url": "https://www.ntv.com.tr/turkiye/fon-sorusturmasinda-yeni-tahliyeler-1758334",
+      "image": "https://images.ntv.com.tr/images/foncu-576122-305339.jpg",
+      "published_at": "2027-01-01T22:04:42+00:00"
     },
     {
       "origin": "yabanci",
@@ -249,65 +249,65 @@
       "category_slug": "spor",
       "is_local": false,
       "source": "Sky Sports",
-      "title": "Highlights: Smith punishes under-par Anderson to make semis",
-      "title_tr": "Highlights: Smith punishes under-par Anderson to make semis",
-      "summary": "Gary Anderson failed to produce his usual accuracy on the doubles as Ross Smith took full advantage in a convincing 5-2 victory over the Scotsman.",
-      "summary_tr": "Gary Anderson failed to produce his usual accuracy on the doubles as Ross Smith took full advantage in a convincing 5-2 victory over the Scotsman.",
-      "long_summary": "Gary Anderson failed to produce his usual accuracy on the doubles as Ross Smith took full advantage in a convincing 5-2 victory over the Scotsman.",
-      "long_summary_tr": "Gary Anderson failed to produce his usual accuracy on the doubles as Ross Smith took full advantage in a convincing 5-2 victory over the Scotsman.",
+      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "title_tr": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+      "summary_tr": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+      "long_summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+      "long_summary_tr": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
       "why_important": [
         "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
         "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.skysports.com/watch/video/13629106/highlights-ross-smith-punishes-under-par-gary-anderson-to-make-semis",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-ross-smith-gary-anderson_7445689.jpg?20270101155717",
-      "published_at": "2027-01-01T15:55:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "En fazla bonservis bedeli ödenen futbolcular!",
-      "title_tr": "En fazla bonservis bedeli ödenen futbolcular!",
-      "summary": "Avrupa'nın 5 büyük ligi ve Trendyol Süper Lig'de devre arası transfer dönemi resmen başlarken; takımların yapacağı takviyeler de merak konusu oldu. Geçtiğimiz dönemlerde önemli bonservis bedelleri ödenirken, kariyerleri boyunca toplamda en fazla bonservis bedeli ödenen futbolcular da belli oldu. Listede yolu Türkiye'den geçen 2 isim de yer aldı...",
-      "summary_tr": "Avrupa'nın 5 büyük ligi ve Trendyol Süper Lig'de devre arası transfer dönemi resmen başlarken; takımların yapacağı takviyeler de merak konusu oldu. Geçtiğimiz dönemlerde önemli bonservis bedelleri ödenirken, kariyerleri boyunca toplamda en fazla bonservis bedeli ödenen futbolcular da belli oldu. Listede yolu Türkiye'den geçen 2 isim de yer aldı...",
-      "long_summary": "Avrupa'nın 5 büyük ligi ve Trendyol Süper Lig'de devre arası transfer dönemi resmen başlarken; takımların yapacağı takviyeler de merak konusu oldu. Geçtiğimiz dönemlerde önemli bonservis bedelleri ödenirken, kariyerleri boyunca toplamda en fazla bonservis bedeli ödenen futbolcular da belli oldu. Listede yolu Türkiye'den geçen 2 isim de yer aldı...",
-      "long_summary_tr": "Avrupa'nın 5 büyük ligi ve Trendyol Süper Lig'de devre arası transfer dönemi resmen başlarken; takımların yapacağı takviyeler de merak konusu oldu. Geçtiğimiz dönemlerde önemli bonservis bedelleri ödenirken, kariyerleri boyunca toplamda en fazla bonservis bedeli ödenen futbolcular da belli oldu. Listede yolu Türkiye'den geçen 2 isim de yer aldı...",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/spor/foto/toplamda-en-fazla-bonservis-bedeli-odenen-futbolcular-3939466",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798818729/3939466/jpg/1920x1080",
-      "published_at": "2027-01-01T15:52:40+00:00"
+      "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629",
+      "published_at": "2027-01-01T22:04:00+00:00"
     },
     {
       "origin": "yabanci",
-      "category": "Magazin",
-      "category_slug": "magazin",
+      "category": "Spor",
+      "category_slug": "spor",
       "is_local": false,
-      "source": "Elle",
-      "title": "Taylor Swift Reveals How She Spent New Year’s Eve",
-      "title_tr": "Taylor Swift Reveals How She Spent New Year’s Eve",
-      "summary": "Taylor Swift Reveals How She Spent New Year’s Eve",
-      "summary_tr": "Taylor Swift Reveals How She Spent New Year’s Eve",
-      "long_summary": "Taylor Swift Reveals How She Spent New Year’s Eve",
-      "long_summary_tr": "Taylor Swift Reveals How She Spent New Year’s Eve",
+      "source": "Sky Sports",
+      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+      "title_tr": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+      "summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "summary_tr": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "long_summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "long_summary_tr": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
       "why_important": [
-        "Kamuoyunun ve medyanın ilgisini çekmesi"
+        "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
-        "Kamuoyunun ilgisi farklı alanlara kayabilir"
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.elle.com/culture/celebrities/a74826823/how-taylor-swift-spent-new-years-2027/",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/ea778916-3a31-4fb9-823c-02af30337e76.jpeg",
-      "published_at": "2027-01-01T15:49:35+00:00"
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811",
+      "published_at": "2027-01-01T22:00:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "Sky Sports",
+      "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "title_tr": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "summary": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "summary_tr": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "long_summary": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "long_summary_tr": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
+      "published_at": "2027-01-01T22:00:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -315,65 +315,43 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Ajda Pekkan'dan yeni yılın ilk şarkısı",
-      "title_tr": "Ajda Pekkan'dan yeni yılın ilk şarkısı",
-      "summary": "Ajda Pekkan, 2027 yılının ilk gününde yeni şarkısı 'Kalbim Senin'i müzikseverlerin beğenisine sundu. Şarkının video klibi ise sanatçının konser görüntülerinden hazırlandı",
-      "summary_tr": "Ajda Pekkan, 2027 yılının ilk gününde yeni şarkısı 'Kalbim Senin'i müzikseverlerin beğenisine sundu. Şarkının video klibi ise sanatçının konser görüntülerinden hazırlandı",
-      "long_summary": "Ajda Pekkan, 2027 yılının ilk gününde yeni şarkısı 'Kalbim Senin'i müzikseverlerin beğenisine sundu. Şarkının video klibi ise sanatçının konser görüntülerinden hazırlandı",
-      "long_summary_tr": "Ajda Pekkan, 2027 yılının ilk gününde yeni şarkısı 'Kalbim Senin'i müzikseverlerin beğenisine sundu. Şarkının video klibi ise sanatçının konser görüntülerinden hazırlandı",
+      "title": "Beşiktaş istiyordu, F.Bahçe atak yaptı!",
+      "title_tr": "Beşiktaş istiyordu, F.Bahçe atak yaptı!",
+      "summary": "Fenerbahçe, Beşiktaş'ın İtalyan ekibi Napoli'den kadrosuna katmak istediği Amir Rrahmani'yi gözüne kestirdi. Sarı Lacivertliler, Siyah Beyazlılar'ın Amir Rrahmani'yle anlaşma sağlayamamasının ardından 32 yaşındaki oyuncuyla temas kurdu. İşte detaylar...",
+      "summary_tr": "Fenerbahçe, Beşiktaş'ın İtalyan ekibi Napoli'den kadrosuna katmak istediği Amir Rrahmani'yi gözüne kestirdi. Sarı Lacivertliler, Siyah Beyazlılar'ın Amir Rrahmani'yle anlaşma sağlayamamasının ardından 32 yaşındaki oyuncuyla temas kurdu. İşte detaylar...",
+      "long_summary": "Fenerbahçe, Beşiktaş'ın İtalyan ekibi Napoli'den kadrosuna katmak istediği Amir Rrahmani'yi gözüne kestirdi. Sarı Lacivertliler, Siyah Beyazlılar'ın Amir Rrahmani'yle anlaşma sağlayamamasının ardından 32 yaşındaki oyuncuyla temas kurdu. İşte detaylar...",
+      "long_summary_tr": "Fenerbahçe, Beşiktaş'ın İtalyan ekibi Napoli'den kadrosuna katmak istediği Amir Rrahmani'yi gözüne kestirdi. Sarı Lacivertliler, Siyah Beyazlılar'ın Amir Rrahmani'yle anlaşma sağlayamamasının ardından 32 yaşındaki oyuncuyla temas kurdu. İşte detaylar...",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/magazin/ajda-pekkan-dan-yeni-yilin-ilk-sarkisi-3939474",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798818466/3939474/jpg/1920x1080",
-      "published_at": "2027-01-01T15:49:18+00:00"
+      "url": "https://www.haberturk.com/spor/foto/fenerbahce-besiktas-in-istedigi-amir-rrahmani-yle-temaslarini-hizlandirdi-3939524",
+      "image": "https://im.haberturk.com/l/2027/01/02/ver1798840467/3939524/jpg/1920x1080",
+      "published_at": "2027-01-01T21:54:41+00:00"
     },
     {
-      "origin": "turkiye",
-      "category": "Teknoloji",
-      "category_slug": "teknoloji",
+      "origin": "yabanci",
+      "category": "Dünya",
+      "category_slug": "dunya",
       "is_local": false,
-      "source": "ShiftDelete",
-      "title": "Skyblivion çıkış tarihi belli oldu",
-      "title_tr": "Skyblivion çıkış tarihi belli oldu",
-      "summary": "Oblivion'un hayran yapımı yeniden yapımı ücretsiz olacak, ancak oynamak için Steam ya da GOG'da Skyrim Special Edition ve Oblivion sahibi olmanız gerekiyor. Konsol sürümü yok.",
-      "summary_tr": "Oblivion'un hayran yapımı yeniden yapımı ücretsiz olacak, ancak oynamak için Steam ya da GOG'da Skyrim Special Edition ve Oblivion sahibi olmanız gerekiyor. Konsol sürümü yok.",
-      "long_summary": "Oblivion'un hayran yapımı yeniden yapımı ücretsiz olacak, ancak oynamak için Steam ya da GOG'da Skyrim Special Edition ve Oblivion sahibi olmanız gerekiyor. Konsol sürümü yok.",
-      "long_summary_tr": "Oblivion'un hayran yapımı yeniden yapımı ücretsiz olacak, ancak oynamak için Steam ya da GOG'da Skyrim Special Edition ve Oblivion sahibi olmanız gerekiyor. Konsol sürümü yok.",
+      "source": "BBC World",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "title_tr": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "summary_tr": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "long_summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "long_summary_tr": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "why_important": [
-        "Yeni teknolojik gelişmeler içermesi"
+        "Uluslararası dengeleri ilgilendirmesi"
       ],
       "possible_impacts": [
-        "Yeni ürün ve hizmetler gündeme gelebilir"
+        "Uluslararası ilişkilerde dengeler değişebilir"
       ],
-      "url": "https://shiftdelete.net/skyblivion-cikis-tarihi-belli-oldu",
-      "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/skyblivion-cikis-tarihi-oblivion-kapak-0101.jpg",
-      "published_at": "2027-01-01T15:47:46+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Bloomberg HT",
-      "title": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
-      "title_tr": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
-      "summary": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına yol açmasının beklenmediğini bildirdi.",
-      "summary_tr": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına yol açmasının beklenmediğini bildirdi.",
-      "long_summary": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına yol açmasının beklenmediğini bildirdi.",
-      "long_summary_tr": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye veya tüketicileri olumsuz etkileyecek üretim daralmasına yol açmasının beklenmediğini bildirdi.",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
-      "image": "https://geoim.bloomberght.com/l/2027/01/01/ver1798818535/3799427/jpg/1280x720",
-      "published_at": "2027-01-01T15:47:19+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
+      "published_at": "2027-01-01T21:48:47+00:00"
     },
     {
       "origin": "turkiye",
@@ -381,21 +359,21 @@
       "category_slug": "ekonomi",
       "is_local": false,
       "source": "Dünya Gazetesi",
-      "title": "Tavuk etine zam mı geliyor? Bakanlıktan beklenen açıklama geldi",
-      "title_tr": "Tavuk etine zam mı geliyor? Bakanlıktan beklenen açıklama geldi",
-      "summary": "Kanatlı hayvan yetiştiricilerinin üretimi durdurma girişiminin ardından Tarım ve Orman Bakanlığı, sektörün mevcut durumuna ilişkin verileri paylaştı. Beyaz et tedarikinde aksama beklenmediğini bildiren Bakanlık, haksız fiyat artışlarına karşı piyasanın yakından izlendiğini duyurdu.",
-      "summary_tr": "Kanatlı hayvan yetiştiricilerinin üretimi durdurma girişiminin ardından Tarım ve Orman Bakanlığı, sektörün mevcut durumuna ilişkin verileri paylaştı. Beyaz et tedarikinde aksama beklenmediğini bildiren Bakanlık, haksız fiyat artışlarına karşı piyasanın yakından izlendiğini duyurdu.",
-      "long_summary": "Kanatlı hayvan yetiştiricilerinin üretimi durdurma girişiminin ardından Tarım ve Orman Bakanlığı, sektörün mevcut durumuna ilişkin verileri paylaştı. Beyaz et tedarikinde aksama beklenmediğini bildiren Bakanlık, haksız fiyat artışlarına karşı piyasanın yakından izlendiğini duyurdu.",
-      "long_summary_tr": "Kanatlı hayvan yetiştiricilerinin üretimi durdurma girişiminin ardından Tarım ve Orman Bakanlığı, sektörün mevcut durumuna ilişkin verileri paylaştı. Beyaz et tedarikinde aksama beklenmediğini bildiren Bakanlık, haksız fiyat artışlarına karşı piyasanın yakından izlendiğini duyurdu.",
+      "title": "ABD istihbaratından Kongre'ye Küba uyarısı: İHA programı hızla ilerliyor",
+      "title_tr": "ABD istihbaratından Kongre'ye Küba uyarısı: İHA programı hızla ilerliyor",
+      "summary": "ABD&#039;nin üst düzey istihbarat yetkilileri, Kongre&#039;ye gönderdikleri mektupta Küba&#039;nın insansız hava araçları alanındaki faaliyetlerine dikkat çekti. Havana yönetiminin askeri kapasitesini artırmak için Çin, Rusya, İran ve Nikaragua ile işbirliği yaptığı öne sürüldü.",
+      "summary_tr": "ABD&#039;nin üst düzey istihbarat yetkilileri, Kongre&#039;ye gönderdikleri mektupta Küba&#039;nın insansız hava araçları alanındaki faaliyetlerine dikkat çekti. Havana yönetiminin askeri kapasitesini artırmak için Çin, Rusya, İran ve Nikaragua ile işbirliği yaptığı öne sürüldü.",
+      "long_summary": "ABD&#039;nin üst düzey istihbarat yetkilileri, Kongre&#039;ye gönderdikleri mektupta Küba&#039;nın insansız hava araçları alanındaki faaliyetlerine dikkat çekti. Havana yönetiminin askeri kapasitesini artırmak için Çin, Rusya, İran ve Nikaragua ile işbirliği yaptığı öne sürüldü.",
+      "long_summary_tr": "ABD&#039;nin üst düzey istihbarat yetkilileri, Kongre&#039;ye gönderdikleri mektupta Küba&#039;nın insansız hava araçları alanındaki faaliyetlerine dikkat çekti. Havana yönetiminin askeri kapasitesini artırmak için Çin, Rusya, İran ve Nikaragua ile işbirliği yaptığı öne sürüldü.",
       "why_important": [
         "Makro ekonomik dengeler açısından önem taşıması"
       ],
       "possible_impacts": [
         "Ekonomik beklentiler yeniden şekillenebilir"
       ],
-      "url": "https://www.dunya.com/ekonomi/tavuk-etine-zam-mi-geliyor-bakanliktan-beklenen-aciklama-geldi-haberi-852873",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t184925-lbf6_cover.jpg",
-      "published_at": "2027-01-01T15:46:00+00:00"
+      "url": "https://www.dunya.com/dunya/abd-istihbaratindan-kongreye-kuba-uyarisi-iha-programi-hizla-ilerliyor-haberi-852888",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/02/yeni-proje-2027-01-02t004352-kaqs_cover.jpg",
+      "published_at": "2027-01-01T21:43:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -403,12 +381,12 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "On Numara sonuçları açıklandı mı?",
-      "title_tr": "On Numara sonuçları açıklandı mı?",
-      "summary": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları açıklandı mı, kazandıran numaralar belli mi?",
-      "summary_tr": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları açıklandı mı, kazandıran numaralar belli mi?",
-      "long_summary": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları açıklandı mı, kazandıran numaralar belli mi?",
-      "long_summary_tr": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları açıklandı mı, kazandıran numaralar belli mi?",
+      "title": "On Numara sonuçları açıklandı",
+      "title_tr": "On Numara sonuçları açıklandı",
+      "summary": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları kazandıran numaralar belli mi?",
+      "summary_tr": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları kazandıran numaralar belli mi?",
+      "long_summary": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları kazandıran numaralar belli mi?",
+      "long_summary_tr": "Şans oyunu severler On Numara çekiliş sonuçları sorgulamasına başladı. Her hafta pazartesi ve cuma günleri düzenlenen çekilişte gözler kazandıran 22 numaraya ve ikramiye dağılımına çevrildi. 28 Aralık Pazartesi günü gerçekleştirilen çekilişte 10 bilen çıkmadığı için 1 milyon 140 bin 625 lira 90 kuruşluk büyük ikramiye yeni çekilişe devretti. Peki, 1 Ocak 2027 On Numara sonuçları kazandıran numaralar belli mi?",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
@@ -417,29 +395,7 @@
       ],
       "url": "https://www.haberturk.com/bilgi/foto/on-numara-sonuclari-aciklaniyor-1-ocak-2027-milli-piyango-online-on-numara-cekilis-sonuclari-sorgulama-ekrani-3939472",
       "image": "https://im.haberturk.com/l/2027/01/01/ver1798817694/3939472/jpg/1920x1080",
-      "published_at": "2027-01-01T15:45:50+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Spor",
-      "category_slug": "spor",
-      "is_local": false,
-      "source": "BBC Sport",
-      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "title_tr": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-      "summary_tr": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-      "long_summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-      "long_summary_tr": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-      "why_important": [
-        "Sportif rekabet ve sonuçları etkilemesi"
-      ],
-      "possible_impacts": [
-        "Lig sıralamaları ve rekabet dengeleri değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-      "published_at": "2027-01-01T15:44:39+00:00"
+      "published_at": "2027-01-01T21:34:32+00:00"
     },
     {
       "origin": "turkiye",
@@ -447,21 +403,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Milli futbolcu baba oluyor",
-      "title_tr": "Milli futbolcu baba oluyor",
-      "summary": "Fenerbahçe'nin milli futbolcusu İsmail Yüksek, yeni yıl mesajında eşi Esen Matraş ile bebek beklediklerini duyurdu",
-      "summary_tr": "Fenerbahçe'nin milli futbolcusu İsmail Yüksek, yeni yıl mesajında eşi Esen Matraş ile bebek beklediklerini duyurdu",
-      "long_summary": "Fenerbahçe'nin milli futbolcusu İsmail Yüksek, yeni yıl mesajında eşi Esen Matraş ile bebek beklediklerini duyurdu",
-      "long_summary_tr": "Fenerbahçe'nin milli futbolcusu İsmail Yüksek, yeni yıl mesajında eşi Esen Matraş ile bebek beklediklerini duyurdu",
+      "title": "Van'da okullar tatil mi?",
+      "title_tr": "Van'da okullar tatil mi?",
+      "summary": "Van’da yaşayan öğrenciler okulların tatil olup olmadığını merak ediyor. Daha önceden aralık ayında kentte meydana gelen depremler nedeniyle bazı bölgelerde eğitim öğretime ara verilmişti. Peki, Van'da okullar tatil edildi mi? 4 Ocak 2027 Pazartesi Van'da okullar açık mı, hangi ilçelerde eğitime ara verildi?",
+      "summary_tr": "Van’da yaşayan öğrenciler okulların tatil olup olmadığını merak ediyor. Daha önceden aralık ayında kentte meydana gelen depremler nedeniyle bazı bölgelerde eğitim öğretime ara verilmişti. Peki, Van'da okullar tatil edildi mi? 4 Ocak 2027 Pazartesi Van'da okullar açık mı, hangi ilçelerde eğitime ara verildi?",
+      "long_summary": "Van’da yaşayan öğrenciler okulların tatil olup olmadığını merak ediyor. Daha önceden aralık ayında kentte meydana gelen depremler nedeniyle bazı bölgelerde eğitim öğretime ara verilmişti. Peki, Van'da okullar tatil edildi mi? 4 Ocak 2027 Pazartesi Van'da okullar açık mı, hangi ilçelerde eğitime ara verildi?",
+      "long_summary_tr": "Van’da yaşayan öğrenciler okulların tatil olup olmadığını merak ediyor. Daha önceden aralık ayında kentte meydana gelen depremler nedeniyle bazı bölgelerde eğitim öğretime ara verilmişti. Peki, Van'da okullar tatil edildi mi? 4 Ocak 2027 Pazartesi Van'da okullar açık mı, hangi ilçelerde eğitime ara verildi?",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/magazin/foto/ismail-yuksek-baba-oluyor-3939469",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798817593/3939469/jpg/1920x1080",
-      "published_at": "2027-01-01T15:33:28+00:00"
+      "url": "https://www.haberturk.com/bilgi/van-da-okullar-tatil-mi-4-ocak-2027-pazartesi-van-da-okullar-acik-mi-hangi-ilcelerde-egitime-ara-verildi-3939488",
+      "image": "https://im.haberturk.com/l/2027/01/01/ver1798823397/3939488/jpg/1920x1080",
+      "published_at": "2027-01-01T21:33:53+00:00"
     },
     {
       "origin": "turkiye",
@@ -469,43 +425,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Trafik kazasında 5 kişi araçta sıkıştı",
-      "title_tr": "Trafik kazasında 5 kişi araçta sıkıştı",
-      "summary": "İstanbul Arnavutköy'de kontrolden çıkan otomobilin yol kenarındaki otluk alana devrilmesi sonucu meydana gelen kazada 5 kişi yaralandı, sürücünün durumunun ağır olduğu öğrenildi",
-      "summary_tr": "İstanbul Arnavutköy'de kontrolden çıkan otomobilin yol kenarındaki otluk alana devrilmesi sonucu meydana gelen kazada 5 kişi yaralandı, sürücünün durumunun ağır olduğu öğrenildi",
-      "long_summary": "İstanbul Arnavutköy'de kontrolden çıkan otomobilin yol kenarındaki otluk alana devrilmesi sonucu meydana gelen kazada 5 kişi yaralandı, sürücünün durumunun ağır olduğu öğrenildi",
-      "long_summary_tr": "İstanbul Arnavutköy'de kontrolden çıkan otomobilin yol kenarındaki otluk alana devrilmesi sonucu meydana gelen kazada 5 kişi yaralandı, sürücünün durumunun ağır olduğu öğrenildi",
+      "title": "Masterchef yeni bölüm ne zaman?",
+      "title_tr": "Masterchef yeni bölüm ne zaman?",
+      "summary": "TV8 ekranlarında yayınlanan MasterChef Türkiye'nin yeni bölüm tarihi, yarışmanın takipçileri tarafından merak ediliyor. Yılbaşı özel yayınlarının ardından yarışmanın ekran macerasına ne zaman devam edeceğini öğrenmek isteyen izleyiciler, 1 Ocak Cuma günü TV8 yayın akışına yöneldi. Peki Masterchef bu akşam var mı, neden yok, yeni bölüm ne zaman?",
+      "summary_tr": "TV8 ekranlarında yayınlanan MasterChef Türkiye'nin yeni bölüm tarihi, yarışmanın takipçileri tarafından merak ediliyor. Yılbaşı özel yayınlarının ardından yarışmanın ekran macerasına ne zaman devam edeceğini öğrenmek isteyen izleyiciler, 1 Ocak Cuma günü TV8 yayın akışına yöneldi. Peki Masterchef bu akşam var mı, neden yok, yeni bölüm ne zaman?",
+      "long_summary": "TV8 ekranlarında yayınlanan MasterChef Türkiye'nin yeni bölüm tarihi, yarışmanın takipçileri tarafından merak ediliyor. Yılbaşı özel yayınlarının ardından yarışmanın ekran macerasına ne zaman devam edeceğini öğrenmek isteyen izleyiciler, 1 Ocak Cuma günü TV8 yayın akışına yöneldi. Peki Masterchef bu akşam var mı, neden yok, yeni bölüm ne zaman?",
+      "long_summary_tr": "TV8 ekranlarında yayınlanan MasterChef Türkiye'nin yeni bölüm tarihi, yarışmanın takipçileri tarafından merak ediliyor. Yılbaşı özel yayınlarının ardından yarışmanın ekran macerasına ne zaman devam edeceğini öğrenmek isteyen izleyiciler, 1 Ocak Cuma günü TV8 yayın akışına yöneldi. Peki Masterchef bu akşam var mı, neden yok, yeni bölüm ne zaman?",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/arnavutkoy-de-aacta-sikisan-bes-yarali-itfaiye-ekiplerinin-calismasiyla-kurtarildi-3939471",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798817579/3939471/jpg/1920x1080",
-      "published_at": "2027-01-01T15:33:12+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Finans",
-      "category_slug": "finans",
-      "is_local": false,
-      "source": "Bloomberg HT",
-      "title": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
-      "title_tr": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
-      "summary": "Borsa İstanbul günü (1 Ocak 2027 Cuma) yükselişle tamamladı. BIST 100 endeksi, yüzde 2.13 değer kazanarak 11.762.39 puanla günü kapattı. Dolar 51.80 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde 0,21 yükselişle 5.963,96 TL oldu.",
-      "summary_tr": "Borsa İstanbul günü (1 Ocak 2027 Cuma) yükselişle tamamladı. BIST 100 endeksi, yüzde 2.13 değer kazanarak 11.762.39 puanla günü kapattı. Dolar 51.80 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde 0,21 yükselişle 5.963,96 TL oldu.",
-      "long_summary": "Borsa İstanbul günü (1 Ocak 2027 Cuma) yükselişle tamamladı. BIST 100 endeksi, yüzde 2.13 değer kazanarak 11.762.39 puanla günü kapattı. Dolar 51.80 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde 0,21 yükselişle 5.963,96 TL oldu.",
-      "long_summary_tr": "Borsa İstanbul günü (1 Ocak 2027 Cuma) yükselişle tamamladı. BIST 100 endeksi, yüzde 2.13 değer kazanarak 11.762.39 puanla günü kapattı. Dolar 51.80 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde 0,21 yükselişle 5.963,96 TL oldu.",
-      "why_important": [
-        "Finansal piyasalar üzerinde etkili olması"
-      ],
-      "possible_impacts": [
-        "Finansal piyasalarda volatilite artabilir"
-      ],
-      "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426",
-      "image": null,
-      "published_at": "2027-01-01T15:30:17+00:00"
+      "url": "https://www.haberturk.com/bilgi/foto/masterchef-bu-aksam-var-mi-neden-yok-yeni-bolum-ne-zaman-1-ocak-tv8-yayin-akisi-listesi-3939501",
+      "image": "https://im.haberturk.com/l/2027/01/01/ver1798828708/3939501/jpg/1920x1080",
+      "published_at": "2027-01-01T21:33:43+00:00"
     },
     {
       "origin": "turkiye",
@@ -513,21 +447,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Gazze'de İsrail saldırıları: 19 can kaybı",
-      "title_tr": "Gazze'de İsrail saldırıları: 19 can kaybı",
-      "summary": "İsrail'in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda aralarında kadın ve çocukların da bulunduğu 19 Filistinli hayatını kaybetti",
-      "summary_tr": "İsrail'in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda aralarında kadın ve çocukların da bulunduğu 19 Filistinli hayatını kaybetti",
-      "long_summary": "İsrail'in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda aralarında kadın ve çocukların da bulunduğu 19 Filistinli hayatını kaybetti",
-      "long_summary_tr": "İsrail'in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda aralarında kadın ve çocukların da bulunduğu 19 Filistinli hayatını kaybetti",
+      "title": "Masterchef final ne zaman, hangi gün?",
+      "title_tr": "Masterchef final ne zaman, hangi gün?",
+      "summary": "Tv8 ekranlarında yayınlanan Masterchef final için geri sayım başladı. Aylar boyunca birbirinden zorlu etaplarda mutfaktaki yeteneklerini sergileyen MasterChef Türkiye yarışmacıları için şampiyonluk zamanı yaklaşıyor. Yarı final karşılaşmalarının ardından kupanın iki adayı belli oldu. Şimdi tüm gözler, sezonun kazananını belirleyecek büyük finale çevrildi. Peki Masterchef final ne zaman, hangi gün?  Masterchef Türkiye finalistleri kimler oldu?",
+      "summary_tr": "Tv8 ekranlarında yayınlanan Masterchef final için geri sayım başladı. Aylar boyunca birbirinden zorlu etaplarda mutfaktaki yeteneklerini sergileyen MasterChef Türkiye yarışmacıları için şampiyonluk zamanı yaklaşıyor. Yarı final karşılaşmalarının ardından kupanın iki adayı belli oldu. Şimdi tüm gözler, sezonun kazananını belirleyecek büyük finale çevrildi. Peki Masterchef final ne zaman, hangi gün?  Masterchef Türkiye finalistleri kimler oldu?",
+      "long_summary": "Tv8 ekranlarında yayınlanan Masterchef final için geri sayım başladı. Aylar boyunca birbirinden zorlu etaplarda mutfaktaki yeteneklerini sergileyen MasterChef Türkiye yarışmacıları için şampiyonluk zamanı yaklaşıyor. Yarı final karşılaşmalarının ardından kupanın iki adayı belli oldu. Şimdi tüm gözler, sezonun kazananını belirleyecek büyük finale çevrildi. Peki Masterchef final ne zaman, hangi gün?  Masterchef Türkiye finalistleri kimler oldu?",
+      "long_summary_tr": "Tv8 ekranlarında yayınlanan Masterchef final için geri sayım başladı. Aylar boyunca birbirinden zorlu etaplarda mutfaktaki yeteneklerini sergileyen MasterChef Türkiye yarışmacıları için şampiyonluk zamanı yaklaşıyor. Yarı final karşılaşmalarının ardından kupanın iki adayı belli oldu. Şimdi tüm gözler, sezonun kazananını belirleyecek büyük finale çevrildi. Peki Masterchef final ne zaman, hangi gün?  Masterchef Türkiye finalistleri kimler oldu?",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/dunya/gazze-deki-israil-saldirilarinda-19-kisi-oldu-3939468",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798817003/3939468/jpg/1920x1080",
-      "published_at": "2027-01-01T15:29:22+00:00"
+      "url": "https://www.haberturk.com/bilgi/foto/masterchef-final-ne-zaman-hangi-gun-masterchef-turkiye-finalistleri-kimler-oldu-3939516",
+      "image": "https://im.haberturk.com/l/2027/01/01/ver1798835148/3939516/jpg/1920x1080",
+      "published_at": "2027-01-01T21:33:34+00:00"
     },
     {
       "origin": "turkiye",
@@ -535,21 +469,109 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Minibüste 400 kilo et ele geçirildi",
-      "title_tr": "Minibüste 400 kilo et ele geçirildi",
-      "summary": "Amasya'da polis ekipleri uygulama noktasında durdurulan minibüste, mevzuata aykırı ve hijyenik olmayan koşullarda taşındığı belirlenen yaklaşık 400 kilo büyükbaş hayvan eti ele geçirildi. Olayla ilgili sürücü ve araç sahibine toplam 87 bin 390 TL idari para cezası uygulandı",
-      "summary_tr": "Amasya'da polis ekipleri uygulama noktasında durdurulan minibüste, mevzuata aykırı ve hijyenik olmayan koşullarda taşındığı belirlenen yaklaşık 400 kilo büyükbaş hayvan eti ele geçirildi. Olayla ilgili sürücü ve araç sahibine toplam 87 bin 390 TL idari para cezası uygulandı",
-      "long_summary": "Amasya'da polis ekipleri uygulama noktasında durdurulan minibüste, mevzuata aykırı ve hijyenik olmayan koşullarda taşındığı belirlenen yaklaşık 400 kilo büyükbaş hayvan eti ele geçirildi. Olayla ilgili sürücü ve araç sahibine toplam 87 bin 390 TL idari para cezası uygulandı",
-      "long_summary_tr": "Amasya'da polis ekipleri uygulama noktasında durdurulan minibüste, mevzuata aykırı ve hijyenik olmayan koşullarda taşındığı belirlenen yaklaşık 400 kilo büyükbaş hayvan eti ele geçirildi. Olayla ilgili sürücü ve araç sahibine toplam 87 bin 390 TL idari para cezası uygulandı",
+      "title": "G.Saray'da Süper Kupa hazırlığı!",
+      "title_tr": "G.Saray'da Süper Kupa hazırlığı!",
+      "summary": "Galatasaray, Turkcell Süper Kupa yarı finalindeki Konyaspor ile oynayacağı maçın hazırlıklarını bugün Kemerburgaz Metin Oktay Tesisleri’nde yaptığı antrenmanla sürdürdü.",
+      "summary_tr": "Galatasaray, Turkcell Süper Kupa yarı finalindeki Konyaspor ile oynayacağı maçın hazırlıklarını bugün Kemerburgaz Metin Oktay Tesisleri’nde yaptığı antrenmanla sürdürdü.",
+      "long_summary": "Galatasaray, Turkcell Süper Kupa yarı finalindeki Konyaspor ile oynayacağı maçın hazırlıklarını bugün Kemerburgaz Metin Oktay Tesisleri’nde yaptığı antrenmanla sürdürdü.",
+      "long_summary_tr": "Galatasaray, Turkcell Süper Kupa yarı finalindeki Konyaspor ile oynayacağı maçın hazırlıklarını bugün Kemerburgaz Metin Oktay Tesisleri’nde yaptığı antrenmanla sürdürdü.",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/minibuste-uygunsuz-kosullarda-tasinan-400-kilo-et-ele-gecirildi-3939470",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798817200/3939470/jpg/1920x1080",
-      "published_at": "2027-01-01T15:27:43+00:00"
+      "url": "https://www.haberturk.com/spor/galatasaray-turkcell-super-kupa-yari-finalindeki-konyaspor-macina-hazirlaniyor-3939523",
+      "image": "https://im.haberturk.com/l/2027/01/02/ver1798839119/3939523/jpg/1920x1080",
+      "published_at": "2027-01-01T21:32:38+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Resmi Gazete 29 Aralık 2026",
+      "title_tr": "Resmi Gazete 29 Aralık 2026",
+      "summary": "Yılın son günlerinde Resmi Gazete'de yayımlanan yeni düzenlemeler kamuoyunun gündeminde yer alıyor. Sağlıktan hukuka, ekonomiden kamu hizmetlerine kadar birçok alanı ilgilendiren kararlar, 29 Aralık 2026 Salı günü vatandaşların erişimine sunuldu. Peki, bugünkü Resmi Gazete'de hangi kararlar yayımlandı, hangi yönetmelikler değişti?",
+      "summary_tr": "Yılın son günlerinde Resmi Gazete'de yayımlanan yeni düzenlemeler kamuoyunun gündeminde yer alıyor. Sağlıktan hukuka, ekonomiden kamu hizmetlerine kadar birçok alanı ilgilendiren kararlar, 29 Aralık 2026 Salı günü vatandaşların erişimine sunuldu. Peki, bugünkü Resmi Gazete'de hangi kararlar yayımlandı, hangi yönetmelikler değişti?",
+      "long_summary": "Yılın son günlerinde Resmi Gazete'de yayımlanan yeni düzenlemeler kamuoyunun gündeminde yer alıyor. Sağlıktan hukuka, ekonomiden kamu hizmetlerine kadar birçok alanı ilgilendiren kararlar, 29 Aralık 2026 Salı günü vatandaşların erişimine sunuldu. Peki, bugünkü Resmi Gazete'de hangi kararlar yayımlandı, hangi yönetmelikler değişti?",
+      "long_summary_tr": "Yılın son günlerinde Resmi Gazete'de yayımlanan yeni düzenlemeler kamuoyunun gündeminde yer alıyor. Sağlıktan hukuka, ekonomiden kamu hizmetlerine kadar birçok alanı ilgilendiren kararlar, 29 Aralık 2026 Salı günü vatandaşların erişimine sunuldu. Peki, bugünkü Resmi Gazete'de hangi kararlar yayımlandı, hangi yönetmelikler değişti?",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/bilgi/resmi-gazete-29-aralik-2026-bugunku-resmi-gazete-kararlari-nelerdir-3938514",
+      "image": "https://im.haberturk.com/l/2026/12/29/ver1798495322/3938514/jpg/1920x1080",
+      "published_at": "2027-01-01T21:25:01+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "Ticari işlemlerde geç ödeme faizi belirlendi",
+      "title_tr": "Ticari işlemlerde geç ödeme faizi belirlendi",
+      "summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), mal ve hizmet tedarikinde geç ödemelere uygulanacak yıllık temerrüt faiz oranını yüzde 41, alacağın tahsili için talep edilebilecek asgari giderim tutarını ise 2 bin 190 lira olarak belirledi",
+      "summary_tr": "Türkiye Cumhuriyet Merkez Bankası (TCMB), mal ve hizmet tedarikinde geç ödemelere uygulanacak yıllık temerrüt faiz oranını yüzde 41, alacağın tahsili için talep edilebilecek asgari giderim tutarını ise 2 bin 190 lira olarak belirledi",
+      "long_summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), mal ve hizmet tedarikinde geç ödemelere uygulanacak yıllık temerrüt faiz oranını yüzde 41, alacağın tahsili için talep edilebilecek asgari giderim tutarını ise 2 bin 190 lira olarak belirledi",
+      "long_summary_tr": "Türkiye Cumhuriyet Merkez Bankası (TCMB), mal ve hizmet tedarikinde geç ödemelere uygulanacak yıllık temerrüt faiz oranını yüzde 41, alacağın tahsili için talep edilebilecek asgari giderim tutarını ise 2 bin 190 lira olarak belirledi",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizini-belirledi-3939522",
+      "image": "https://im.haberturk.com/l/2027/01/02/ver1798838494/3939522/jpg/1920x1080",
+      "published_at": "2027-01-01T21:21:44+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
+      "title_tr": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
+      "summary": "ABD Başkanı Donald Trump ile İsrail Başbakanı Gadi Eisenkot, telefon görüşmesinde İran konusunu ele aldı. Trump’ın gelecek günlerde İran’a yönelik yeni bir askeri harekat düzenlemeyi değerlendirdiği öne sürülürken, İngiltere güvenlik gerekçesiyle ülkedeki personelini geri çekti.",
+      "summary_tr": "ABD Başkanı Donald Trump ile İsrail Başbakanı Gadi Eisenkot, telefon görüşmesinde İran konusunu ele aldı. Trump’ın gelecek günlerde İran’a yönelik yeni bir askeri harekat düzenlemeyi değerlendirdiği öne sürülürken, İngiltere güvenlik gerekçesiyle ülkedeki personelini geri çekti.",
+      "long_summary": "ABD Başkanı Donald Trump ile İsrail Başbakanı Gadi Eisenkot, telefon görüşmesinde İran konusunu ele aldı. Trump’ın gelecek günlerde İran’a yönelik yeni bir askeri harekat düzenlemeyi değerlendirdiği öne sürülürken, İngiltere güvenlik gerekçesiyle ülkedeki personelini geri çekti.",
+      "long_summary_tr": "ABD Başkanı Donald Trump ile İsrail Başbakanı Gadi Eisenkot, telefon görüşmesinde İran konusunu ele aldı. Trump’ın gelecek günlerde İran’a yönelik yeni bir askeri harekat düzenlemeyi değerlendirdiği öne sürülürken, İngiltere güvenlik gerekçesiyle ülkedeki personelini geri çekti.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/dunya/trump-ve-eisenkot-irani-gorustu-yeni-askeri-harekat-iddiasi-haberi-852887",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/02/yeni-proje-2027-01-02t002052-r6on_cover.jpg",
+      "published_at": "2027-01-01T21:20:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Gündem",
+      "category_slug": "gundem",
+      "is_local": false,
+      "source": "Habertürk",
+      "title": "F.Bahçe'de Trabzonspor maçı mesaisi!",
+      "title_tr": "F.Bahçe'de Trabzonspor maçı mesaisi!",
+      "summary": "Devre arasında çalışmalarını Antalya’da sürdüren Fenerbahçe, Süper Kupa yarı finalinde karşılaşacağı Trabzonspor maçı hazırlıklarını sürdürdü.",
+      "summary_tr": "Devre arasında çalışmalarını Antalya’da sürdüren Fenerbahçe, Süper Kupa yarı finalinde karşılaşacağı Trabzonspor maçı hazırlıklarını sürdürdü.",
+      "long_summary": "Devre arasında çalışmalarını Antalya’da sürdüren Fenerbahçe, Süper Kupa yarı finalinde karşılaşacağı Trabzonspor maçı hazırlıklarını sürdürdü.",
+      "long_summary_tr": "Devre arasında çalışmalarını Antalya’da sürdüren Fenerbahçe, Süper Kupa yarı finalinde karşılaşacağı Trabzonspor maçı hazırlıklarını sürdürdü.",
+      "why_important": [
+        "Resmî kurumları ve politikaları ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Resmî kurumların yeni adımlar atması beklenebilir"
+      ],
+      "url": "https://www.haberturk.com/spor/fenerbahce-trabzonspor-maci-hazirliklarini-surdurdu-3939521",
+      "image": "https://im.haberturk.com/l/2027/01/02/ver1798838270/3939521/jpg/1920x1080",
+      "published_at": "2027-01-01T21:18:50+00:00"
     },
     {
       "origin": "turkiye",
@@ -559,129 +581,19 @@
       "source": "Habertürk",
       "title": "Çekmeköy'de taksi şoförüne silah çekti",
       "title_tr": "Çekmeköy'de taksi şoförüne silah çekti",
-      "summary": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı",
-      "summary_tr": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı",
-      "long_summary": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı",
-      "long_summary_tr": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı",
+      "summary": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı. Adliyeye sevk edilen zanlı çıkarıldığı nöbetçi sulh ceza hakimliğince tutuklandı",
+      "summary_tr": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı. Adliyeye sevk edilen zanlı çıkarıldığı nöbetçi sulh ceza hakimliğince tutuklandı",
+      "long_summary": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı. Adliyeye sevk edilen zanlı çıkarıldığı nöbetçi sulh ceza hakimliğince tutuklandı",
+      "long_summary_tr": "İstanbul'da taksiye kusmasının ardından temizlik ücreti nedeniyle şoförle tartışan 51 yaşındaki şüpheli, silahla tehdit suçlamasıyla gözaltına alındı. Adliyeye sevk edilen zanlı çıkarıldığı nöbetçi sulh ceza hakimliğince tutuklandı",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/temizlik-ucreti-nedeniyle-cikan-tartismada-soforu-tehdit-eden-supheli-yakalandi-3939467",
+      "url": "https://www.haberturk.com/gundem/cekmekoy-de-taksi-soforune-silah-ceken-supheli-tutuklandi-3939467",
       "image": "https://im.haberturk.com/l/2027/01/01/ver1798817024/3939467/jpg/1920x1080",
-      "published_at": "2027-01-01T15:24:19+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Teknoloji",
-      "category_slug": "teknoloji",
-      "is_local": false,
-      "source": "ShiftDelete",
-      "title": "AnTuTu en hızlı telefon listesini yayınlandı - Aralık 2026",
-      "title_tr": "AnTuTu en hızlı telefon listesini yayınlandı - Aralık 2026",
-      "summary": "Honor WIN 2, üst üste üçüncü ay en güçlü Android telefon oldu. Kasımda beşinci olan iQOO 16 ikinciliğe yükselirken Xiaomi 18 Fold dördüncülüğe geriledi.",
-      "summary_tr": "Honor WIN 2, üst üste üçüncü ay en güçlü Android telefon oldu. Kasımda beşinci olan iQOO 16 ikinciliğe yükselirken Xiaomi 18 Fold dördüncülüğe geriledi.",
-      "long_summary": "Honor WIN 2, üst üste üçüncü ay en güçlü Android telefon oldu. Kasımda beşinci olan iQOO 16 ikinciliğe yükselirken Xiaomi 18 Fold dördüncülüğe geriledi.",
-      "long_summary_tr": "Honor WIN 2, üst üste üçüncü ay en güçlü Android telefon oldu. Kasımda beşinci olan iQOO 16 ikinciliğe yükselirken Xiaomi 18 Fold dördüncülüğe geriledi.",
-      "why_important": [
-        "Yeni teknolojik gelişmeler içermesi"
-      ],
-      "possible_impacts": [
-        "Yeni ürün ve hizmetler gündeme gelebilir"
-      ],
-      "url": "https://shiftdelete.net/antutu-aralik-2026-listesi-yayinlandi",
-      "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/honor-win-2-antutu-aralik-2026-kapak.jpg",
-      "published_at": "2027-01-01T15:22:41+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Dünya",
-      "category_slug": "dunya",
-      "is_local": false,
-      "source": "BBC World",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "title_tr": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "summary_tr": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "long_summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "long_summary_tr": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "why_important": [
-        "Uluslararası dengeleri ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Uluslararası ilişkilerde dengeler değişebilir"
-      ],
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
-      "published_at": "2027-01-01T15:21:46+00:00"
-    },
-    {
-      "origin": "yabanci",
-      "category": "Bilim",
-      "category_slug": "bilim",
-      "is_local": false,
-      "source": "Popular Science",
-      "title": "LBJ’s teal presidential toilet is the color of 2027",
-      "title_tr": "LBJ’s teal presidential toilet is the color of 2027",
-      "summary": "The mid-century bathroom fixtures are similar to Aqua Splash, Pantone’s Color of the Year.\nThe post LBJ’s teal presidential toilet is the color of 2027 appeared first on Popular Science.",
-      "summary_tr": "The mid-century bathroom fixtures are similar to Aqua Splash, Pantone’s Color of the Year.\nThe post LBJ’s teal presidential toilet is the color of 2027 appeared first on Popular Science.",
-      "long_summary": "The mid-century bathroom fixtures are similar to Aqua Splash, Pantone’s Color of the Year.\nThe post LBJ’s teal presidential toilet is the color of 2027 appeared first on Popular Science.",
-      "long_summary_tr": "The mid-century bathroom fixtures are similar to Aqua Splash, Pantone’s Color of the Year.\nThe post LBJ’s teal presidential toilet is the color of 2027 appeared first on Popular Science.",
-      "why_important": [
-        "Teknolojik ve akademik gelişmelere katkı sağlaması"
-      ],
-      "possible_impacts": [
-        "Yeni keşifler farklı alanlara yön verebilir"
-      ],
-      "url": "https://www.popsci.com/science/lbj-teal-toilet-pantone-color-year-2027/",
-      "image": "https://www.popsci.com/wp-content/uploads/2026/12/aqua-splash-toilet-lead.png?quality=85",
-      "published_at": "2027-01-01T15:13:00+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "NTV",
-      "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-      "title_tr": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-      "summary": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
-      "summary_tr": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
-      "long_summary": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
-      "long_summary_tr": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303",
-      "image": "https://images.ntv.com.tr/images/AW864402_02-717372-306178.jpg",
-      "published_at": "2027-01-01T15:06:54+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Marmara'da deniz tabanında müsilaj alarmı",
-      "title_tr": "Marmara'da deniz tabanında müsilaj alarmı",
-      "summary": "Tekirdağ Namık Kemal Üniversitesi (NKÜ) Çorlu Mühendislik Fakültesi Dekanı Prof. Dr. Lokman Hakan Tecer, son dönemde deniz yüzeyinde müsilaj görülmemesi nedeniyle konunun gündemden uzaklaştığını ancak bunun tehlikenin sona erdiği anlamına gelmediğini belirterek, Marmara Denizi'nde müsilajın deniz tabanında varlığını sürdürdüğünü, deniz canlılarının yaşam alanlarının bu durumdan etkilendiğini söyledi",
-      "summary_tr": "Tekirdağ Namık Kemal Üniversitesi (NKÜ) Çorlu Mühendislik Fakültesi Dekanı Prof. Dr. Lokman Hakan Tecer, son dönemde deniz yüzeyinde müsilaj görülmemesi nedeniyle konunun gündemden uzaklaştığını ancak bunun tehlikenin sona erdiği anlamına gelmediğini belirterek, Marmara Denizi'nde müsilajın deniz tabanında varlığını sürdürdüğünü, deniz canlılarının yaşam alanlarının bu durumdan etkilendiğini söyledi",
-      "long_summary": "Tekirdağ Namık Kemal Üniversitesi (NKÜ) Çorlu Mühendislik Fakültesi Dekanı Prof. Dr. Lokman Hakan Tecer, son dönemde deniz yüzeyinde müsilaj görülmemesi nedeniyle konunun gündemden uzaklaştığını ancak bunun tehlikenin sona erdiği anlamına gelmediğini belirterek, Marmara Denizi'nde müsilajın deniz tabanında varlığını sürdürdüğünü, deniz canlılarının yaşam alanlarının bu durumdan etkilendiğini söyledi",
-      "long_summary_tr": "Tekirdağ Namık Kemal Üniversitesi (NKÜ) Çorlu Mühendislik Fakültesi Dekanı Prof. Dr. Lokman Hakan Tecer, son dönemde deniz yüzeyinde müsilaj görülmemesi nedeniyle konunun gündemden uzaklaştığını ancak bunun tehlikenin sona erdiği anlamına gelmediğini belirterek, Marmara Denizi'nde müsilajın deniz tabanında varlığını sürdürdüğünü, deniz canlılarının yaşam alanlarının bu durumdan etkilendiğini söyledi",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/marmara-da-deniz-tabaninda-musilaj-alarmi-canlilarin-yasam-alanlarini-tehdit-ediyor-3939464",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798815590/3939464/jpg/1920x1080",
-      "published_at": "2027-01-01T15:04:34+00:00"
+      "published_at": "2027-01-01T21:08:11+00:00"
     },
     {
       "origin": "yabanci",
@@ -689,43 +601,241 @@
       "category_slug": "spor",
       "is_local": false,
       "source": "Sky Sports",
-      "title": "FNF Prediction: A slow burner but Leeds to go marching on?",
-      "title_tr": "FNF Prediction: A slow burner but Leeds to go marching on?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
-      "summary_tr": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
-      "long_summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
-      "long_summary_tr": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League.",
+      "title": "'Oh Roberto!' - Cross STUNS Littler with clutch 137 to win opening set",
+      "title_tr": "'Oh Roberto!' - Cross STUNS Littler with clutch 137 to win opening set",
+      "summary": "Rob Cross hit double tops twice as he won the opening set against Luke Littler thanks to an incredible 137 checkout.",
+      "summary_tr": "Rob Cross hit double tops twice as he won the opening set against Luke Littler thanks to an incredible 137 checkout.",
+      "long_summary": "Rob Cross hit double tops twice as he won the opening set against Luke Littler thanks to an incredible 137 checkout.",
+      "long_summary_tr": "Rob Cross hit double tops twice as he won the opening set against Luke Littler thanks to an incredible 137 checkout.",
       "why_important": [
         "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
         "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.skysports.com/football/news/12040/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508",
-      "published_at": "2027-01-01T15:00:00+00:00"
+      "url": "https://www.skysports.com/watch/video/13629230/world-darts-championship-rob-cross-stuns-luke-littler-with-clutch-137-out-to-win-opening-set",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-darts-littler-cross_7445950.jpg?20270101211735",
+      "published_at": "2027-01-01T21:07:00+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Teknoloji",
-      "category_slug": "teknoloji",
-      "is_local": false,
-      "source": "ShiftDelete",
-      "title": "Meta Muse Charm'ı satın alıp denedik",
-      "title_tr": "Meta Muse Charm'ı satın alıp denedik",
-      "summary": "Meta'nın yapay zeka ajanı Muse için yaptığı Muse Charm'ı ABD'den satın aldık. Kurulumundan e-posta okumaya kadar neler yapabildiğini ve telefonun yerini alıp alamayacağını anlattık.",
-      "summary_tr": "Meta'nın yapay zeka ajanı Muse için yaptığı Muse Charm'ı ABD'den satın aldık. Kurulumundan e-posta okumaya kadar neler yapabildiğini ve telefonun yerini alıp alamayacağını anlattık.",
-      "long_summary": "Meta'nın yapay zeka ajanı Muse için yaptığı Muse Charm'ı ABD'den satın aldık. Kurulumundan e-posta okumaya kadar neler yapabildiğini ve telefonun yerini alıp alamayacağını anlattık.",
-      "long_summary_tr": "Meta'nın yapay zeka ajanı Muse için yaptığı Muse Charm'ı ABD'den satın aldık. Kurulumundan e-posta okumaya kadar neler yapabildiğini ve telefonun yerini alıp alamayacağını anlattık.",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Yalova Haremspor 2027 Yılına Ankara Deplasmanında Merhaba Diyecek",
+      "title_tr": "Yalova Haremspor 2027 Yılına Ankara Deplasmanında Merhaba Diyecek",
+      "summary": "Türkiye Sigorta Türkiye Basketbol Ligi’ne “Şampiyonluk” parolasıyla giren Yalova Haremspor, 2027 Yılına Ankara deplasmanında merhaba diyecek.",
+      "summary_tr": "Türkiye Sigorta Türkiye Basketbol Ligi’ne “Şampiyonluk” parolasıyla giren Yalova Haremspor, 2027 Yılına Ankara deplasmanında merhaba diyecek.",
+      "long_summary": "Türkiye Sigorta Türkiye Basketbol Ligi’ne “Şampiyonluk” parolasıyla giren Yalova Haremspor, 2027 Yılına Ankara deplasmanında merhaba diyecek.",
+      "long_summary_tr": "Türkiye Sigorta Türkiye Basketbol Ligi’ne “Şampiyonluk” parolasıyla giren Yalova Haremspor, 2027 Yılına Ankara deplasmanında merhaba diyecek.",
       "why_important": [
-        "Yeni teknolojik gelişmeler içermesi"
+        "Bölge halkının günlük yaşamını etkilemesi"
       ],
       "possible_impacts": [
-        "Yeni ürün ve hizmetler gündeme gelebilir"
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
       ],
-      "url": "https://shiftdelete.net/meta-muse-charm-inceleme-video",
-      "image": "https://shiftdelete.net/static/img/content/27-01/01/whatsapp-image-2026-12-31-at-174032.jpeg",
-      "published_at": "2027-01-01T15:00:00+00:00"
+      "url": "https://www.yalovagazetesi.com/yalova-haremspor-2027-yilina-ankara-deplasmaninda-merhaba-diyecek",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2027/01/spor/yalova-haremspor-2027ye-ankarada-baslayacak-2.jpeg",
+      "published_at": "2027-01-01T21:06:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Yalova FK’den Kış Transfer Döneminin İlk Transferi",
+      "title_tr": "Yalova FK’den Kış Transfer Döneminin İlk Transferi",
+      "summary": "Nesine 3. Lig 1. Grupta genç bir kadro ile mücadelesini sürdüren Yalova FK, kış transfer döneminin ilk transferini gerçekleştirerek kadrosunu güçlendirdi.",
+      "summary_tr": "Nesine 3. Lig 1. Grupta genç bir kadro ile mücadelesini sürdüren Yalova FK, kış transfer döneminin ilk transferini gerçekleştirerek kadrosunu güçlendirdi.",
+      "long_summary": "Nesine 3. Lig 1. Grupta genç bir kadro ile mücadelesini sürdüren Yalova FK, kış transfer döneminin ilk transferini gerçekleştirerek kadrosunu güçlendirdi.",
+      "long_summary_tr": "Nesine 3. Lig 1. Grupta genç bir kadro ile mücadelesini sürdüren Yalova FK, kış transfer döneminin ilk transferini gerçekleştirerek kadrosunu güçlendirdi.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/yalova-fkden-kis-transfer-doneminin-ilk-transferi",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2027/01/spor/yalova-fk-ilk-transferini-yapti-3.jpeg",
+      "published_at": "2027-01-01T21:05:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Gelişim Liglerinde İlk Devrenin Karnesi Belli Oldu",
+      "title_tr": "Gelişim Liglerinde İlk Devrenin Karnesi Belli Oldu",
+      "summary": "Türkiye Futbol Federasyonu(TFF), 2026-2027 sezonuna dair Gelişim Liglerinde ilk devre rekabet analiz raporu yayınladı.",
+      "summary_tr": "Türkiye Futbol Federasyonu(TFF), 2026-2027 sezonuna dair Gelişim Liglerinde ilk devre rekabet analiz raporu yayınladı.",
+      "long_summary": "Türkiye Futbol Federasyonu(TFF), 2026-2027 sezonuna dair Gelişim Liglerinde ilk devre rekabet analiz raporu yayınladı.",
+      "long_summary_tr": "Türkiye Futbol Federasyonu(TFF), 2026-2027 sezonuna dair Gelişim Liglerinde ilk devre rekabet analiz raporu yayınladı.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/gelisim-liglerinde-ilk-devrenin-karnesi-belli-oldu",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2027/01/spor/gelisim-liglerinde-ilk-devre-rekabet-analizi-raporu-yayinlandi-1.jpeg",
+      "published_at": "2027-01-01T21:04:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Fazlaca’dan geleceğin voleybol yıldızlarına ziyaret",
+      "title_tr": "Fazlaca’dan geleceğin voleybol yıldızlarına ziyaret",
+      "summary": "Altınova Belediye Başkanı Yasemin Fazlaca, Altınova Belediyespor bünyesinde voleybol eğitimi alan minik sporcularla bir araya geldi. Antrenmanı yerinde izleyen Fazlaca, genç sporculara ve antrenör Zehra Çilingir’e başarı dileklerini iletti.",
+      "summary_tr": "Altınova Belediye Başkanı Yasemin Fazlaca, Altınova Belediyespor bünyesinde voleybol eğitimi alan minik sporcularla bir araya geldi. Antrenmanı yerinde izleyen Fazlaca, genç sporculara ve antrenör Zehra Çilingir’e başarı dileklerini iletti.",
+      "long_summary": "Altınova Belediye Başkanı Yasemin Fazlaca, Altınova Belediyespor bünyesinde voleybol eğitimi alan minik sporcularla bir araya geldi. Antrenmanı yerinde izleyen Fazlaca, genç sporculara ve antrenör Zehra Çilingir’e başarı dileklerini iletti.",
+      "long_summary_tr": "Altınova Belediye Başkanı Yasemin Fazlaca, Altınova Belediyespor bünyesinde voleybol eğitimi alan minik sporcularla bir araya geldi. Antrenmanı yerinde izleyen Fazlaca, genç sporculara ve antrenör Zehra Çilingir’e başarı dileklerini iletti.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/fazlacadan-gelecegin-voleybol-yildizlarina-ziyaret",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2027/01/spor/fazlaca-filenin-sultanlariyla-bir-araya-geldi-2.jpg",
+      "published_at": "2027-01-01T21:03:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "4. Hafta 1. Amatörde Nefes Kesen Karşılaşmalara Sahne Olacak",
+      "title_tr": "4. Hafta 1. Amatörde Nefes Kesen Karşılaşmalara Sahne Olacak",
+      "summary": "İlk üç hafta puan kaybetmeyen Akköyspor ve 1877 Üvezpınarspor namağlup unvanlarıyla zirve yarışında çekişmeye ediyor.",
+      "summary_tr": "İlk üç hafta puan kaybetmeyen Akköyspor ve 1877 Üvezpınarspor namağlup unvanlarıyla zirve yarışında çekişmeye ediyor.",
+      "long_summary": "İlk üç hafta puan kaybetmeyen Akköyspor ve 1877 Üvezpınarspor namağlup unvanlarıyla zirve yarışında çekişmeye ediyor.",
+      "long_summary_tr": "İlk üç hafta puan kaybetmeyen Akköyspor ve 1877 Üvezpınarspor namağlup unvanlarıyla zirve yarışında çekişmeye ediyor.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/4-hafta-1-amatorde-nefes-kesen-karsilasmalara-sahne-olacak",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2027/01/spor/1amatorde-4-hafta-nefes-kesecek.JPG",
+      "published_at": "2027-01-01T21:02:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Finans",
+      "category_slug": "finans",
+      "is_local": false,
+      "source": "Bloomberg HT",
+      "title": "Resmi Gazete'de bugün (02.01.2027)",
+      "title_tr": "Resmi Gazete'de bugün (02.01.2027)",
+      "summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+      "summary_tr": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+      "long_summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+      "long_summary_tr": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+      "why_important": [
+        "Finansal piyasalar üzerinde etkili olması"
+      ],
+      "possible_impacts": [
+        "Finansal piyasalarda volatilite artabilir"
+      ],
+      "url": "https://www.bloomberght.com/resmi-gazete-de-bugun-02012027-3799429",
+      "image": "https://geoim.bloomberght.com/l/2027/01/02/ver1798837376/3799429/jpg/1280x720",
+      "published_at": "2027-01-01T21:01:25+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Yalovalılara Sorduk Emekli Maaşı Kaç TL Olmalı?",
+      "title_tr": "Yalovalılara Sorduk Emekli Maaşı Kaç TL Olmalı?",
+      "summary": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "summary_tr": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "long_summary": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "long_summary_tr": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/yalovalilara-sorduk-emekli-maasi-kac-tl-olmali",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2025/03/yalova-gazete-kaldirim-muhabirler-emekli-ikramiye-bayram-ramazan-kurban.jpg",
+      "published_at": "2027-01-01T21:01:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Yalovalılara Sorduk Emekli Maaşı Kaç TL Olmalı?",
+      "title_tr": "Yalovalılara Sorduk Emekli Maaşı Kaç TL Olmalı?",
+      "summary": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "summary_tr": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "long_summary": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "long_summary_tr": "Emeklilerin geçim sıkıntısı gündemdeki yerini korurken, Yalovalılara emekli maaşının ne kadar olması gerektiğini sorduk. Vatandaşların yanıtlarında 50 bin ile 70 bin TL arasında değişen rakamlar öne çıktı.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/video/yalovalilara-sorduk-emekli-maasi-kac-tl-olmali",
+      "image": "https://img.youtube.com/vi/qdfVomj70nM/maxresdefault.jpg",
+      "published_at": "2027-01-01T21:01:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Yalova Gazetesi",
+      "title": "Yalova’da Hafta Sonu Sinema Keyfi Özdilek Cinetime’da 7 Film Vizyonda",
+      "title_tr": "Yalova’da Hafta Sonu Sinema Keyfi Özdilek Cinetime’da 7 Film Vizyonda",
+      "summary": "Hafta sonunu sinemada vakit geçirmek isteyen Yalovalıları Özdilek Cinetime’da 7 farklı film bekliyor. Komediden animasyona, bilim kurgudan korkuya kadar farklı türlerdeki yapımlar, 2 Ocak Cumartesi günü sinemaseverlerle buluşacak.",
+      "summary_tr": "Hafta sonunu sinemada vakit geçirmek isteyen Yalovalıları Özdilek Cinetime’da 7 farklı film bekliyor. Komediden animasyona, bilim kurgudan korkuya kadar farklı türlerdeki yapımlar, 2 Ocak Cumartesi günü sinemaseverlerle buluşacak.",
+      "long_summary": "Hafta sonunu sinemada vakit geçirmek isteyen Yalovalıları Özdilek Cinetime’da 7 farklı film bekliyor. Komediden animasyona, bilim kurgudan korkuya kadar farklı türlerdeki yapımlar, 2 Ocak Cumartesi günü sinemaseverlerle buluşacak.",
+      "long_summary_tr": "Hafta sonunu sinemada vakit geçirmek isteyen Yalovalıları Özdilek Cinetime’da 7 farklı film bekliyor. Komediden animasyona, bilim kurgudan korkuya kadar farklı türlerdeki yapımlar, 2 Ocak Cumartesi günü sinemaseverlerle buluşacak.",
+      "why_important": [
+        "Bölge halkının günlük yaşamını etkilemesi"
+      ],
+      "possible_impacts": [
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
+      ],
+      "url": "https://www.yalovagazetesi.com/yalovada-hafta-sonu-sinema-keyfi-ozdilek-cinetimeda-7-film-vizyonda",
+      "image": "https://yalovagazetesicom.teimg.com/crop/1280x720/yalovagazetesi-com/uploads/2026/11/haber/ust-manset/yalova-sinema-kultur-vizyon-film-seyirci.jpg",
+      "published_at": "2027-01-01T21:00:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Spor",
+      "category_slug": "spor",
+      "is_local": false,
+      "source": "Sky Sports",
+      "title": "World Darts Championship: Littler beats Cross in high-quality quarter-final LIVE!",
+      "title_tr": "World Darts Championship: Littler beats Cross in high-quality quarter-final LIVE!",
+      "summary": "World Darts Championship: Littler beats Cross in high-quality quarter-final LIVE!",
+      "summary_tr": "World Darts Championship: Littler beats Cross in high-quality quarter-final LIVE!",
+      "long_summary": "World Darts Championship: Littler beats Cross in high-quality quarter-final LIVE!",
+      "long_summary_tr": "World Darts Championship: Littler beats Cross in high-quality quarter-final LIVE!",
+      "why_important": [
+        "Sportif rekabet ve sonuçları etkilemesi"
+      ],
+      "possible_impacts": [
+        "Lig sıralamaları ve rekabet dengeleri değişebilir"
+      ],
+      "url": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-luke-littler-darts_7445952.jpg?20270101212502",
+      "published_at": "2027-01-01T21:00:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -733,43 +843,109 @@
       "category_slug": "ekonomi",
       "is_local": false,
       "source": "Dünya Gazetesi",
-      "title": "Kendi işini kurmak isteyenlere 6 fikir: 35 dolarla başladı, bir ayda 119 bin dolar ciro yaptı",
-      "title_tr": "Kendi işini kurmak isteyenlere 6 fikir: 35 dolarla başladı, bir ayda 119 bin dolar ciro yaptı",
-      "summary": "2027 yılında kendi işini kurmak veya ek gelir elde etmek isteyenler için düşük sermayeli iş modelleri öne çıkıyor. ABD&#039;de 35 ila 2 bin dolar arasında değişen başlangıç maliyetleriyle girişimlerini hayata geçiren girişimcilerden bazıları, zaman içerisinde yüz binlerce dolarlık gelir seviyelerine ulaştı. İşte düşük bütçeyle yola çıkan girişimcilerin deneyimlerinden hareketle kurulabilecek 6 iş...",
-      "summary_tr": "2027 yılında kendi işini kurmak veya ek gelir elde etmek isteyenler için düşük sermayeli iş modelleri öne çıkıyor. ABD&#039;de 35 ila 2 bin dolar arasında değişen başlangıç maliyetleriyle girişimlerini hayata geçiren girişimcilerden bazıları, zaman içerisinde yüz binlerce dolarlık gelir seviyelerine ulaştı. İşte düşük bütçeyle yola çıkan girişimcilerin deneyimlerinden hareketle kurulabilecek 6 iş...",
-      "long_summary": "2027 yılında kendi işini kurmak veya ek gelir elde etmek isteyenler için düşük sermayeli iş modelleri öne çıkıyor. ABD&#039;de 35 ila 2 bin dolar arasında değişen başlangıç maliyetleriyle girişimlerini hayata geçiren girişimcilerden bazıları, zaman içerisinde yüz binlerce dolarlık gelir seviyelerine ulaştı. İşte düşük bütçeyle yola çıkan girişimcilerin deneyimlerinden hareketle kurulabilecek 6 iş...",
-      "long_summary_tr": "2027 yılında kendi işini kurmak veya ek gelir elde etmek isteyenler için düşük sermayeli iş modelleri öne çıkıyor. ABD&#039;de 35 ila 2 bin dolar arasında değişen başlangıç maliyetleriyle girişimlerini hayata geçiren girişimcilerden bazıları, zaman içerisinde yüz binlerce dolarlık gelir seviyelerine ulaştı. İşte düşük bütçeyle yola çıkan girişimcilerin deneyimlerinden hareketle kurulabilecek 6 iş...",
+      "title": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
+      "title_tr": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
+      "summary": "Yılbaşı tatilinin cuma gününe denk gelmesiyle 3 gecelik paketlere adeta talep patlaması oldu. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars’a çevirirken, sanatçılı otel programları ve kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks paketlerde fiyat 100 bin lirayı aşarken, yurt dışında ağırlıklı tercih Avrupa turları, Dubai ve Mısır oldu.",
+      "summary_tr": "Yılbaşı tatilinin cuma gününe denk gelmesiyle 3 gecelik paketlere adeta talep patlaması oldu. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars’a çevirirken, sanatçılı otel programları ve kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks paketlerde fiyat 100 bin lirayı aşarken, yurt dışında ağırlıklı tercih Avrupa turları, Dubai ve Mısır oldu.",
+      "long_summary": "Yılbaşı tatilinin cuma gününe denk gelmesiyle 3 gecelik paketlere adeta talep patlaması oldu. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars’a çevirirken, sanatçılı otel programları ve kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks paketlerde fiyat 100 bin lirayı aşarken, yurt dışında ağırlıklı tercih Avrupa turları, Dubai ve Mısır oldu.",
+      "long_summary_tr": "Yılbaşı tatilinin cuma gününe denk gelmesiyle 3 gecelik paketlere adeta talep patlaması oldu. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars’a çevirirken, sanatçılı otel programları ve kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks paketlerde fiyat 100 bin lirayı aşarken, yurt dışında ağırlıklı tercih Avrupa turları, Dubai ve Mısır oldu.",
       "why_important": [
         "Makro ekonomik dengeler açısından önem taşıması"
       ],
       "possible_impacts": [
         "Ekonomik beklentiler yeniden şekillenebilir"
       ],
-      "url": "https://www.dunya.com/ekonomi/kendi-isini-kurmak-isteyenlere-6-fikir-35-dolarla-basladi-bir-ayda-119-bin-dolar-ciro-yapti-haberi-852871",
-      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t180141-j1ej_cover.jpg",
-      "published_at": "2027-01-01T15:00:00+00:00"
+      "url": "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t230521-lv8v_cover.jpg",
+      "published_at": "2027-01-01T21:00:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Türkiye yollarında 150 binden fazla Togg var",
+      "title_tr": "Türkiye yollarında 150 binden fazla Togg var",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 bin 222 Togg üretildiğini açıkladı. Türkiye yollarındaki Togg sayısı 150 bin 52’ye ulaşırken, imalat sanayisine sağlanan finansman desteği 250 milyar lirayı buldu.",
+      "summary_tr": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 bin 222 Togg üretildiğini açıkladı. Türkiye yollarındaki Togg sayısı 150 bin 52’ye ulaşırken, imalat sanayisine sağlanan finansman desteği 250 milyar lirayı buldu.",
+      "long_summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 bin 222 Togg üretildiğini açıkladı. Türkiye yollarındaki Togg sayısı 150 bin 52’ye ulaşırken, imalat sanayisine sağlanan finansman desteği 250 milyar lirayı buldu.",
+      "long_summary_tr": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 bin 222 Togg üretildiğini açıkladı. Türkiye yollarındaki Togg sayısı 150 bin 52’ye ulaşırken, imalat sanayisine sağlanan finansman desteği 250 milyar lirayı buldu.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/sektorler/otomotiv/turkiye-yollarinda-150-binden-fazla-togg-var-haberi-852885",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t233200-a1de_cover.jpg",
+      "published_at": "2027-01-01T21:00:00+00:00"
+    },
+    {
+      "origin": "turkiye",
+      "category": "Ekonomi",
+      "category_slug": "ekonomi",
+      "is_local": false,
+      "source": "Dünya Gazetesi",
+      "title": "Yeni yıl zamlarla geldi: Trafik cezaları, MTV ve köprü ücretleri arttı",
+      "title_tr": "Yeni yıl zamlarla geldi: Trafik cezaları, MTV ve köprü ücretleri arttı",
+      "summary": "Yeni yılda milyonlarca vatandaşı ve işletmeyi ilgilendiren vergi, harç ve istisna tutarları belli oldu. Gelir vergisi dilimleri, kira geliri istisnası, pasaport ve ehliyet harçları, IMEI kayıt ücreti, emlak vergisi değerleri, vergi ve trafik cezaları, köprü ve otoyol geçişleri arttı.",
+      "summary_tr": "Yeni yılda milyonlarca vatandaşı ve işletmeyi ilgilendiren vergi, harç ve istisna tutarları belli oldu. Gelir vergisi dilimleri, kira geliri istisnası, pasaport ve ehliyet harçları, IMEI kayıt ücreti, emlak vergisi değerleri, vergi ve trafik cezaları, köprü ve otoyol geçişleri arttı.",
+      "long_summary": "Yeni yılda milyonlarca vatandaşı ve işletmeyi ilgilendiren vergi, harç ve istisna tutarları belli oldu. Gelir vergisi dilimleri, kira geliri istisnası, pasaport ve ehliyet harçları, IMEI kayıt ücreti, emlak vergisi değerleri, vergi ve trafik cezaları, köprü ve otoyol geçişleri arttı.",
+      "long_summary_tr": "Yeni yılda milyonlarca vatandaşı ve işletmeyi ilgilendiren vergi, harç ve istisna tutarları belli oldu. Gelir vergisi dilimleri, kira geliri istisnası, pasaport ve ehliyet harçları, IMEI kayıt ücreti, emlak vergisi değerleri, vergi ve trafik cezaları, köprü ve otoyol geçişleri arttı.",
+      "why_important": [
+        "Makro ekonomik dengeler açısından önem taşıması"
+      ],
+      "possible_impacts": [
+        "Ekonomik beklentiler yeniden şekillenebilir"
+      ],
+      "url": "https://www.dunya.com/ekonomi/yeni-yil-zamlarla-geldi-trafik-cezalari-mtv-ve-kopru-ucretleri-artti-haberi-852886",
+      "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t235415-q4vp_cover.jpg",
+      "published_at": "2027-01-01T21:00:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Dünya",
+      "category_slug": "dunya",
+      "is_local": false,
+      "source": "BBC World",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "title_tr": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "summary_tr": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "long_summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "long_summary_tr": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "why_important": [
+        "Uluslararası dengeleri ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Uluslararası ilişkilerde dengeler değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+      "published_at": "2027-01-01T20:52:08+00:00"
     },
     {
       "origin": "turkiye",
       "category": "Gündem",
       "category_slug": "gundem",
       "is_local": false,
-      "source": "NTV",
-      "title": "Erkek arkadaşını boğarak öldürdü",
-      "title_tr": "Erkek arkadaşını boğarak öldürdü",
-      "summary": "Adana'da birlikte yaşadığı sevgilisini çıkan kavgada boğan kadın gözaltına alındı.",
-      "summary_tr": "Adana'da birlikte yaşadığı sevgilisini çıkan kavgada boğan kadın gözaltına alındı.",
-      "long_summary": "Adana'da birlikte yaşadığı sevgilisini çıkan kavgada boğan kadın gözaltına alındı.",
-      "long_summary_tr": "Adana'da birlikte yaşadığı sevgilisini çıkan kavgada boğan kadın gözaltına alındı.",
+      "source": "Habertürk",
+      "title": "Sürpriz düet",
+      "title_tr": "Sürpriz düet",
+      "summary": "Ata Demirer, yeni filmi 'Pervaneler' için Selin Geçit ile bir araya gelerek Yaşar'ın unutulmaz şarkısı 'Divane'yi düet olarak seslendirdi",
+      "summary_tr": "Ata Demirer, yeni filmi 'Pervaneler' için Selin Geçit ile bir araya gelerek Yaşar'ın unutulmaz şarkısı 'Divane'yi düet olarak seslendirdi",
+      "long_summary": "Ata Demirer, yeni filmi 'Pervaneler' için Selin Geçit ile bir araya gelerek Yaşar'ın unutulmaz şarkısı 'Divane'yi düet olarak seslendirdi",
+      "long_summary_tr": "Ata Demirer, yeni filmi 'Pervaneler' için Selin Geçit ile bir araya gelerek Yaşar'ın unutulmaz şarkısı 'Divane'yi düet olarak seslendirdi",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.ntv.com.tr/turkiye/erkek-arkadasini-bogarak-oldurdu-1758304",
-      "image": "https://images.ntv.com.tr/images/TARTISTIGI-SEVGILISINI-BOGAN-KADIN-GOZA_1688880_502180-193219.jpg",
-      "published_at": "2027-01-01T14:58:36+00:00"
+      "url": "https://www.haberturk.com/magazin/ata-demirer-ve-selin-gecit-ten-surpriz-duet-3939518",
+      "image": "https://im.haberturk.com/l/2027/01/01/ver1798836298/3939518/jpg/1920x1080",
+      "published_at": "2027-01-01T20:45:20+00:00"
     },
     {
       "origin": "turkiye",
@@ -777,263 +953,109 @@
       "category_slug": "teknoloji",
       "is_local": false,
       "source": "ShiftDelete",
-      "title": "iPhone Air 2 siyah ve beyaz renkte gelebilir",
-      "title_tr": "iPhone Air 2 siyah ve beyaz renkte gelebilir",
-      "summary": "Sızıntı hesabı Sunny'nin paylaştığı fotoğraflarda mat siyah ve gümüş çerçeveli beyaz iki maket yer alıyor. İkisinde de yan yana duran çift kamera dikkat çekiyor.",
-      "summary_tr": "Sızıntı hesabı Sunny'nin paylaştığı fotoğraflarda mat siyah ve gümüş çerçeveli beyaz iki maket yer alıyor. İkisinde de yan yana duran çift kamera dikkat çekiyor.",
-      "long_summary": "Sızıntı hesabı Sunny'nin paylaştığı fotoğraflarda mat siyah ve gümüş çerçeveli beyaz iki maket yer alıyor. İkisinde de yan yana duran çift kamera dikkat çekiyor.",
-      "long_summary_tr": "Sızıntı hesabı Sunny'nin paylaştığı fotoğraflarda mat siyah ve gümüş çerçeveli beyaz iki maket yer alıyor. İkisinde de yan yana duran çift kamera dikkat çekiyor.",
+      "title": "Claude sohbet başlıkları dış şirkete gönderildi",
+      "title_tr": "Claude sohbet başlıkları dış şirkete gönderildi",
+      "summary": "Anthropic'e göre web ve masaüstü uygulamasındaki proje ve artifact başlıkları da paylaşıldı, bazı durumlarda mobil konum bilgisi de gitti. Sohbetlerin tam içeriği ise aktarılmadı.",
+      "summary_tr": "Anthropic'e göre web ve masaüstü uygulamasındaki proje ve artifact başlıkları da paylaşıldı, bazı durumlarda mobil konum bilgisi de gitti. Sohbetlerin tam içeriği ise aktarılmadı.",
+      "long_summary": "Anthropic'e göre web ve masaüstü uygulamasındaki proje ve artifact başlıkları da paylaşıldı, bazı durumlarda mobil konum bilgisi de gitti. Sohbetlerin tam içeriği ise aktarılmadı.",
+      "long_summary_tr": "Anthropic'e göre web ve masaüstü uygulamasındaki proje ve artifact başlıkları da paylaşıldı, bazı durumlarda mobil konum bilgisi de gitti. Sohbetlerin tam içeriği ise aktarılmadı.",
       "why_important": [
         "Yeni teknolojik gelişmeler içermesi"
       ],
       "possible_impacts": [
         "Yeni ürün ve hizmetler gündeme gelebilir"
       ],
-      "url": "https://shiftdelete.net/iphone-air-2-siyah-beyaz-maket",
-      "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/iphone-air-renkler-yandan-0101.jpg",
-      "published_at": "2027-01-01T14:57:26+00:00"
+      "url": "https://shiftdelete.net/claude-sohbet-basliklari-sift",
+      "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/claude-sift-sohbet-basliklari-kapak-0101.jpg",
+      "published_at": "2027-01-01T20:44:09+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Muradiye'de eğitime 5 gün ara verildi",
-      "title_tr": "Muradiye'de eğitime 5 gün ara verildi",
-      "summary": "Van’ın Muradiye ilçesinde 20 ve 21 Aralık tarihlerinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle ilçedeki tüm resmi ve özel eğitim kurumlarında eğitim ve öğretime 4-8 Ocak tarihleri arasında ara verildi",
-      "summary_tr": "Van’ın Muradiye ilçesinde 20 ve 21 Aralık tarihlerinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle ilçedeki tüm resmi ve özel eğitim kurumlarında eğitim ve öğretime 4-8 Ocak tarihleri arasında ara verildi",
-      "long_summary": "Van’ın Muradiye ilçesinde 20 ve 21 Aralık tarihlerinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle ilçedeki tüm resmi ve özel eğitim kurumlarında eğitim ve öğretime 4-8 Ocak tarihleri arasında ara verildi",
-      "long_summary_tr": "Van’ın Muradiye ilçesinde 20 ve 21 Aralık tarihlerinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle ilçedeki tüm resmi ve özel eğitim kurumlarında eğitim ve öğretime 4-8 Ocak tarihleri arasında ara verildi",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Bursa Hakimiyet",
+      "title": "İran’dan ABD’nin olası yeni saldırılarına karşılık verme uyarısı",
+      "title_tr": "İran’dan ABD’nin olası yeni saldırılarına karşılık verme uyarısı",
+      "summary": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerin daha önce kullanılmamış yeni kapasitesiyle karşılık vereceğini belirterek, böyle bir adımın küresel ölçekte bir ekonomik krize yol açabileceği uyarısında bulundu.Rızai, ABD merkezli X şirketinin sosyal medya hesabından yaptığı paylaşımda ABD’nin İran’a yönelik muhtemel yeni saldırısına karşılık vereceklerini belirtti.\n\nRızai paylaşımında, \"Düşman, İran'a yönelik bir saldırı gerçekleştirmesi durumunda, silahlı kuvvetlerin daha önce denemediği yeni bir saldırı gücü ve kapasitesiyle karşı karşıya kalacağını bilmelidir.\" ifadelerini kullandı.\n\nMuhtemel bir yeni saldırının ekonomik sonuçlarına da dikkati çeken Rızai, \"Dünya genelinde eşi görülmemiş bir ekonomik krizin sorumluluğu size (ABD'ye) ait olacaktır.\" değerlendirmesinde bulundu.\n\n- ABD'NİN İRAN’A YÖNELİK YENİ SALDIRI SEÇENEĞİ GÜNDEMDE\n\nABD basınında yer alan haberlere göre, ABD Başkanı Donald Trump İran'a yönelik yeni bir askeri saldırı seçeneğini değerlendiriyor.\n\nAxios'un ABD'li yetkililere dayandırdığı habere göre Trump, 30 Aralık'ta ulusal güvenlik ekibiyle İran'a yönelik olası yeni saldırıları görüştü. Toplantıda, İran'a yönelik deniz ablukasının sürdürülmesi, Hürmüz Boğazı'ndaki gelişmeler ve Tahran yönetiminin ticari gemilere yönelik saldırıları da ele alındı.\n\nABD'li yetkililer, Trump'ın İran'ı yeniden müzakere masasına getirmek amacıyla askeri saldırı seçeneğini değerlendirdiğini ancak henüz nihai kararını vermediğini aktardı.\n\nİsrail basınında ise İsrail ordusunun olası yeni bir savaş ihtimaline karşı alarm seviyesini yükselttiği ve ABD ile koordinasyon içinde İran'a yönelik ortak saldırı planları hazırladığı bildirildi.",
+      "summary_tr": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerin daha önce kullanılmamış yeni kapasitesiyle karşılık vereceğini belirterek, böyle bir adımın küresel ölçekte bir ekonomik krize yol açabileceği uyarısında bulundu.Rızai, ABD merkezli X şirketinin sosyal medya hesabından yaptığı paylaşımda ABD’nin İran’a yönelik muhtemel yeni saldırısına karşılık vereceklerini belirtti.\n\nRızai paylaşımında, \"Düşman, İran'a yönelik bir saldırı gerçekleştirmesi durumunda, silahlı kuvvetlerin daha önce denemediği yeni bir saldırı gücü ve kapasitesiyle karşı karşıya kalacağını bilmelidir.\" ifadelerini kullandı.\n\nMuhtemel bir yeni saldırının ekonomik sonuçlarına da dikkati çeken Rızai, \"Dünya genelinde eşi görülmemiş bir ekonomik krizin sorumluluğu size (ABD'ye) ait olacaktır.\" değerlendirmesinde bulundu.\n\n- ABD'NİN İRAN’A YÖNELİK YENİ SALDIRI SEÇENEĞİ GÜNDEMDE\n\nABD basınında yer alan haberlere göre, ABD Başkanı Donald Trump İran'a yönelik yeni bir askeri saldırı seçeneğini değerlendiriyor.\n\nAxios'un ABD'li yetkililere dayandırdığı habere göre Trump, 30 Aralık'ta ulusal güvenlik ekibiyle İran'a yönelik olası yeni saldırıları görüştü. Toplantıda, İran'a yönelik deniz ablukasının sürdürülmesi, Hürmüz Boğazı'ndaki gelişmeler ve Tahran yönetiminin ticari gemilere yönelik saldırıları da ele alındı.\n\nABD'li yetkililer, Trump'ın İran'ı yeniden müzakere masasına getirmek amacıyla askeri saldırı seçeneğini değerlendirdiğini ancak henüz nihai kararını vermediğini aktardı.\n\nİsrail basınında ise İsrail ordusunun olası yeni bir savaş ihtimaline karşı alarm seviyesini yükselttiği ve ABD ile koordinasyon içinde İran'a yönelik ortak saldırı planları hazırladığı bildirildi.",
+      "long_summary": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerin daha önce kullanılmamış yeni kapasitesiyle karşılık vereceğini belirterek, böyle bir adımın küresel ölçekte bir ekonomik krize yol açabileceği uyarısında bulundu.Rızai, ABD merkezli X şirketinin sosyal medya hesabından yaptığı paylaşımda ABD’nin İran’a yönelik muhtemel yeni saldırısına karşılık vereceklerini belirtti.\n\nRızai paylaşımında, \"Düşman, İran'a yönelik bir",
+      "long_summary_tr": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerin daha önce kullanılmamış yeni kapasitesiyle karşılık vereceğini belirterek, böyle bir adımın küresel ölçekte bir ekonomik krize yol açabileceği uyarısında bulundu.Rızai, ABD merkezli X şirketinin sosyal medya hesabından yaptığı paylaşımda ABD’nin İran’a yönelik muhtemel yeni saldırısına karşılık vereceklerini belirtti.\n\nRızai paylaşımında, \"Düşman, İran'a yönelik bir",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Bölge halkının günlük yaşamını etkilemesi"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/muradiye-de-egitime-5-gun-ara-verildi-3939463",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798815305/3939463/jpg/1920x1080",
-      "published_at": "2027-01-01T14:55:13+00:00"
+      "url": "https://www.bursahakimiyet.com.tr/dunya/iran-dan-abd-nin-olasi-yeni-saldirilarina-karsilik-verme-uyarisi-1787657",
+      "image": "https://www.bursahakimiyet.com.tr/static/2027/01/01/iran-dan-abd-nin-olasi-yeni-saldirilarina-karsilik-verme-uyarisi-1798836882-77_large.webp",
+      "published_at": "2027-01-01T20:41:00+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Dünya",
+      "category_slug": "dunya",
+      "is_local": false,
+      "source": "BBC World",
+      "title": "Truck explosion in New York City injures eight people",
+      "title_tr": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "summary_tr": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "long_summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "long_summary_tr": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "why_important": [
+        "Uluslararası dengeleri ilgilendirmesi"
+      ],
+      "possible_impacts": [
+        "Uluslararası ilişkilerde dengeler değişebilir"
+      ],
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+      "published_at": "2027-01-01T20:38:39+00:00"
+    },
+    {
+      "origin": "yabanci",
+      "category": "Bilim",
+      "category_slug": "bilim",
+      "is_local": false,
+      "source": "Popular Science",
+      "title": "Target’s BOGO 50% OFF board game deal is a great way to spend less time on your phone this year",
+      "title_tr": "Target’s BOGO 50% OFF board game deal is a great way to spend less time on your phone this year",
+      "summary": "There are dozens of popular board games on sale at Target, including simple, family friendly titles to more complex, adult-oriented options.\nThe post Target’s BOGO 50% OFF board game deal is a great way to spend less time on your phone this year appeared first on Popular Science.",
+      "summary_tr": "There are dozens of popular board games on sale at Target, including simple, family friendly titles to more complex, adult-oriented options.\nThe post Target’s BOGO 50% OFF board game deal is a great way to spend less time on your phone this year appeared first on Popular Science.",
+      "long_summary": "There are dozens of popular board games on sale at Target, including simple, family friendly titles to more complex, adult-oriented options.\nThe post Target’s BOGO 50% OFF board game deal is a great way to spend less time on your phone this year appeared first on Popular Science.",
+      "long_summary_tr": "There are dozens of popular board games on sale at Target, including simple, family friendly titles to more complex, adult-oriented options.\nThe post Target’s BOGO 50% OFF board game deal is a great way to spend less time on your phone this year appeared first on Popular Science.",
+      "why_important": [
+        "Teknolojik ve akademik gelişmelere katkı sağlaması"
+      ],
+      "possible_impacts": [
+        "Yeni keşifler farklı alanlara yön verebilir"
+      ],
+      "url": "https://www.popsci.com/gear/target-board-game-deals-2027/",
+      "image": "https://www.popsci.com/wp-content/uploads/2027/01/Stonemaier-Wingspan-game-header.jpg?quality=85",
+      "published_at": "2027-01-01T20:38:36+00:00"
     },
     {
       "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Dini nikahlı kocasını uyurken boğduğu ileri sürüldü!",
-      "title_tr": "Dini nikahlı kocasını uyurken boğduğu ileri sürüldü!",
-      "summary": "Adana'da meydana gelen korkunç olayda, dini nikahlı kocasını boğduğu iddia edilen Şeyma V. gözaltına alındı",
-      "summary_tr": "Adana'da meydana gelen korkunç olayda, dini nikahlı kocasını boğduğu iddia edilen Şeyma V. gözaltına alındı",
-      "long_summary": "Adana'da meydana gelen korkunç olayda, dini nikahlı kocasını boğduğu iddia edilen Şeyma V. gözaltına alındı",
-      "long_summary_tr": "Adana'da meydana gelen korkunç olayda, dini nikahlı kocasını boğduğu iddia edilen Şeyma V. gözaltına alındı",
+      "category": "Yerel",
+      "category_slug": "yerel",
+      "is_local": true,
+      "source": "Bursa Hakimiyet",
+      "title": "Anadolu Otoyolu'nda tahıl silobası ile tırın çarpıştığı kazada 2 kişi ağır yaralandı",
+      "title_tr": "Anadolu Otoyolu'nda tahıl silobası ile tırın çarpıştığı kazada 2 kişi ağır yaralandı",
+      "summary": "Anadolu Otoyolu'nun Düzce kesiminde tahıl yüklü iki tırın çarpışması sonucu 2 kişi ağır yaralandı.Ş.A. idaresindeki 78 ABU 048 plakalı tahıl yüklü silobas tırı, otoyolun İstanbul istikametindeki Gümüşova rampaları Yongalık mevkisinde önünde seyreden B.S. yönetimindeki 52 AFE 035 plakalı buğday yüklü tırla çarpıştı.\n\nKazada, silobas tırının sürücü kabini motor bölümünden ayrılarak yola devrildi ve sürüklendi.\n\nİhbar üzerine kaza yerine gelen jandarma, sağlık ve itfaiye ekiplerince yola savrulan sürücü kabininden yaralı olarak çıkarılan tır sürücüsü ile henüz kimliği belirlenemeyen 1 kişi, Düzce Atatürk Devlet Hastanesi ve Sakarya Hendek Devlet Hastanesi'ne kaldırıldı.\n\nYaralıların sağlık durumlarının ciddiyetini koruduğu öğrenildi. Kazada, silobas tırından koparak yaklaşık 25 metre sürüklenen sürücü kabini ve yola dökülen tahıllar nedeniyle ulaşım yaklaşık 1 saat tek şeritten sağlandı.\n\nKazaya karışan diğer tır sürücüsü ifadesi alınmak üzere jandarma karakoluna götürüldü.",
+      "summary_tr": "Anadolu Otoyolu'nun Düzce kesiminde tahıl yüklü iki tırın çarpışması sonucu 2 kişi ağır yaralandı.Ş.A. idaresindeki 78 ABU 048 plakalı tahıl yüklü silobas tırı, otoyolun İstanbul istikametindeki Gümüşova rampaları Yongalık mevkisinde önünde seyreden B.S. yönetimindeki 52 AFE 035 plakalı buğday yüklü tırla çarpıştı.\n\nKazada, silobas tırının sürücü kabini motor bölümünden ayrılarak yola devrildi ve sürüklendi.\n\nİhbar üzerine kaza yerine gelen jandarma, sağlık ve itfaiye ekiplerince yola savrulan sürücü kabininden yaralı olarak çıkarılan tır sürücüsü ile henüz kimliği belirlenemeyen 1 kişi, Düzce Atatürk Devlet Hastanesi ve Sakarya Hendek Devlet Hastanesi'ne kaldırıldı.\n\nYaralıların sağlık durumlarının ciddiyetini koruduğu öğrenildi. Kazada, silobas tırından koparak yaklaşık 25 metre sürüklenen sürücü kabini ve yola dökülen tahıllar nedeniyle ulaşım yaklaşık 1 saat tek şeritten sağlandı.\n\nKazaya karışan diğer tır sürücüsü ifadesi alınmak üzere jandarma karakoluna götürüldü.",
+      "long_summary": "Anadolu Otoyolu'nun Düzce kesiminde tahıl yüklü iki tırın çarpışması sonucu 2 kişi ağır yaralandı.Ş.A. idaresindeki 78 ABU 048 plakalı tahıl yüklü silobas tırı, otoyolun İstanbul istikametindeki Gümüşova rampaları Yongalık mevkisinde önünde seyreden B.S. yönetimindeki 52 AFE 035 plakalı buğday yüklü tırla çarpıştı.\n\nKazada, silobas tırının sürücü kabini motor bölümünden ayrılarak yola devrildi ve sürüklendi.\n\nİhbar üzerine kaza yerine gelen jandarma, sağlık ve itfaiye ekiplerince yola savrulan",
+      "long_summary_tr": "Anadolu Otoyolu'nun Düzce kesiminde tahıl yüklü iki tırın çarpışması sonucu 2 kişi ağır yaralandı.Ş.A. idaresindeki 78 ABU 048 plakalı tahıl yüklü silobas tırı, otoyolun İstanbul istikametindeki Gümüşova rampaları Yongalık mevkisinde önünde seyreden B.S. yönetimindeki 52 AFE 035 plakalı buğday yüklü tırla çarpıştı.\n\nKazada, silobas tırının sürücü kabini motor bölümünden ayrılarak yola devrildi ve sürüklendi.\n\nİhbar üzerine kaza yerine gelen jandarma, sağlık ve itfaiye ekiplerince yola savrulan",
       "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
+        "Bölge halkının günlük yaşamını etkilemesi"
       ],
       "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
+        "Yerel yönetimlerde karar süreçleri etkilenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/yakinlarini-arayip-soyledi-dini-nikahli-kocasini-uyurken-bogdugu-ileri-suruldu-3939462",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798814877/3939462/jpg/1920x1080",
-      "published_at": "2027-01-01T14:48:42+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Songül Karlı ile 'Gelin Evi' başlıyor",
-      "title_tr": "Songül Karlı ile 'Gelin Evi' başlıyor",
-      "summary": "SHOW TV’nin fenomen yarışma programı 'Gelin Evi' Pazartesi gününden itibaren ekranların sevilen yüzü ve sesi Songül Karlı'nın sunumuyla sizlerle buluşuyor",
-      "summary_tr": "SHOW TV’nin fenomen yarışma programı 'Gelin Evi' Pazartesi gününden itibaren ekranların sevilen yüzü ve sesi Songül Karlı'nın sunumuyla sizlerle buluşuyor",
-      "long_summary": "SHOW TV’nin fenomen yarışma programı 'Gelin Evi' Pazartesi gününden itibaren ekranların sevilen yüzü ve sesi Songül Karlı'nın sunumuyla sizlerle buluşuyor",
-      "long_summary_tr": "SHOW TV’nin fenomen yarışma programı 'Gelin Evi' Pazartesi gününden itibaren ekranların sevilen yüzü ve sesi Songül Karlı'nın sunumuyla sizlerle buluşuyor",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/magazin/gelin-evi-songul-karli-ile-2027-ye-merhaba-diyor-3939439",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798807908/3939439/jpg/1920x1080",
-      "published_at": "2027-01-01T14:44:09+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Barcelona'da Paolo Galbiati dönemi!",
-      "title_tr": "Barcelona'da Paolo Galbiati dönemi!",
-      "summary": "Barcelona Erkek Basketbol Takımı, başantrenörlük görevine Paolo Galbiati'yi getirdi.",
-      "summary_tr": "Barcelona Erkek Basketbol Takımı, başantrenörlük görevine Paolo Galbiati'yi getirdi.",
-      "long_summary": "Barcelona Erkek Basketbol Takımı, başantrenörlük görevine Paolo Galbiati'yi getirdi.",
-      "long_summary_tr": "Barcelona Erkek Basketbol Takımı, başantrenörlük görevine Paolo Galbiati'yi getirdi.",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/spor/barcelona-da-basantrenorluge-paolo-galbiati-getirildi-3939461",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798814564/3939461/jpg/1920x1080",
-      "published_at": "2027-01-01T14:43:19+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "İzmir'de parmak maymunu ele geçirildi",
-      "title_tr": "İzmir'de parmak maymunu ele geçirildi",
-      "summary": "İzmir'in Bornova ilçesinde düzenlenen operasyonda, nesli tehlike altında olan türlerin uluslararası ticaretini düzenleyen sözleşme kapsamında koruma altında bulunan parmak maymunu ele geçirildi",
-      "summary_tr": "İzmir'in Bornova ilçesinde düzenlenen operasyonda, nesli tehlike altında olan türlerin uluslararası ticaretini düzenleyen sözleşme kapsamında koruma altında bulunan parmak maymunu ele geçirildi",
-      "long_summary": "İzmir'in Bornova ilçesinde düzenlenen operasyonda, nesli tehlike altında olan türlerin uluslararası ticaretini düzenleyen sözleşme kapsamında koruma altında bulunan parmak maymunu ele geçirildi",
-      "long_summary_tr": "İzmir'in Bornova ilçesinde düzenlenen operasyonda, nesli tehlike altında olan türlerin uluslararası ticaretini düzenleyen sözleşme kapsamında koruma altında bulunan parmak maymunu ele geçirildi",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/izmir-de-kacakcilik-operasyonunda-parmak-maymunu-ele-gecirildi-3939460",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798814511/3939460/jpg/1920x1080",
-      "published_at": "2027-01-01T14:42:33+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Marketten restorana gıdada yeni kurallar",
-      "title_tr": "Marketten restorana gıdada yeni kurallar",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, market rafındaki ürünlerden restoran menülerine kadar birçok gıdaya yeni standartlar getirildiğini söyledi. Yumaklı'ya göre 2027, bu düzenlemelerle güvenilir gıda için bir dönüm noktası olacak",
-      "summary_tr": "Tarım ve Orman Bakanı İbrahim Yumaklı, market rafındaki ürünlerden restoran menülerine kadar birçok gıdaya yeni standartlar getirildiğini söyledi. Yumaklı'ya göre 2027, bu düzenlemelerle güvenilir gıda için bir dönüm noktası olacak",
-      "long_summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, market rafındaki ürünlerden restoran menülerine kadar birçok gıdaya yeni standartlar getirildiğini söyledi. Yumaklı'ya göre 2027, bu düzenlemelerle güvenilir gıda için bir dönüm noktası olacak",
-      "long_summary_tr": "Tarım ve Orman Bakanı İbrahim Yumaklı, market rafındaki ürünlerden restoran menülerine kadar birçok gıdaya yeni standartlar getirildiğini söyledi. Yumaklı'ya göre 2027, bu düzenlemelerle güvenilir gıda için bir dönüm noktası olacak",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/ekonomi/gida-etiketlerinde-tadinda-donemi-bitti-3939456",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798814400/3939456/jpg/1920x1080",
-      "published_at": "2027-01-01T14:41:48+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Bu kez \"gelin arabası\" oldu",
-      "title_tr": "Bu kez \"gelin arabası\" oldu",
-      "summary": "Muğla Büyükşehir Belediyesi, Engelli Nakil Hizmeti ile bu kez bir çiftin nikâh heyecanına ortak oldu. Yatağan’da yaşayan engelli birey Umut Savran ve müstakbel eşi Mavlıanova Hamide gelin arabası olarak süslenen engelli nakil aracıyla nikâh salonuna ulaştırıldı.",
-      "summary_tr": "Muğla Büyükşehir Belediyesi, Engelli Nakil Hizmeti ile bu kez bir çiftin nikâh heyecanına ortak oldu. Yatağan’da yaşayan engelli birey Umut Savran ve müstakbel eşi Mavlıanova Hamide gelin arabası olarak süslenen engelli nakil aracıyla nikâh salonuna ulaştırıldı.",
-      "long_summary": "Muğla Büyükşehir Belediyesi, Engelli Nakil Hizmeti ile bu kez bir çiftin nikâh heyecanına ortak oldu. Yatağan’da yaşayan engelli birey Umut Savran ve müstakbel eşi Mavlıanova Hamide gelin arabası olarak süslenen engelli nakil aracıyla nikâh salonuna ulaştırıldı.",
-      "long_summary_tr": "Muğla Büyükşehir Belediyesi, Engelli Nakil Hizmeti ile bu kez bir çiftin nikâh heyecanına ortak oldu. Yatağan’da yaşayan engelli birey Umut Savran ve müstakbel eşi Mavlıanova Hamide gelin arabası olarak süslenen engelli nakil aracıyla nikâh salonuna ulaştırıldı.",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/mugla-buyuksehir-in-engelli-nakil-araci-bu-kez-gelin-arabasi-oldu-3939459",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798814210/3939459/jpg/1920x1080",
-      "published_at": "2027-01-01T14:37:28+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Postacı kılığında milyonluk senet tuzağı iddiası",
-      "title_tr": "Postacı kılığında milyonluk senet tuzağı iddiası",
-      "summary": "İddiaya göre yaşlıları hedef aldılar, SGK evrakı teslim etme bahanesiyle altta sakladıkları senetleri imzalattılar... Kocaeli ve İstanbul'da milyonlarca liralık borçla karşı karşıya kalan aileler, yetkililerden yardım istedi",
-      "summary_tr": "İddiaya göre yaşlıları hedef aldılar, SGK evrakı teslim etme bahanesiyle altta sakladıkları senetleri imzalattılar... Kocaeli ve İstanbul'da milyonlarca liralık borçla karşı karşıya kalan aileler, yetkililerden yardım istedi",
-      "long_summary": "İddiaya göre yaşlıları hedef aldılar, SGK evrakı teslim etme bahanesiyle altta sakladıkları senetleri imzalattılar... Kocaeli ve İstanbul'da milyonlarca liralık borçla karşı karşıya kalan aileler, yetkililerden yardım istedi",
-      "long_summary_tr": "İddiaya göre yaşlıları hedef aldılar, SGK evrakı teslim etme bahanesiyle altta sakladıkları senetleri imzalattılar... Kocaeli ve İstanbul'da milyonlarca liralık borçla karşı karşıya kalan aileler, yetkililerden yardım istedi",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/postaci-kiliginda-milyonluk-senet-tuzagi-iddiasi-3939458",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798814099/3939458/jpg/1920x1080",
-      "published_at": "2027-01-01T14:35:25+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "NTV",
-      "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-      "title_tr": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-      "summary": "İstanbul'da yeni yılın ilk saatlerinde yasadışı silah imalatı ve ticaretine yönelik operasyonda, Tuzla'da gizli atölye deşifre edildi. 103 tabanca ele geçirildi 2 şüpheli gözaltına alındı.",
-      "summary_tr": "İstanbul'da yeni yılın ilk saatlerinde yasadışı silah imalatı ve ticaretine yönelik operasyonda, Tuzla'da gizli atölye deşifre edildi. 103 tabanca ele geçirildi 2 şüpheli gözaltına alındı.",
-      "long_summary": "İstanbul'da yeni yılın ilk saatlerinde yasadışı silah imalatı ve ticaretine yönelik operasyonda, Tuzla'da gizli atölye deşifre edildi. 103 tabanca ele geçirildi 2 şüpheli gözaltına alındı.",
-      "long_summary_tr": "İstanbul'da yeni yılın ilk saatlerinde yasadışı silah imalatı ve ticaretine yönelik operasyonda, Tuzla'da gizli atölye deşifre edildi. 103 tabanca ele geçirildi 2 şüpheli gözaltına alındı.",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.ntv.com.tr/turkiye/istanbulda-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-1758300",
-      "image": "https://images.ntv.com.tr/images/AW867121_01-896151.jpg",
-      "published_at": "2027-01-01T14:33:46+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Teknoloji",
-      "category_slug": "teknoloji",
-      "is_local": false,
-      "source": "ShiftDelete",
-      "title": "Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
-      "title_tr": "Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
-      "summary": "Beyaz Ultra ve siyah Pro maketleri, iPhone 18 Pro Max'in yanında Samsung'un yeni tasarım yönünü gösteriyor. Tek tek kamera halkalarının yerini arka yüzü boydan boya kaplayan bir ada alıyor.",
-      "summary_tr": "Beyaz Ultra ve siyah Pro maketleri, iPhone 18 Pro Max'in yanında Samsung'un yeni tasarım yönünü gösteriyor. Tek tek kamera halkalarının yerini arka yüzü boydan boya kaplayan bir ada alıyor.",
-      "long_summary": "Beyaz Ultra ve siyah Pro maketleri, iPhone 18 Pro Max'in yanında Samsung'un yeni tasarım yönünü gösteriyor. Tek tek kamera halkalarının yerini arka yüzü boydan boya kaplayan bir ada alıyor.",
-      "long_summary_tr": "Beyaz Ultra ve siyah Pro maketleri, iPhone 18 Pro Max'in yanında Samsung'un yeni tasarım yönünü gösteriyor. Tek tek kamera halkalarının yerini arka yüzü boydan boya kaplayan bir ada alıyor.",
-      "why_important": [
-        "Yeni teknolojik gelişmeler içermesi"
-      ],
-      "possible_impacts": [
-        "Yeni ürün ve hizmetler gündeme gelebilir"
-      ],
-      "url": "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen",
-      "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/galaxy-s26-ultra-kamera-halkalari-yakin-0101.jpg",
-      "published_at": "2027-01-01T14:31:41+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Teknoloji",
-      "category_slug": "teknoloji",
-      "is_local": false,
-      "source": "ShiftDelete",
-      "title": "Google AI Modu nedir, nasıl açılır, ücretsiz mi?",
-      "title_tr": "Google AI Modu nedir, nasıl açılır, ücretsiz mi?",
-      "summary": "Google'ın yapay zekalı arama deneyimi Türkçe kullanılabiliyor. AI Modu'nu açmanın yolları, ücretli modeller ve geçmişi silme adımları bu rehberde.",
-      "summary_tr": "Google'ın yapay zekalı arama deneyimi Türkçe kullanılabiliyor. AI Modu'nu açmanın yolları, ücretli modeller ve geçmişi silme adımları bu rehberde.",
-      "long_summary": "Google'ın yapay zekalı arama deneyimi Türkçe kullanılabiliyor. AI Modu'nu açmanın yolları, ücretli modeller ve geçmişi silme adımları bu rehberde.",
-      "long_summary_tr": "Google'ın yapay zekalı arama deneyimi Türkçe kullanılabiliyor. AI Modu'nu açmanın yolları, ücretli modeller ve geçmişi silme adımları bu rehberde.",
-      "why_important": [
-        "Yeni teknolojik gelişmeler içermesi"
-      ],
-      "possible_impacts": [
-        "Yeni ürün ve hizmetler gündeme gelebilir"
-      ],
-      "url": "https://shiftdelete.net/google-ai-modu-nedir-nasil-kullanilir",
-      "image": "https://ares.shiftdelete.net/2025/07/Google-AI.webp",
-      "published_at": "2027-01-01T14:29:52+00:00"
+      "url": "https://www.bursahakimiyet.com.tr/gundem/anadolu-otoyolu-nda-tahil-silobasi-ile-tirin-carpistigi-kazada-2-kisi-agir-yaralandi-1787654",
+      "image": "https://www.bursahakimiyet.com.tr/static/2027/01/01/anadolu-otoyolu-nda-tahil-silobasi-ile-tirin-carpistigi-kazada-2-kisi-agir-yaralandi-1798836667-783_large.webp",
+      "published_at": "2027-01-01T20:33:00+00:00"
     },
     {
       "origin": "yabanci",
@@ -1041,21 +1063,21 @@
       "category_slug": "spor",
       "is_local": false,
       "source": "Sky Sports",
-      "title": "'It's all kicking off!' Millwall and Wolves in FIERY clash after final whistle",
-      "title_tr": "'It's all kicking off!' Millwall and Wolves in FIERY clash after final whistle",
-      "summary": "Wolves and Millwall players get into an altercation after their Championship match.",
-      "summary_tr": "Wolves and Millwall players get into an altercation after their Championship match.",
-      "long_summary": "Wolves and Millwall players get into an altercation after their Championship match.",
-      "long_summary_tr": "Wolves and Millwall players get into an altercation after their Championship match.",
+      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "title_tr": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "summary": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "summary_tr": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "long_summary": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "long_summary_tr": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
       "why_important": [
         "Sportif rekabet ve sonuçları etkilemesi"
       ],
       "possible_impacts": [
         "Lig sıralamaları ve rekabet dengeleri değişebilir"
       ],
-      "url": "https://www.skysports.com/watch/video/13629089/wolves-pile-in-on-millwall-post-2-0-victory-its-all-kicking-off",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-millwall_7445646.jpg?20270101143335",
-      "published_at": "2027-01-01T14:29:00+00:00"
+      "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+      "image": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809",
+      "published_at": "2027-01-01T20:33:00+00:00"
     },
     {
       "origin": "turkiye",
@@ -1063,43 +1085,21 @@
       "category_slug": "gundem",
       "is_local": false,
       "source": "Habertürk",
-      "title": "Bozcaada feribot seferleri iptal edildi",
-      "title_tr": "Bozcaada feribot seferleri iptal edildi",
-      "summary": "Çanakkale’nin Bozcaada ilçesine yarın yapılması planlanan bazı feribot seferleri, olumsuz hava şartları nedeniyle iptal edildi",
-      "summary_tr": "Çanakkale’nin Bozcaada ilçesine yarın yapılması planlanan bazı feribot seferleri, olumsuz hava şartları nedeniyle iptal edildi",
-      "long_summary": "Çanakkale’nin Bozcaada ilçesine yarın yapılması planlanan bazı feribot seferleri, olumsuz hava şartları nedeniyle iptal edildi",
-      "long_summary_tr": "Çanakkale’nin Bozcaada ilçesine yarın yapılması planlanan bazı feribot seferleri, olumsuz hava şartları nedeniyle iptal edildi",
+      "title": "Kıbrıs Rum basını: İsrail sessizce işgal ediyor",
+      "title_tr": "Kıbrıs Rum basını: İsrail sessizce işgal ediyor",
+      "summary": "Güney Kıbrıs Rum Yönetimi'nde (GKRY) yayımlanan CyprusMail gazetesi, İsrail'in savunmadan mülke, siyasetten ekonomiye uzanan etkisinin Güney Kıbrıs'ta 2026 yılında katlanarak arttığını ortaya koyan analizinde, durumu \"sessiz işgal\" olarak nitelendirdi.",
+      "summary_tr": "Güney Kıbrıs Rum Yönetimi'nde (GKRY) yayımlanan CyprusMail gazetesi, İsrail'in savunmadan mülke, siyasetten ekonomiye uzanan etkisinin Güney Kıbrıs'ta 2026 yılında katlanarak arttığını ortaya koyan analizinde, durumu \"sessiz işgal\" olarak nitelendirdi.",
+      "long_summary": "Güney Kıbrıs Rum Yönetimi'nde (GKRY) yayımlanan CyprusMail gazetesi, İsrail'in savunmadan mülke, siyasetten ekonomiye uzanan etkisinin Güney Kıbrıs'ta 2026 yılında katlanarak arttığını ortaya koyan analizinde, durumu \"sessiz işgal\" olarak nitelendirdi.",
+      "long_summary_tr": "Güney Kıbrıs Rum Yönetimi'nde (GKRY) yayımlanan CyprusMail gazetesi, İsrail'in savunmadan mülke, siyasetten ekonomiye uzanan etkisinin Güney Kıbrıs'ta 2026 yılında katlanarak arttığını ortaya koyan analizinde, durumu \"sessiz işgal\" olarak nitelendirdi.",
       "why_important": [
         "Resmî kurumları ve politikaları ilgilendirmesi"
       ],
       "possible_impacts": [
         "Resmî kurumların yeni adımlar atması beklenebilir"
       ],
-      "url": "https://www.haberturk.com/gundem/bozcaada-feribot-seferlerine-firtina-engeli-3939457",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798813658/3939457/jpg/1920x1080",
-      "published_at": "2027-01-01T14:27:45+00:00"
-    },
-    {
-      "origin": "turkiye",
-      "category": "Gündem",
-      "category_slug": "gundem",
-      "is_local": false,
-      "source": "Habertürk",
-      "title": "Yeni yıla balık tutarak girdiler",
-      "title_tr": "Yeni yıla balık tutarak girdiler",
-      "summary": "Zonguldak’ta 50 yıldır balıkçılık yapan 60 yaşındaki Şükrü Sedef ve arkadaşları, yılbaşı gecesini denizde geçirerek 2027’nin ilk avına çıktı. Balıkçıların ağlarına 300 kilo sarıkanat, 50 kilo mezgitin yanı sıra barbun, istavrit ve lüfer takıldı",
-      "summary_tr": "Zonguldak’ta 50 yıldır balıkçılık yapan 60 yaşındaki Şükrü Sedef ve arkadaşları, yılbaşı gecesini denizde geçirerek 2027’nin ilk avına çıktı. Balıkçıların ağlarına 300 kilo sarıkanat, 50 kilo mezgitin yanı sıra barbun, istavrit ve lüfer takıldı",
-      "long_summary": "Zonguldak’ta 50 yıldır balıkçılık yapan 60 yaşındaki Şükrü Sedef ve arkadaşları, yılbaşı gecesini denizde geçirerek 2027’nin ilk avına çıktı. Balıkçıların ağlarına 300 kilo sarıkanat, 50 kilo mezgitin yanı sıra barbun, istavrit ve lüfer takıldı",
-      "long_summary_tr": "Zonguldak’ta 50 yıldır balıkçılık yapan 60 yaşındaki Şükrü Sedef ve arkadaşları, yılbaşı gecesini denizde geçirerek 2027’nin ilk avına çıktı. Balıkçıların ağlarına 300 kilo sarıkanat, 50 kilo mezgitin yanı sıra barbun, istavrit ve lüfer takıldı",
-      "why_important": [
-        "Resmî kurumları ve politikaları ilgilendirmesi"
-      ],
-      "possible_impacts": [
-        "Resmî kurumların yeni adımlar atması beklenebilir"
-      ],
-      "url": "https://www.haberturk.com/gundem/zonguldak-ta-50-yillik-balikci-yilbasi-gecesini-denizde-gecirdi-3939451",
-      "image": "https://im.haberturk.com/l/2027/01/01/ver1798812252/3939451/jpg/1920x1080",
-      "published_at": "2027-01-01T14:22:14+00:00"
+      "url": "https://www.haberturk.com/dunya/kibris-rum-basini-israil-sessizce-isgal-ediyor-3939517",
+      "image": "https://im.haberturk.com/l/2027/01/01/ver1798835280/3939517/jpg/1920x1080",
+      "published_at": "2027-01-01T20:28:48+00:00"
     }
   ]
 }
